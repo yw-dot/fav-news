@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01 08:07",
+ "updated": "2026-12-02 08:40",
  "regions": {
   "JP": [
    {
-    "id": "6817260751",
-    "title": "結び",
-    "artist": "Ayumu Imazu",
-    "date": "2026-10-02",
-    "url": "https://music.apple.com/jp/album/%E7%B5%90%E3%81%B3/6817260750?i=6817260751",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/300x300bb.jpg",
+    "id": "6782749979",
+    "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
+    "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。",
+    "date": "2026-07-02",
+    "url": "https://music.apple.com/jp/album/yes-%E6%9D%B1%E4%BA%AC-feat-super-dragon-sakurashimeji-one-n-only-buddiis/6782749976?i=6782749979",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/db/f8/a4dbf830-ec1e-e5af-723a-2ef5e4dac674/4580789774065.png/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -18,12 +18,12 @@
     "rank": 1
    },
    {
-    "id": "6782749979",
-    "title": "Yes! 東京 (feat. SUPER★DRAGON, Sakurashimeji, ONE N' ONLY, BUDDiiS, ICEx & Lienel)",
-    "artist": "EBiDAN (恵比寿学園男子部), 超特急, M!LK & 原因は自分にある。",
-    "date": "2026-07-02",
-    "url": "https://music.apple.com/jp/album/yes-%E6%9D%B1%E4%BA%AC-feat-super-dragon-sakurashimeji-one-n-only-buddiis/6782749976?i=6782749979",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/db/f8/a4dbf830-ec1e-e5af-723a-2ef5e4dac674/4580789774065.png/300x300bb.jpg",
+    "id": "6817260751",
+    "title": "結び",
+    "artist": "Ayumu Imazu",
+    "date": "2026-10-02",
+    "url": "https://music.apple.com/jp/album/%E7%B5%90%E3%81%B3/6817260750?i=6817260751",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/54/c5/aa54c5c6-e8e0-a701-6329-2c3a6fa228c2/26UM1IM20018.rgb.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -95,21 +95,6 @@
     "rank": 6
    },
    {
-    "id": "6788211810",
-    "title": "Brand New",
-    "artist": "Mrs. GREEN APPLE",
-    "date": "2026-07-13",
-    "url": "https://music.apple.com/jp/album/brand-new/6788211807?i=6788211810",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ],
-    "rank": 7
-   },
-   {
     "id": "1846753946",
     "title": "好きすぎて滅!",
     "artist": "M!LK",
@@ -122,7 +107,7 @@
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 8
+    "rank": 7
    },
    {
     "id": "1739088799",
@@ -131,6 +116,21 @@
     "date": "2024-04-12",
     "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%A9%E3%83%83%E3%82%AF/1739088465?i=1739088799",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/3b/b2/4c3bb247-3be8-0c57-aa9a-7f1775a7b7a8/24UMGIM32931.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ],
+    "rank": 8
+   },
+   {
+    "id": "6788211810",
+    "title": "Brand New",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2026-07-13",
+    "url": "https://music.apple.com/jp/album/brand-new/6788211807?i=6788211810",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/300x300bb.jpg",
     "genres": [
      "rock"
     ],
@@ -200,12 +200,12 @@
     "rank": 13
    },
    {
-    "id": "1869537742",
-    "title": "爆裂愛してる",
-    "artist": "M!LK",
-    "date": "2026-02-18",
-    "url": "https://music.apple.com/jp/album/%E7%88%86%E8%A3%82%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1869537741?i=1869537742",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/b1/53/45b153d5-e943-6cd9-620e-0a4c66b7525b/VEATP-45199.jpg/300x300bb.jpg",
+    "id": "1837658529",
+    "title": "IRIS OUT",
+    "artist": "米津玄師",
+    "date": "2025-09-15",
+    "url": "https://music.apple.com/jp/album/iris-out/1837658528?i=1837658529",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f9/f1/e0f9f1f3-a088-b28d-6760-a28accabc705/4547366775181.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -215,12 +215,12 @@
     "rank": 14
    },
    {
-    "id": "1456063581",
-    "title": "HAPPY BIRTHDAY",
-    "artist": "back number",
-    "date": "2019-02-19",
-    "url": "https://music.apple.com/jp/album/happy-birthday/1456062834?i=1456063581",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/22/2e/38222e54-54dd-aa06-0e39-e0a0c0719752/00602577530418.rgb.jpg/300x300bb.jpg",
+    "id": "1869537742",
+    "title": "爆裂愛してる",
+    "artist": "M!LK",
+    "date": "2026-02-18",
+    "url": "https://music.apple.com/jp/album/%E7%88%86%E8%A3%82%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1869537741?i=1869537742",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/b1/53/45b153d5-e943-6cd9-620e-0a4c66b7525b/VEATP-45199.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -245,12 +245,12 @@
     "rank": 16
    },
    {
-    "id": "1837658529",
-    "title": "IRIS OUT",
-    "artist": "米津玄師",
-    "date": "2025-09-15",
-    "url": "https://music.apple.com/jp/album/iris-out/1837658528?i=1837658529",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f9/f1/e0f9f1f3-a088-b28d-6760-a28accabc705/4547366775181.jpg/300x300bb.jpg",
+    "id": "1456063581",
+    "title": "HAPPY BIRTHDAY",
+    "artist": "back number",
+    "date": "2019-02-19",
+    "url": "https://music.apple.com/jp/album/happy-birthday/1456062834?i=1456063581",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/22/2e/38222e54-54dd-aa06-0e39-e0a0c0719752/00602577530418.rgb.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -307,12 +307,12 @@
     "rank": 20
    },
    {
-    "id": "6808172970",
-    "title": "共犯",
+    "id": "1867354081",
+    "title": "lulu.",
     "artist": "Mrs. GREEN APPLE",
-    "date": "2026-09-30",
-    "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF/6808172946?i=6808172970",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/300x300bb.jpg",
+    "date": "2026-01-12",
+    "url": "https://music.apple.com/jp/album/lulu/1867354077?i=1867354081",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/57/00/0c570009-660c-0faa-c53b-8f06ce2b04ea/25UM2IM10507.rgb.jpg/300x300bb.jpg",
     "genres": [
      "rock"
     ],
@@ -322,12 +322,12 @@
     "rank": 21
    },
    {
-    "id": "1867354081",
-    "title": "lulu.",
+    "id": "6808172970",
+    "title": "共犯",
     "artist": "Mrs. GREEN APPLE",
-    "date": "2026-01-12",
-    "url": "https://music.apple.com/jp/album/lulu/1867354077?i=1867354081",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/57/00/0c570009-660c-0faa-c53b-8f06ce2b04ea/25UM2IM10507.rgb.jpg/300x300bb.jpg",
+    "date": "2026-09-30",
+    "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF/6808172946?i=6808172970",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/300x300bb.jpg",
     "genres": [
      "rock"
     ],
@@ -367,35 +367,19 @@
     "rank": 24
    },
    {
-    "id": "6799944400",
-    "title": "運命さがし",
-    "artist": "マカロニえんぴつ",
-    "date": "2026-09-16",
-    "url": "https://music.apple.com/jp/album/%E9%81%8B%E5%91%BD%E3%81%95%E3%81%8C%E3%81%97/6799944399?i=6799944400",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/cb/48/dfcb486d-4109-e643-6299-694336036dda/4094482.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop",
-     "ポップ"
-    ],
-    "rank": 25
-   },
-   {
-    "id": "6792630529",
-    "title": "恋、はじめました。",
-    "artist": "=LOVE",
-    "date": "2026-08-04",
-    "url": "https://music.apple.com/jp/album/%E6%81%8B-%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F/6792630528?i=6792630529",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/e8/31/4ce831bc-d6ef-bd1d-ecb4-1768b26bffe3/4547366839838.jpg/300x300bb.jpg",
+    "id": "1821849522",
+    "title": "Blue Jeans",
+    "artist": "HANA",
+    "date": "2025-07-14",
+    "url": "https://music.apple.com/jp/album/blue-jeans/1821849174?i=1821849522",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/c4/4d/d0c44ddb-0fd9-ef8c-7839-33a103cb08dc/4547366759990.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 26
+    "rank": 25
    },
    {
     "id": "1446781787",
@@ -410,20 +394,36 @@
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 27
+    "rank": 26
    },
    {
-    "id": "1821849522",
-    "title": "Blue Jeans",
-    "artist": "HANA",
-    "date": "2025-07-14",
-    "url": "https://music.apple.com/jp/album/blue-jeans/1821849174?i=1821849522",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/c4/4d/d0c44ddb-0fd9-ef8c-7839-33a103cb08dc/4547366759990.jpg/300x300bb.jpg",
+    "id": "6792630529",
+    "title": "恋、はじめました。",
+    "artist": "=LOVE",
+    "date": "2026-08-04",
+    "url": "https://music.apple.com/jp/album/%E6%81%8B-%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F/6792630528?i=6792630529",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/e8/31/4ce831bc-d6ef-bd1d-ecb4-1768b26bffe3/4547366839838.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "J-Pop"
+    ],
+    "rank": 27
+   },
+   {
+    "id": "6799944400",
+    "title": "運命さがし",
+    "artist": "マカロニえんぴつ",
+    "date": "2026-09-16",
+    "url": "https://music.apple.com/jp/album/%E9%81%8B%E5%91%BD%E3%81%95%E3%81%8C%E3%81%97/6799944399?i=6799944400",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/cb/48/dfcb486d-4109-e643-6299-694336036dda/4094482.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop",
+     "ポップ"
     ],
     "rank": 28
    },
@@ -443,12 +443,12 @@
     "rank": 29
    },
    {
-    "id": "1648108988",
-    "title": "Subtitle",
-    "artist": "Official髭男dism",
-    "date": "2022-10-12",
-    "url": "https://music.apple.com/jp/album/subtitle/1648108987?i=1648108988",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/0c/17/530c1752-6dce-d4bc-98d1-784141b1703e/PCSP_04565_A.jpg/300x300bb.jpg",
+    "id": "6837295978",
+    "title": "Closer",
+    "artist": "SixTONES",
+    "date": "2026-11-28",
+    "url": "https://music.apple.com/jp/album/closer/6837295976?i=6837295978",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/87/90/9887902a-3e2b-9378-f174-774627ab9db7/4547366871333.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -473,12 +473,12 @@
     "rank": 31
    },
    {
-    "id": "6837295978",
-    "title": "Closer",
-    "artist": "SixTONES",
-    "date": "2026-11-28",
-    "url": "https://music.apple.com/jp/album/closer/6837295976?i=6837295978",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/87/90/9887902a-3e2b-9378-f174-774627ab9db7/4547366871333.jpg/300x300bb.jpg",
+    "id": "1648108988",
+    "title": "Subtitle",
+    "artist": "Official髭男dism",
+    "date": "2022-10-12",
+    "url": "https://music.apple.com/jp/album/subtitle/1648108987?i=1648108988",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/53/0c/17/530c1752-6dce-d4bc-98d1-784141b1703e/PCSP_04565_A.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -486,21 +486,6 @@
      "J-Pop"
     ],
     "rank": 32
-   },
-   {
-    "id": "1733130377",
-    "title": "満ちてゆく",
-    "artist": "藤井 風",
-    "date": "2024-03-15",
-    "url": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d0/f4/ad/d0f4ad92-2a6c-6a02-34c5-d45b93f767d9/24UMGIM15199.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 33
    },
    {
     "id": "1794066813",
@@ -515,20 +500,35 @@
     "genre_names": [
      "J-Pop"
     ],
+    "rank": 33
+   },
+   {
+    "id": "1733130377",
+    "title": "満ちてゆく",
+    "artist": "藤井 風",
+    "date": "2024-03-15",
+    "url": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d0/f4/ad/d0f4ad92-2a6c-6a02-34c5-d45b93f767d9/24UMGIM15199.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
     "rank": 34
    },
    {
-    "id": "6793888335",
-    "title": "見知らぬ糸",
-    "artist": "スピッツ",
-    "date": "2026-08-07",
-    "url": "https://music.apple.com/jp/album/%E8%A6%8B%E7%9F%A5%E3%82%89%E3%81%AC%E7%B3%B8/6793888333?i=6793888335",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/0d/29/ab0d292f-3675-729e-4a8f-eb79a4c88367/26UMGIM87104.rgb.jpg/300x300bb.jpg",
+    "id": "1803063210",
+    "title": "ROSE",
+    "artist": "HANA",
+    "date": "2025-04-02",
+    "url": "https://music.apple.com/jp/album/rose/1803063207?i=1803063210",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/300x300bb.jpg",
     "genres": [
-     "rock"
+     "pop"
     ],
     "genre_names": [
-     "ロック"
+     "J-Pop"
     ],
     "rank": 35
    },
@@ -548,6 +548,22 @@
     "rank": 36
    },
    {
+    "id": "913803072",
+    "title": "Love Options",
+    "artist": "BESTie",
+    "date": "2013-10-17",
+    "url": "https://music.apple.com/jp/album/love-options/913802950?i=913803072",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "ポップ"
+    ],
+    "rank": 37
+   },
+   {
     "id": "6820428730",
     "title": "NEON",
     "artist": "A2O & A2O LITE",
@@ -561,7 +577,22 @@
      "K-Pop",
      "ポップ"
     ],
-    "rank": 37
+    "rank": 38
+   },
+   {
+    "id": "6793888335",
+    "title": "見知らぬ糸",
+    "artist": "スピッツ",
+    "date": "2026-08-07",
+    "url": "https://music.apple.com/jp/album/%E8%A6%8B%E7%9F%A5%E3%82%89%E3%81%AC%E7%B3%B8/6793888333?i=6793888335",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/0d/29/ab0d292f-3675-729e-4a8f-eb79a4c88367/26UMGIM87104.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ],
+    "rank": 39
    },
    {
     "id": "1681600508",
@@ -576,7 +607,7 @@
     "genre_names": [
      "ロック"
     ],
-    "rank": 38
+    "rank": 40
    },
    {
     "id": "6822658971",
@@ -591,7 +622,7 @@
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 39
+    "rank": 41
    },
    {
     "id": "1445145789",
@@ -606,83 +637,7 @@
     "genre_names": [
      "ロック"
     ],
-    "rank": 40
-   },
-   {
-    "id": "1803063210",
-    "title": "ROSE",
-    "artist": "HANA",
-    "date": "2025-04-02",
-    "url": "https://music.apple.com/jp/album/rose/1803063207?i=1803063210",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 41
-   },
-   {
-    "id": "913803072",
-    "title": "Love Options",
-    "artist": "BESTie",
-    "date": "2013-10-17",
-    "url": "https://music.apple.com/jp/album/love-options/913802950?i=913803072",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/3d/d6/3f/3dd63f74-ceba-a540-cb38-7de3f26f3628/KM0002907-_-0829.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "ポップ"
-    ],
     "rank": 42
-   },
-   {
-    "id": "1564752145",
-    "title": "きらり",
-    "artist": "藤井 風",
-    "date": "2021-05-21",
-    "url": "https://music.apple.com/jp/album/%E3%81%8D%E3%82%89%E3%82%8A/1564752132?i=1564752145",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/75/4f/d6754fcb-b2e8-db66-b51f-8b142ac75132/21UMGIM23568.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 43
-   },
-   {
-    "id": "1451567585",
-    "title": "日曜日",
-    "artist": "back number",
-    "date": "2012-05-30",
-    "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9B%9C%E6%97%A5/1451567579?i=1451567585",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/8a/cd/af8acd80-8c1d-2dab-4920-2e29baeb75fe/00602577303746.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 44
-   },
-   {
-    "id": "1706832137",
-    "title": "怪獣の花唄",
-    "artist": "Vaundy",
-    "date": "2020-05-11",
-    "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3%E3%81%AE%E8%8A%B1%E5%94%84/1706831732?i=1706832137",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ],
-    "rank": 45
    },
    {
     "id": "1440763351",
@@ -696,6 +651,52 @@
     ],
     "genre_names": [
      "J-Pop"
+    ],
+    "rank": 43
+   },
+   {
+    "id": "1440763358",
+    "title": "First Love (Remastered 2014)",
+    "artist": "宇多田ヒカル",
+    "date": "1999-01-01",
+    "url": "https://music.apple.com/jp/album/first-love-remastered-2014/1440763349?i=1440763358",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/67/00/77670013-e2ed-437a-dc30-e9cb74056cbe/00600406427052.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 44
+   },
+   {
+    "id": "6819551082",
+    "title": "DEPENDS",
+    "artist": "XG",
+    "date": "2026-11-06",
+    "url": "https://music.apple.com/jp/album/depends/6819551081?i=6819551082",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/85/52/84855254-f857-8155-a5c4-8520d313663e/ANTCD-A0000021223.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "ポップ",
+     "ダンス"
+    ],
+    "rank": 45
+   },
+   {
+    "id": "1790599512",
+    "title": "ダーリン",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2025-01-20",
+    "url": "https://music.apple.com/jp/album/%E3%83%80%E3%83%BC%E3%83%AA%E3%83%B3/1790599503?i=1790599512",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/b9/27/7bb92776-1f4a-06c6-e36e-de889f2b8620/25UMGIM01757.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
     ],
     "rank": 46
    },
@@ -715,6 +716,21 @@
     "rank": 47
    },
    {
+    "id": "1451567585",
+    "title": "日曜日",
+    "artist": "back number",
+    "date": "2012-05-30",
+    "url": "https://music.apple.com/jp/album/%E6%97%A5%E6%9B%9C%E6%97%A5/1451567579?i=1451567585",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/8a/cd/af8acd80-8c1d-2dab-4920-2e29baeb75fe/00602577303746.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 48
+   },
+   {
     "id": "1459216694",
     "title": "Pretender",
     "artist": "Official髭男dism",
@@ -727,36 +743,20 @@
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 48
-   },
-   {
-    "id": "6792947886",
-    "title": "I Got Your Back",
-    "artist": "ILLIT & HANA",
-    "date": "2026-07-26",
-    "url": "https://music.apple.com/jp/album/i-got-your-back/6792947885?i=6792947886",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/07/0e/a2070e8c-686c-26a9-2c8c-dfbd7586f7c4/26UMGIM79032.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "ポップ"
-    ],
     "rank": 49
    },
    {
-    "id": "1440763358",
-    "title": "First Love (Remastered 2014)",
-    "artist": "宇多田ヒカル",
-    "date": "1999-01-01",
-    "url": "https://music.apple.com/jp/album/first-love-remastered-2014/1440763349?i=1440763358",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/67/00/77670013-e2ed-437a-dc30-e9cb74056cbe/00600406427052.rgb.jpg/300x300bb.jpg",
+    "id": "1706832137",
+    "title": "怪獣の花唄",
+    "artist": "Vaundy",
+    "date": "2020-05-11",
+    "url": "https://music.apple.com/jp/album/%E6%80%AA%E7%8D%A3%E3%81%AE%E8%8A%B1%E5%94%84/1706831732?i=1706832137",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/09/89/00/09890002-b2de-3637-39b2-f6c2d34d0e93/197189854859.jpg/300x300bb.jpg",
     "genres": [
-     "pop"
+     "rock"
     ],
     "genre_names": [
-     "J-Pop"
+     "ロック"
     ],
     "rank": 50
    }
@@ -844,17 +844,45 @@
     "rank": 6
    },
    {
-    "id": "1435551062",
-    "title": "The Christmas Song (Merry Christmas to You)",
-    "artist": "Nat \"King\" Cole",
-    "date": "1955-11-15",
-    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/300x300bb.jpg",
-    "genres": [],
+    "id": "6769568596",
+    "title": "Janice STFU",
+    "artist": "Drake",
+    "date": "2026-05-15",
+    "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
     "genre_names": [
-     "Holiday"
+     "Hip-Hop/Rap"
     ],
     "rank": 7
+   },
+   {
+    "id": "6792676860",
+    "title": "Been By Now",
+    "artist": "Morgan Wallen",
+    "date": "2026-07-24",
+    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
+    "rank": 8
+   },
+   {
+    "id": "6796864754",
+    "title": "BbY WOW",
+    "artist": "KAROL G, Judeline & rusowsky",
+    "date": "2026-08-05",
+    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Latin"
+    ],
+    "rank": 9
    },
    {
     "id": "6819802968",
@@ -869,59 +897,7 @@
     "genre_names": [
      "Alternative"
     ],
-    "rank": 8
-   },
-   {
-    "id": "1440830243",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "artist": "Dean Martin",
-    "date": "1959-11-16",
-    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 9
-   },
-   {
-    "id": "6792676860",
-    "title": "Been By Now",
-    "artist": "Morgan Wallen",
-    "date": "2026-07-24",
-    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
-    ],
     "rank": 10
-   },
-   {
-    "id": "6796864754",
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "date": "2026-08-05",
-    "url": "https://music.apple.com/us/album/bby-wow/6796864741?i=6796864754",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/66/b2/2b66b26c-ab23-faa1-c4ee-06fa2cce8f76/26UM1IM00558.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Latin"
-    ],
-    "rank": 11
-   },
-   {
-    "id": "171434594",
-    "title": "It's the Most Wonderful Time of the Year",
-    "artist": "Andy Williams",
-    "date": "1963-10-14",
-    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 12
    },
    {
     "id": "202117984",
@@ -938,18 +914,46 @@
      "Holiday",
      "Pop"
     ],
-    "rank": 13
+    "rank": 11
    },
    {
-    "id": "669854831",
-    "title": "It's Beginning To Look a Lot Like Christmas",
-    "artist": "Michael Bublé",
-    "date": "2011-10-14",
-    "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/300x300bb.jpg",
+    "id": "1435551062",
+    "title": "The Christmas Song (Merry Christmas to You)",
+    "artist": "Nat \"King\" Cole",
+    "date": "1955-11-15",
+    "url": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0f/19/eb/0f19eb0e-1d72-9b00-6e3b-4a8a6fca817d/18UMGIM52342.rgb.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
      "Holiday"
+    ],
+    "rank": 12
+   },
+   {
+    "id": "171434594",
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "date": "1963-10-14",
+    "url": "https://music.apple.com/us/album/its-the-most-wonderful-time-of-the-year/171434474?i=171434594",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d9/84/16/d98416a4-d960-4602-8f2c-4f03165d434d/mzi.hohpjzfa.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 13
+   },
+   {
+    "id": "1648587330",
+    "title": "In A Minute",
+    "artist": "Lil Baby",
+    "date": "2022-04-08",
+    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
     ],
     "rank": 14
    },
@@ -969,74 +973,17 @@
     "rank": 15
    },
    {
-    "id": "1444032015",
-    "title": "Rockin' Around the Christmas Tree (Single)",
-    "artist": "Brenda Lee",
-    "date": "1958-01-01",
-    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+    "id": "1440830243",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "date": "1959-11-16",
+    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
-     "Holiday",
-     "Country"
+     "Holiday"
     ],
     "rank": 16
-   },
-   {
-    "id": "1648587330",
-    "title": "In A Minute",
-    "artist": "Lil Baby",
-    "date": "2022-04-08",
-    "url": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/9f/c0/99/9fc09958-180d-e66a-bbf7-9462289435f6/22UM1IM13098.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 17
-   },
-   {
-    "id": "1444319982",
-    "title": "Santa Tell Me",
-    "artist": "Ariana Grande",
-    "date": "2013-12-13",
-    "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 18
-   },
-   {
-    "id": "6769568596",
-    "title": "Janice STFU",
-    "artist": "Drake",
-    "date": "2026-05-15",
-    "url": "https://music.apple.com/us/album/janice-stfu/6769568449?i=6769568596",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b9/06/35b90629-a873-14f8-4789-ffc324960038/26UMGIM63614.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 19
-   },
-   {
-    "id": "1485796558",
-    "title": "Like It's Christmas",
-    "artist": "Jonas Brothers",
-    "date": "2019-11-08",
-    "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 20
    },
    {
     "id": "1440929293",
@@ -1051,22 +998,7 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 21
-   },
-   {
-    "id": "1889992123",
-    "title": "the cure",
-    "artist": "Olivia Rodrigo",
-    "date": "2026-05-22",
-    "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
-    ],
-    "rank": 22
+    "rank": 17
    },
    {
     "id": "1889992115",
@@ -1081,22 +1013,49 @@
     "genre_names": [
      "Pop"
     ],
-    "rank": 23
+    "rank": 18
    },
    {
-    "id": "1452017954",
-    "title": "Best I Ever Had",
-    "artist": "Drake",
-    "date": "2009-02-13",
-    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/300x300bb.jpg",
+    "id": "1444032015",
+    "title": "Rockin' Around the Christmas Tree (Single)",
+    "artist": "Brenda Lee",
+    "date": "1958-01-01",
+    "url": "https://music.apple.com/us/album/rockin-around-the-christmas-tree-single/1444032014?i=1444032015",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/100x99bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday",
+     "Country"
+    ],
+    "rank": 19
+   },
+   {
+    "id": "1444319982",
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "date": "2013-12-13",
+    "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 20
+   },
+   {
+    "id": "1889992123",
+    "title": "the cure",
+    "artist": "Olivia Rodrigo",
+    "date": "2026-05-22",
+    "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "hiphop"
+     "pop"
     ],
     "genre_names": [
-     "Hip-Hop/Rap"
+     "Pop"
     ],
-    "rank": 24
+    "rank": 21
    },
    {
     "id": "1621119447",
@@ -1111,22 +1070,48 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 25
+    "rank": 22
    },
    {
-    "id": "6795697687",
-    "title": "Stop The Wedding!",
-    "artist": "Ashe",
-    "date": "2026-08-07",
-    "url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
+    "id": "1452017954",
+    "title": "Best I Ever Had",
+    "artist": "Drake",
+    "date": "2009-02-13",
+    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "pop"
+     "hiphop"
     ],
     "genre_names": [
-     "Pop"
+     "Hip-Hop/Rap"
     ],
-    "rank": 26
+    "rank": 23
+   },
+   {
+    "id": "669854831",
+    "title": "It's Beginning To Look a Lot Like Christmas",
+    "artist": "Michael Bublé",
+    "date": "2011-10-14",
+    "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 24
+   },
+   {
+    "id": "1869436845",
+    "title": "Be Her",
+    "artist": "Ella Langley",
+    "date": "2026-02-13",
+    "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
+    "rank": 25
    },
    {
     "id": "1621803969",
@@ -1141,7 +1126,48 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
+    "rank": 26
+   },
+   {
+    "id": "6795697687",
+    "title": "Stop The Wedding!",
+    "artist": "Ashe",
+    "date": "2026-08-07",
+    "url": "https://music.apple.com/us/album/stop-the-wedding/6795697684?i=6795697687",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/55/7a/b7557aef-bb0a-cc57-25bf-979eee194f16/075679571403.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop"
+    ],
     "rank": 27
+   },
+   {
+    "id": "1485796558",
+    "title": "Like It's Christmas",
+    "artist": "Jonas Brothers",
+    "date": "2019-11-08",
+    "url": "https://music.apple.com/us/album/like-its-christmas/1485796557?i=1485796558",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/9d/df/279ddfe1-74db-1929-b48e-8faade18e3a1/19UMGIM98457.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 28
+   },
+   {
+    "id": "6763091996",
+    "title": "I Can't Love You Anymore",
+    "artist": "Ella Langley & Morgan Wallen",
+    "date": "2026-04-24",
+    "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/7a/6e/d97a6e25-ef5c-0c26-64e9-266c18641a57/196874324103.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
+    "rank": 29
    },
    {
     "id": "6822944296",
@@ -1154,7 +1180,7 @@
     "genre_names": [
      "Country"
     ],
-    "rank": 28
+    "rank": 30
    },
    {
     "id": "1440642743",
@@ -1169,7 +1195,7 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 29
+    "rank": 31
    },
    {
     "id": "6818209989",
@@ -1184,22 +1210,65 @@
     "genre_names": [
      "R&B/Soul"
     ],
-    "rank": 30
+    "rank": 32
    },
    {
-    "id": "1714908987",
-    "title": "Wicked Games",
-    "artist": "The Weeknd",
-    "date": "2011-03-21",
-    "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/300x300bb.jpg",
+    "id": "1556670532",
+    "title": "Wants and Needs (feat. Lil Baby)",
+    "artist": "Drake",
+    "date": "2021-03-05",
+    "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "rnb"
+     "hiphop"
     ],
     "genre_names": [
-     "R&B/Soul"
+     "Hip-Hop/Rap"
     ],
-    "rank": 31
+    "rank": 33
+   },
+   {
+    "id": "1621207921",
+    "title": "Frozen",
+    "artist": "Lil Baby",
+    "date": "2022-04-29",
+    "url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/5c/d2/4c5cd2e1-2244-2527-3ea3-2003ee734428/22UMGIM45519.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 34
+   },
+   {
+    "id": "1802103970",
+    "title": "I'm The Problem",
+    "artist": "Morgan Wallen",
+    "date": "2025-01-31",
+    "url": "https://music.apple.com/us/album/im-the-problem/1802103958?i=1802103970",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
+    "rank": 35
+   },
+   {
+    "id": "1506297772",
+    "title": "March Madness",
+    "artist": "Future",
+    "date": "2015-03-21",
+    "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 36
    },
    {
     "id": "336037344",
@@ -1215,90 +1284,7 @@
      "Holiday",
      "Pop"
     ],
-    "rank": 32
-   },
-   {
-    "id": "1869436845",
-    "title": "Be Her",
-    "artist": "Ella Langley",
-    "date": "2026-02-13",
-    "url": "https://music.apple.com/us/album/be-her/1869436835?i=1869436845",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/ba/64/a1ba6484-f462-1b88-ddff-d4c014d5f265/196874018361.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
-    ],
-    "rank": 33
-   },
-   {
-    "id": "6763091996",
-    "title": "I Can't Love You Anymore",
-    "artist": "Ella Langley & Morgan Wallen",
-    "date": "2026-04-24",
-    "url": "https://music.apple.com/us/album/i-cant-love-you-anymore/1895158676?i=6763091996",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/7a/6e/d97a6e25-ef5c-0c26-64e9-266c18641a57/196874324103.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
-    ],
-    "rank": 34
-   },
-   {
-    "id": "1621207921",
-    "title": "Frozen",
-    "artist": "Lil Baby",
-    "date": "2022-04-29",
-    "url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/5c/d2/4c5cd2e1-2244-2527-3ea3-2003ee734428/22UMGIM45519.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 35
-   },
-   {
-    "id": "1556670532",
-    "title": "Wants and Needs (feat. Lil Baby)",
-    "artist": "Drake",
-    "date": "2021-03-05",
-    "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 36
-   },
-   {
-    "id": "1444213351",
-    "title": "A Holly Jolly Christmas (Single Version)",
-    "artist": "Burl Ives",
-    "date": "1964-11-01",
-    "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday",
-     "Soundtrack"
-    ],
     "rank": 37
-   },
-   {
-    "id": "635815759",
-    "title": "Please Come Home for Christmas",
-    "artist": "Eagles",
-    "date": "1978-11-27",
-    "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 38
    },
    {
     "id": "1440640717",
@@ -1311,106 +1297,22 @@
     "genre_names": [
      "Holiday"
     ],
+    "rank": 38
+   },
+   {
+    "id": "1714908987",
+    "title": "Wicked Games",
+    "artist": "The Weeknd",
+    "date": "2011-03-21",
+    "url": "https://music.apple.com/us/album/wicked-games/1714908584?i=1714908987",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/66/d5/13/66d513dd-3cb0-b86b-4d11-1fbab2e6a639/12UMGIM54989.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rnb"
+    ],
+    "genre_names": [
+     "R&B/Soul"
+    ],
     "rank": 39
-   },
-   {
-    "id": "1506297772",
-    "title": "March Madness",
-    "artist": "Future",
-    "date": "2015-03-21",
-    "url": "https://music.apple.com/us/album/march-madness/1506297314?i=1506297772",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/5c/bc/f45cbc87-8e29-b069-39d8-71db2fc0d1e3/886448381211.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 40
-   },
-   {
-    "id": "1591113017",
-    "title": "Officially Christmas",
-    "artist": "Dan + Shay",
-    "date": "2021-07-16",
-    "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 41
-   },
-   {
-    "id": "6792884088",
-    "title": "Nicole Kidman",
-    "artist": "ADÉLA",
-    "date": "2026-09-04",
-    "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
-    ],
-    "rank": 42
-   },
-   {
-    "id": "1802103970",
-    "title": "I'm The Problem",
-    "artist": "Morgan Wallen",
-    "date": "2025-01-31",
-    "url": "https://music.apple.com/us/album/im-the-problem/1802103958?i=1802103970",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/ef/26/1eef2600-29f4-5423-3052-26874afd2947/25UMGIM46050.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
-    ],
-    "rank": 43
-   },
-   {
-    "id": "200300766",
-    "title": "Frosty the Snowman (with The Cass County Boys) [78rpm Version]",
-    "artist": "Gene Autry",
-    "date": "2019-11-09",
-    "url": "https://music.apple.com/us/album/frosty-the-snowman-with-the-cass-county-boys-78rpm-version/200299213?i=200300766",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/20/2a/9a202ab8-bbdd-7df5-dfd7-7157c489bfb7/mzi.jjfufjvk.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 44
-   },
-   {
-    "id": "6790569133",
-    "title": "Dead Fresh",
-    "artist": "Lil Baby",
-    "date": "2026-07-17",
-    "url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 45
-   },
-   {
-    "id": "1530123009",
-    "title": "Kacey Talk",
-    "artist": "YoungBoy Never Broke Again",
-    "date": "2020-08-13",
-    "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 46
    },
    {
     "id": "1621119426",
@@ -1425,18 +1327,122 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
+    "rank": 40
+   },
+   {
+    "id": "6792884088",
+    "title": "Nicole Kidman",
+    "artist": "ADÉLA",
+    "date": "2026-09-04",
+    "url": "https://music.apple.com/us/album/nicole-kidman/6792883860?i=6792884088",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/77/7b/5d777b87-e796-0b3e-cef6-d37d993dd8fe/26UMGIM82371.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop"
+    ],
+    "rank": 41
+   },
+   {
+    "id": "1444213351",
+    "title": "A Holly Jolly Christmas (Single Version)",
+    "artist": "Burl Ives",
+    "date": "1964-11-01",
+    "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday",
+     "Soundtrack"
+    ],
+    "rank": 42
+   },
+   {
+    "id": "1584281787",
+    "title": "Knife Talk (feat. 21 Savage & Project Pat)",
+    "artist": "Drake",
+    "date": "2021-09-03",
+    "url": "https://music.apple.com/us/album/knife-talk-feat-21-savage-project-pat/1584281467?i=1584281787",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/36/38/1136384a-eebc-697a-c005-d890e41c0854/21UM1IM07518.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 43
+   },
+   {
+    "id": "1530123009",
+    "title": "Kacey Talk",
+    "artist": "YoungBoy Never Broke Again",
+    "date": "2020-08-13",
+    "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 44
+   },
+   {
+    "id": "1529510489",
+    "title": "Power Trip (feat. Miguel)",
+    "artist": "J. Cole",
+    "date": "2013-02-14",
+    "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 45
+   },
+   {
+    "id": "6790569133",
+    "title": "Dead Fresh",
+    "artist": "Lil Baby",
+    "date": "2026-07-17",
+    "url": "https://music.apple.com/us/album/dead-fresh/6790569132?i=6790569133",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/80/37/748037d7-71c1-feff-4d38-3ef0a25578b6/26UMGIM85451.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 46
+   },
+   {
+    "id": "1813021660",
+    "title": "Broken Window Serenade",
+    "artist": "Whiskey Myers",
+    "date": "2011-04-26",
+    "url": "https://music.apple.com/us/album/broken-window-serenade/1813021356?i=1813021660",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/cf/22/d0cf226c-607d-d97c-61d4-26eabde51f1d/886443002371_Cover.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
     "rank": 47
    },
    {
-    "id": "1742830149",
-    "title": "Santa Baby",
-    "artist": "Eartha Kitt",
-    "date": "1953-01-01",
-    "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/300x300bb.jpg",
-    "genres": [],
+    "id": "1534816484",
+    "title": "Sum 2 Prove",
+    "artist": "Lil Baby",
+    "date": "2020-01-10",
+    "url": "https://music.apple.com/us/album/sum-2-prove/1534816297?i=1534816484",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/97/3a/70973a36-b897-e20e-4698-c05d4f5ee24f/20UMGIM30253.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
     "genre_names": [
-     "Holiday"
+     "Hip-Hop/Rap"
     ],
     "rank": 48
    },
@@ -1456,12 +1462,12 @@
     "rank": 49
    },
    {
-    "id": "1529510489",
-    "title": "Power Trip (feat. Miguel)",
-    "artist": "J. Cole",
-    "date": "2013-02-14",
-    "url": "https://music.apple.com/us/album/power-trip-feat-miguel/1529510479?i=1529510489",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/c3/f3/4fc3f366-1148-74fe-2e88-ee37d4e633dd/20UMGIM65999.rgb.jpg/300x300bb.jpg",
+    "id": "1017055092",
+    "title": "Stick Talk",
+    "artist": "Future",
+    "date": "2015-07-17",
+    "url": "https://music.apple.com/us/album/stick-talk/1017053934?i=1017055092",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0a/46/ab/0a46ab3a-2415-0659-2cc2-f3f173144bd5/886445328530.jpg/300x300bb.jpg",
     "genres": [
      "hiphop"
     ],
@@ -1498,14 +1504,6 @@
    },
    {
     "rank": 4,
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "url": "https://www.deezer.com/track/62710442",
-    "image": "https://cdn-images.dzcdn.net/images/cover/60d8f7635ead9b3c5e571aec47a8c73e/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 5,
     "title": "Christmas Time Is Here",
     "artist": "Vince Guaraldi Trio",
     "url": "https://www.deezer.com/track/104271104",
@@ -1513,23 +1511,23 @@
     "genre_names": []
    },
    {
+    "rank": 5,
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "url": "https://www.deezer.com/track/62710442",
+    "image": "https://cdn-images.dzcdn.net/images/cover/60d8f7635ead9b3c5e571aec47a8c73e/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
     "rank": 6,
-    "title": "Nicole Kidman",
-    "artist": "ADÉLA",
-    "url": "https://www.deezer.com/track/4250696681",
-    "image": "https://cdn-images.dzcdn.net/images/cover/68502d8730fa4ce6a41e2cb4db6d2fb7/250x250-000000-80-0-0.jpg",
+    "title": "Merry Christmas Baby",
+    "artist": "Otis Redding",
+    "url": "https://www.deezer.com/track/74663420",
+    "image": "https://cdn-images.dzcdn.net/images/cover/8de4e416ba6963510e9ed21b214ce611/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
     "rank": 7,
-    "title": "Loving Life Again",
-    "artist": "Ella Langley",
-    "url": "https://www.deezer.com/track/3904211281",
-    "image": "https://cdn-images.dzcdn.net/images/cover/b1bde069e57968a190b0506aef2b6e3e/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 8,
     "title": "BbY WOW",
     "artist": "KAROL G",
     "url": "https://www.deezer.com/track/4208859922",
@@ -1537,11 +1535,19 @@
     "genre_names": []
    },
    {
+    "rank": 8,
+    "title": "Nicole Kidman",
+    "artist": "ADÉLA",
+    "url": "https://www.deezer.com/track/4250696681",
+    "image": "https://cdn-images.dzcdn.net/images/cover/68502d8730fa4ce6a41e2cb4db6d2fb7/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
     "rank": 9,
-    "title": "Please Come Home for Christmas (2013 Remaster)",
-    "artist": "Eagles",
-    "url": "https://www.deezer.com/track/68099545",
-    "image": "https://cdn-images.dzcdn.net/images/cover/8865ea11feb44503b118ea4c2021b321/250x250-000000-80-0-0.jpg",
+    "title": "Should I Stay or Should I Go (Remastered)",
+    "artist": "The Clash",
+    "url": "https://www.deezer.com/track/69505566",
+    "image": "https://cdn-images.dzcdn.net/images/cover/feca97420dd6f5679e7cae61d6d22438/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
@@ -1562,102 +1568,6 @@
    },
    {
     "rank": 12,
-    "title": "Patient Zero",
-    "artist": "Taylor Swift",
-    "url": "https://www.deezer.com/track/4304169612",
-    "image": "https://cdn-images.dzcdn.net/images/cover/3b43f946f6478daf5233a41414c34067/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 13,
-    "title": "White Christmas",
-    "artist": "Bing Crosby",
-    "url": "https://www.deezer.com/track/788295",
-    "image": "https://cdn-images.dzcdn.net/images/cover/a2e07ccc38df189b4d90857dcdb2f419/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 14,
-    "title": "stupid song",
-    "artist": "Olivia Rodrigo",
-    "url": "https://www.deezer.com/track/4078104881",
-    "image": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 15,
-    "title": "Blue Christmas",
-    "artist": "Elvis Presley",
-    "url": "https://www.deezer.com/track/69070914",
-    "image": "https://cdn-images.dzcdn.net/images/cover/41d697e958d3c3d13b8aff7faeddae9d/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 16,
-    "title": "Should I Stay or Should I Go (Remastered)",
-    "artist": "The Clash",
-    "url": "https://www.deezer.com/track/69505566",
-    "image": "https://cdn-images.dzcdn.net/images/cover/feca97420dd6f5679e7cae61d6d22438/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 17,
-    "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
-    "artist": "John Williams",
-    "url": "https://www.deezer.com/track/110148756",
-    "image": "https://cdn-images.dzcdn.net/images/cover/4149242a41a6ed4390bfa9819c72949d/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 18,
-    "title": "Dai Dai",
-    "artist": "Shakira",
-    "url": "https://www.deezer.com/track/4015341011",
-    "image": "https://cdn-images.dzcdn.net/images/cover/a7f9bae0243c512059298a68d09f45a1/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 19,
-    "title": "Be By You",
-    "artist": "Luke Combs",
-    "url": "https://www.deezer.com/track/3838327301",
-    "image": "https://cdn-images.dzcdn.net/images/cover/644133900f1391ee0a7e8f84c6572e3a/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 20,
-    "title": "expectations",
-    "artist": "Olivia Rodrigo",
-    "url": "https://www.deezer.com/track/4348981142",
-    "image": "https://cdn-images.dzcdn.net/images/cover/c3fe022788899cf9b0a41c7cbb27dffd/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 21,
-    "title": "Rockin' Around The Christmas Tree",
-    "artist": "Brenda Lee",
-    "url": "https://www.deezer.com/track/593706102",
-    "image": "https://cdn-images.dzcdn.net/images/cover/521a754b5db13dc14c0e28dc3734b3a9/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 22,
-    "title": "Something To Lose",
-    "artist": "STELLA LEFTY",
-    "url": "https://www.deezer.com/track/4020643591",
-    "image": "https://cdn-images.dzcdn.net/images/cover/30c36833c1fe5b5c398139a4622b65f4/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 23,
-    "title": "Little Drummer Boy",
-    "artist": "Low",
-    "url": "https://www.deezer.com/track/62319715",
-    "image": "https://cdn-images.dzcdn.net/images/cover/88453519806816c324caff0b5f29f455/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 24,
     "title": "Mele Kalikimaka (Single Version)",
     "artist": "Bing Crosby",
     "url": "https://www.deezer.com/track/548662722",
@@ -1665,15 +1575,7 @@
     "genre_names": []
    },
    {
-    "rank": 25,
-    "title": "Hey Skinny Santa!",
-    "artist": "JD McPherson",
-    "url": "https://www.deezer.com/track/555327612",
-    "image": "https://cdn-images.dzcdn.net/images/cover/d71ac8d253ab1f0fbd14689ea7b4af7f/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 26,
+    "rank": 13,
     "title": "Underneath the Tree",
     "artist": "Kelly Clarkson",
     "url": "https://www.deezer.com/track/1119181232",
@@ -1681,23 +1583,47 @@
     "genre_names": []
    },
    {
-    "rank": 27,
-    "title": "take me home (4 christmas)",
-    "artist": "Olivia Rodrigo",
-    "url": "https://www.deezer.com/track/4389891511",
-    "image": "https://cdn-images.dzcdn.net/images/cover/3b4f7d0741014db241921ca018093b30/250x250-000000-80-0-0.jpg",
+    "rank": 14,
+    "title": "Be By You",
+    "artist": "Luke Combs",
+    "url": "https://www.deezer.com/track/3838327301",
+    "image": "https://cdn-images.dzcdn.net/images/cover/644133900f1391ee0a7e8f84c6572e3a/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
-    "rank": 28,
-    "title": "This Christmas",
-    "artist": "Donny Hathaway",
-    "url": "https://www.deezer.com/track/675107",
-    "image": "https://cdn-images.dzcdn.net/images/cover/2f2197431af48e239fb4b9e448957a64/250x250-000000-80-0-0.jpg",
+    "rank": 15,
+    "title": "Patient Zero",
+    "artist": "Taylor Swift",
+    "url": "https://www.deezer.com/track/4304169612",
+    "image": "https://cdn-images.dzcdn.net/images/cover/3b43f946f6478daf5233a41414c34067/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
-    "rank": 29,
+    "rank": 16,
+    "title": "Loving Life Again",
+    "artist": "Ella Langley",
+    "url": "https://www.deezer.com/track/3904211281",
+    "image": "https://cdn-images.dzcdn.net/images/cover/b1bde069e57968a190b0506aef2b6e3e/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 17,
+    "title": "Something To Lose",
+    "artist": "STELLA LEFTY",
+    "url": "https://www.deezer.com/track/4020643591",
+    "image": "https://cdn-images.dzcdn.net/images/cover/30c36833c1fe5b5c398139a4622b65f4/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 18,
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "url": "https://www.deezer.com/track/788295",
+    "image": "https://cdn-images.dzcdn.net/images/cover/a2e07ccc38df189b4d90857dcdb2f419/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 19,
     "title": "Step Into Christmas (Remastered 1995)",
     "artist": "Elton John",
     "url": "https://www.deezer.com/track/1124124",
@@ -1705,15 +1631,15 @@
     "genre_names": []
    },
    {
-    "rank": 30,
-    "title": "One More Sleep",
-    "artist": "Leona Lewis",
-    "url": "https://www.deezer.com/track/72435416",
-    "image": "https://cdn-images.dzcdn.net/images/cover/726a05074f3b2581ed446d361422415e/250x250-000000-80-0-0.jpg",
+    "rank": 20,
+    "title": "stupid song",
+    "artist": "Olivia Rodrigo",
+    "url": "https://www.deezer.com/track/4078104881",
+    "image": "https://cdn-images.dzcdn.net/images/cover/07d6896c8afea3a87dcf9381c3d0e6c7/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
-    "rank": 31,
+    "rank": 21,
     "title": "White Christmas",
     "artist": "Dean Martin",
     "url": "https://www.deezer.com/track/70662090",
@@ -1721,15 +1647,47 @@
     "genre_names": []
    },
    {
-    "rank": 32,
-    "title": "Feliz Navidad",
-    "artist": "José Feliciano",
-    "url": "https://www.deezer.com/track/991049",
-    "image": "https://cdn-images.dzcdn.net/images/cover/0eb398ac6e1195c3812f45f45aae178c/250x250-000000-80-0-0.jpg",
+    "rank": 22,
+    "title": "expectations",
+    "artist": "Olivia Rodrigo",
+    "url": "https://www.deezer.com/track/4348981142",
+    "image": "https://cdn-images.dzcdn.net/images/cover/c3fe022788899cf9b0a41c7cbb27dffd/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
-    "rank": 33,
+    "rank": 23,
+    "title": "Hey Skinny Santa!",
+    "artist": "JD McPherson",
+    "url": "https://www.deezer.com/track/555327612",
+    "image": "https://cdn-images.dzcdn.net/images/cover/d71ac8d253ab1f0fbd14689ea7b4af7f/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 24,
+    "title": "Please Come Home for Christmas (2013 Remaster)",
+    "artist": "Eagles",
+    "url": "https://www.deezer.com/track/68099545",
+    "image": "https://cdn-images.dzcdn.net/images/cover/8865ea11feb44503b118ea4c2021b321/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 25,
+    "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+    "artist": "John Williams",
+    "url": "https://www.deezer.com/track/110148756",
+    "image": "https://cdn-images.dzcdn.net/images/cover/4149242a41a6ed4390bfa9819c72949d/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 26,
+    "title": "take me home (4 christmas)",
+    "artist": "Olivia Rodrigo",
+    "url": "https://www.deezer.com/track/4389891511",
+    "image": "https://cdn-images.dzcdn.net/images/cover/3b4f7d0741014db241921ca018093b30/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 27,
     "title": "Wonderful Christmastime (Edited Version / Remastered 2011)",
     "artist": "Paul McCartney",
     "url": "https://www.deezer.com/track/640963102",
@@ -1737,15 +1695,23 @@
     "genre_names": []
    },
    {
-    "rank": 34,
-    "title": "Better Me For You (Brown Eyes)",
-    "artist": "Max McNown",
-    "url": "https://www.deezer.com/track/3092229871",
-    "image": "https://cdn-images.dzcdn.net/images/cover/29fc365a0889643be90cc8036861ba52/250x250-000000-80-0-0.jpg",
+    "rank": 28,
+    "title": "Rockin' Around The Christmas Tree",
+    "artist": "Brenda Lee",
+    "url": "https://www.deezer.com/track/593706102",
+    "image": "https://cdn-images.dzcdn.net/images/cover/521a754b5db13dc14c0e28dc3734b3a9/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
-    "rank": 35,
+    "rank": 29,
+    "title": "Feliz Navidad",
+    "artist": "José Feliciano",
+    "url": "https://www.deezer.com/track/991049",
+    "image": "https://cdn-images.dzcdn.net/images/cover/0eb398ac6e1195c3812f45f45aae178c/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 30,
     "title": "My Only Wish (This Year)",
     "artist": "Britney Spears",
     "url": "https://www.deezer.com/track/1122164292",
@@ -1753,11 +1719,51 @@
     "genre_names": []
    },
    {
-    "rank": 36,
+    "rank": 31,
     "title": "The Chipmunk Song (Christmas Don't Be Late) (Remastered 1999)",
     "artist": "Alvin And The Chipmunks",
     "url": "https://www.deezer.com/track/6853919",
     "image": "https://cdn-images.dzcdn.net/images/cover/b4d4e7e2afecefde2fb971a698fc3637/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 32,
+    "title": "Blue Christmas",
+    "artist": "Elvis Presley",
+    "url": "https://www.deezer.com/track/69070914",
+    "image": "https://cdn-images.dzcdn.net/images/cover/41d697e958d3c3d13b8aff7faeddae9d/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 33,
+    "title": "All I Want For Christmas",
+    "artist": "TLC",
+    "url": "https://www.deezer.com/track/371486881",
+    "image": "https://cdn-images.dzcdn.net/images/cover/c6334622232c3073e5afff01c51c90f1/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 34,
+    "title": "Merry Christmas, Happy Holidays",
+    "artist": "*NSYNC",
+    "url": "https://www.deezer.com/track/995572",
+    "image": "https://cdn-images.dzcdn.net/images/cover/b38ad36b5eb5dbf2ab8c7abe96fa5032/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 35,
+    "title": "Little Drummer Boy",
+    "artist": "Low",
+    "url": "https://www.deezer.com/track/62319715",
+    "image": "https://cdn-images.dzcdn.net/images/cover/88453519806816c324caff0b5f29f455/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 36,
+    "title": "I Know I Know",
+    "artist": "STELLA LEFTY",
+    "url": "https://www.deezer.com/track/3968924241",
+    "image": "https://cdn-images.dzcdn.net/images/cover/de65621f938c574d6f8f5676dca2e68e/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
@@ -1770,6 +1776,22 @@
    },
    {
     "rank": 38,
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "url": "https://www.deezer.com/track/13072996",
+    "image": "https://cdn-images.dzcdn.net/images/cover/9de4837c00726dfb2eb6dc893de285a3/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 39,
+    "title": "One More Sleep",
+    "artist": "Leona Lewis",
+    "url": "https://www.deezer.com/track/72435416",
+    "image": "https://cdn-images.dzcdn.net/images/cover/726a05074f3b2581ed446d361422415e/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 40,
     "title": "Christmas Eve / Sarajevo 12/24 (Instrumental)",
     "artist": "Trans-Siberian Orchestra",
     "url": "https://www.deezer.com/track/14615458",
@@ -1777,7 +1799,55 @@
     "genre_names": []
    },
    {
-    "rank": 39,
+    "rank": 41,
+    "title": "Better Me For You (Brown Eyes)",
+    "artist": "Max McNown",
+    "url": "https://www.deezer.com/track/3092229871",
+    "image": "https://cdn-images.dzcdn.net/images/cover/29fc365a0889643be90cc8036861ba52/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 42,
+    "title": "It's Beginning to Look a Lot Like Christmas (with Mitchell Ayres & His Orchestra)",
+    "artist": "Perry Como",
+    "url": "https://www.deezer.com/track/15387877",
+    "image": "https://cdn-images.dzcdn.net/images/cover/fc52c16cba321219f1b04295394448ce/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 43,
+    "title": "Do They Know It's Christmas? (2024 Ultimate Mix)",
+    "artist": "Band Aid",
+    "url": "https://www.deezer.com/track/3097656451",
+    "image": "https://cdn-images.dzcdn.net/images/cover/cfdccc9fdd3d8017b3edc1d6d51a2f63/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 44,
+    "title": "One Wish (For Christmas)",
+    "artist": "Whitney Houston",
+    "url": "https://www.deezer.com/track/13178377",
+    "image": "https://cdn-images.dzcdn.net/images/cover/bd5e8f01282110d880b1a68ae4c3e1ff/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 45,
+    "title": "Be Her",
+    "artist": "Ella Langley",
+    "url": "https://www.deezer.com/track/3834003271",
+    "image": "https://cdn-images.dzcdn.net/images/cover/b1bde069e57968a190b0506aef2b6e3e/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 46,
+    "title": "2000 Miles (2007 Remaster)",
+    "artist": "Pretenders",
+    "url": "https://www.deezer.com/track/740411",
+    "image": "https://cdn-images.dzcdn.net/images/cover/b184a749f169463ba66b9c058d750807/250x250-000000-80-0-0.jpg",
+    "genre_names": []
+   },
+   {
+    "rank": 47,
     "title": "I Knew It, I Knew You (From \"Toy Story 5\")",
     "artist": "Taylor Swift",
     "url": "https://www.deezer.com/track/4058916481",
@@ -1785,55 +1855,7 @@
     "genre_names": []
    },
    {
-    "rank": 40,
-    "title": "All I Want For Christmas",
-    "artist": "TLC",
-    "url": "https://www.deezer.com/track/371486881",
-    "image": "https://cdn-images.dzcdn.net/images/cover/c6334622232c3073e5afff01c51c90f1/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 41,
-    "title": "Merry Christmas, Happy Holidays",
-    "artist": "*NSYNC",
-    "url": "https://www.deezer.com/track/995572",
-    "image": "https://cdn-images.dzcdn.net/images/cover/b38ad36b5eb5dbf2ab8c7abe96fa5032/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 42,
-    "title": "Merry Christmas Baby",
-    "artist": "Otis Redding",
-    "url": "https://www.deezer.com/track/74663420",
-    "image": "https://cdn-images.dzcdn.net/images/cover/8de4e416ba6963510e9ed21b214ce611/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 43,
-    "title": "Little Saint Nick",
-    "artist": "The Beach Boys",
-    "url": "https://www.deezer.com/track/3253485",
-    "image": "https://cdn-images.dzcdn.net/images/cover/b11098f1765d27d99f66e4abf6c24c3c/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 44,
-    "title": "I Know I Know",
-    "artist": "STELLA LEFTY",
-    "url": "https://www.deezer.com/track/3968924241",
-    "image": "https://cdn-images.dzcdn.net/images/cover/de65621f938c574d6f8f5676dca2e68e/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 45,
-    "title": "I Want a Hippopotamus for Christmas (Hippo the Hero)",
-    "artist": "Gayla Peevey",
-    "url": "https://www.deezer.com/track/571387042",
-    "image": "https://cdn-images.dzcdn.net/images/cover/606f180b6b239c79978e024775825c6e/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 46,
+    "rank": 48,
     "title": "Run Rudolph Run",
     "artist": "Chuck Berry",
     "url": "https://www.deezer.com/track/7372854",
@@ -1841,35 +1863,19 @@
     "genre_names": []
    },
    {
-    "rank": 47,
-    "title": "Weekend In Texas",
-    "artist": "Kacey Musgraves",
-    "url": "https://www.deezer.com/track/4358409682",
-    "image": "https://cdn-images.dzcdn.net/images/cover/38e66150f5fd45c959d5395f7dad509c/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
-    "rank": 48,
-    "title": "Dancing In the Dark",
-    "artist": "Bruce Springsteen",
-    "url": "https://www.deezer.com/track/15586246",
-    "image": "https://cdn-images.dzcdn.net/images/cover/106f651bf559796879b90e83c50b3e96/250x250-000000-80-0-0.jpg",
-    "genre_names": []
-   },
-   {
     "rank": 49,
-    "title": "DJ Play A Christmas Song",
-    "artist": "Cher",
-    "url": "https://www.deezer.com/track/2456430565",
-    "image": "https://cdn-images.dzcdn.net/images/cover/e44359fe575378de46d52500e0a9e405/250x250-000000-80-0-0.jpg",
+    "title": "Christmas (Baby Please Come Home)",
+    "artist": "Darlene Love",
+    "url": "https://www.deezer.com/track/13073002",
+    "image": "https://cdn-images.dzcdn.net/images/cover/9de4837c00726dfb2eb6dc893de285a3/250x250-000000-80-0-0.jpg",
     "genre_names": []
    },
    {
     "rank": 50,
-    "title": "Another Drink",
-    "artist": "Marshmello",
-    "url": "https://www.deezer.com/track/4098248331",
-    "image": "https://cdn-images.dzcdn.net/images/cover/d4575025d97dd15fe46e6a77766961ff/250x250-000000-80-0-0.jpg",
+    "title": "Last Christmas (Remastered)",
+    "artist": "Wham!",
+    "url": "https://www.deezer.com/track/15626282",
+    "image": "https://cdn-images.dzcdn.net/images/cover/f22e9e677a2666ba890f0b3bab808e71/250x250-000000-80-0-0.jpg",
     "genre_names": []
    }
   ]
