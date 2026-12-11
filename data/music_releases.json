@@ -1,21 +1,102 @@
 {
- "updated": "2026-12-04 11:11",
+ "updated": "2026-12-11 10:30",
  "regions": {
   "JP": [
    {
-    "id": "6841269747",
-    "title": "Prankstar",
-    "artist": "CODE KUNST",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/jp/album/prankstar/6841269747",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/300x300bb.jpg",
+    "id": "6837226240",
+    "title": "2:FACE - EP",
+    "artist": "TAKARA",
+    "date": "2026-12-10",
+    "url": "https://music.apple.com/jp/album/2-face-ep/6837226240",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/99/43/2a9943bf-19e8-c3a1-c404-ac7fddb4f5ad/26UM1IM45503.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "rnb",
+     "hiphop"
+    ],
+    "genre_names": [
+     "ヒップホップ／ラップ"
+    ]
+   },
+   {
+    "id": "6837049804",
+    "title": "STAR",
+    "artist": "SUPER★DRAGON",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/star/6837049804",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/2f/02/c62f02b1-7cbb-8306-103a-033a38d305a8/29922.jpg/300x300bb.jpg",
+    "genres": [
      "pop"
     ],
     "genre_names": [
-     "K-Pop",
-     "ポップ"
+     "J-Pop",
+     "エレクトロニック"
+    ]
+   },
+   {
+    "id": "6820982093",
+    "title": "イキモノエネジー",
+    "artist": "吉井和哉",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/ikimono-energy/6820982093",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/bc/cb/d8bccb1e-16c2-c314-28ce-fe69c9f10434/26UM1IM27215.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ]
+   },
+   {
+    "id": "6833417825",
+    "title": "冬玉",
+    "artist": "折坂悠太",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/%E5%86%AC%E7%8E%89/6833417825",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/73/7b/0b737b42-7585-b064-68be-4489f1e6507e/711641234821.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6838987093",
+    "title": "ベスト・オブ・東京ディズニーリゾート・ミュージック (リメンバー2026)",
+    "artist": "東京ディズニーリゾート",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/best-of-tokyo-disney-resort-music-remember-2026/6838987093",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/8c/41/088c4100-7d71-39c6-a7aa-71a32214c0bd/26UM1IM48065.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "サウンドトラック"
+    ]
+   },
+   {
+    "id": "6832415683",
+    "title": "HALLELUJAH",
+    "artist": "Yogee New Waves",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/hallelujah/6832415683",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/59/57/9f595774-2636-5dfc-5e93-983ddcd7a47f/4580789795220.png/300x300bb.jpg",
+    "genres": [
+     "indie"
+    ],
+    "genre_names": [
+     "オルタナティブ"
+    ]
+   },
+   {
+    "id": "6842594048",
+    "title": "NITROUS",
+    "artist": "ドン・トリヴァー",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/jp/album/nitrous/6842594048",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "ヒップホップ／ラップ"
     ]
    },
    {
@@ -25,6 +106,20 @@
     "date": "2026-12-02",
     "url": "https://music.apple.com/jp/album/mega-golden/6831446360",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/5c/3c/7d5c3c20-79df-faaa-e899-f3bf1d7154d1/26UM1IM44442.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6827088470",
+    "title": "CUTIE LAND",
+    "artist": "CUTIE STREET",
+    "date": "2026-12-02",
+    "url": "https://music.apple.com/jp/album/cutie-land/6827088470",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/d5/2c/4dd52c96-bc10-a908-2209-7cc91af0b6d4/885288824650.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -61,60 +156,15 @@
     ]
    },
    {
-    "id": "6827088470",
-    "title": "CUTIE LAND",
-    "artist": "CUTIE STREET",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/jp/album/cutie-land/6827088470",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/d5/2c/4dd52c96-bc10-a908-2209-7cc91af0b6d4/885288824650.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ]
-   },
-   {
-    "id": "6833781978",
-    "title": "Whereabouts?",
-    "artist": "SIRUP",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/jp/album/whereabouts/6833781978",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/ff/a0/7dffa021-f35c-0df2-6284-8bb75ab59b17/ANTCD-A0000021590.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B／ソウル"
-    ]
-   },
-   {
-    "id": "6835372650",
-    "title": "総天然色 - EP",
-    "artist": "L'Arc-en-Ciel",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/jp/album/%E7%B7%8F%E5%A4%A9%E7%84%B6%E8%89%B2-ep/6835372650",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/20/aa/4e20aa41-3d65-9b61-caaf-62a540635e6d/4517331102397.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ]
-   },
-   {
-    "id": "6835781570",
-    "title": "Unspecial - The 4th Album",
-    "artist": "テヨン",
+    "id": "6839091071",
+    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+    "artist": "Various Artists",
     "date": "2026-11-30",
-    "url": "https://music.apple.com/jp/album/unspecial-the-4th-album/6835781570",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
+    "url": "https://music.apple.com/jp/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/300x300bb.jpg",
+    "genres": [],
     "genre_names": [
-     "K-Pop",
-     "ポップ"
+     "サウンドトラック"
     ]
    },
    {
@@ -158,48 +208,6 @@
     ],
     "genre_names": [
      "ヒップホップ／ラップ"
-    ]
-   },
-   {
-    "id": "6827027098",
-    "title": "SALT BOY",
-    "artist": "KAITO",
-    "date": "2026-11-25",
-    "url": "https://music.apple.com/jp/album/salt-boy/6827027098",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/5a/d5/b45ad515-fb66-78ba-e7ae-36c17d55a823/26UM1IM15664.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ]
-   },
-   {
-    "id": "6832394162",
-    "title": "ZIP ROCK STAR 2 - EP",
-    "artist": "変態紳士クラブ",
-    "date": "2026-11-25",
-    "url": "https://music.apple.com/jp/album/zip-rock-star-2-ep/6832394162",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/a3/5d/dba35d8a-3643-4f6d-26bd-1ac5f83ba9d4/4580789794940.png/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop",
-     "ヒップホップ／ラップ"
-    ]
-   },
-   {
-    "id": "6837496123",
-    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-    "artist": "Various Artists",
-    "date": "2026-11-23",
-    "url": "https://music.apple.com/jp/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/ba/ce/21bacef9-f185-20d8-6be0-dc5becd7940d/075679545190.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "サウンドトラック"
     ]
    },
    {
@@ -388,33 +396,141 @@
     ]
    },
    {
-    "id": "6818123693",
-    "title": "旅する理由を待ちながら",
-    "artist": "GLAY",
-    "date": "2026-10-21",
-    "url": "https://music.apple.com/jp/album/%E6%97%85%E3%81%99%E3%82%8B%E7%90%86%E7%94%B1%E3%82%92%E5%BE%85%E3%81%A1%E3%81%AA%E3%81%8C%E3%82%89/6818123693",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/21/9f/c5219f08-6e30-0b88-ddb4-6db09c26535e/4524135344052.jpg/300x300bb.jpg",
+    "id": "6819577931",
+    "title": "PARTY TUNE - BEST SELECTION - (25th Anniversary Deluxe Edition)",
+    "artist": "EXILE",
+    "date": "2026-10-12",
+    "url": "https://music.apple.com/jp/album/party-tune-best-selection-25th-anniversary-deluxe-edition/6819577931",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/a5/50/cea550ad-3577-67d0-1a9c-8d71cde2d932/ANTCD-A0000021408.jpg/300x300bb.jpg",
     "genres": [
-     "rock"
+     "pop"
     ],
     "genre_names": [
-     "ロック"
+     "J-Pop"
     ]
    }
   ],
   "US": [
    {
-    "id": "6841807397",
-    "title": "Unplugged Vol. 2 - EP",
-    "artist": "5 Seconds of Summer",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/unplugged-vol-2-ep/6841807397",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/6f/3e/056f3e3c-0b22-c8ec-3a2f-a97cfb599915/26UM1IM47543.rgb.jpg/300x300bb.jpg",
+    "id": "6841659862",
+    "title": "Still Lit",
+    "artist": "Chicken P",
+    "date": "2026-12-08",
+    "url": "https://music.apple.com/us/album/still-lit/6841659862",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/21/e5/d321e523-29c5-c292-211a-4e7d36771558/075679542496.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6839032480",
+    "title": "The Last Sipper (Deluxe)",
+    "artist": "Bally Baby",
+    "date": "2026-12-08",
+    "url": "https://music.apple.com/us/album/the-last-sipper-deluxe/6839032480",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/60/91/da60919c-39f0-1190-135c-21caca0e39ac/ticket.sutvipkx.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6842594048",
+    "title": "NITROUS",
+    "artist": "Don Toliver",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/nitrous/6842594048",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6839383557",
+    "title": "FRESH (Deluxe)",
+    "artist": "Lil Baby",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/fresh-deluxe/6839383557",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/81/69/8481694b-8c73-9dbc-ef7c-1cdce3105259/26UM1IM52376.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6826405056",
+    "title": "Playaz Only Live Once",
+    "artist": "2 Chainz",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/playaz-only-live-once/6826405056",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/b0/56/b8b0569c-3853-3750-e9d3-45bb5b8ad4ac/199316834338_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6830512369",
+    "title": "THE JESUS GENERATION",
+    "artist": "Forrest Frank",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/the-jesus-generation/6830512369",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/5d/b2/aa5db205-ba4f-0c54-a40d-6b7bc4766d02/075679547330.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Christian"
+    ]
+   },
+   {
+    "id": "6818244685",
+    "title": "WOR$T GIRL IN AMERICA / wor$t man in america",
+    "artist": "Slayyyter",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/31/c0/3631c09b-428c-59d9-f2a0-7b93ff0d24a2/196874787007.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "Pop"
+    ]
+   },
+   {
+    "id": "6838871070",
+    "title": "Special Ed",
+    "artist": "Eddie Valero",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/special-ed/6838871070",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a1/0d/1ca10d51-50b5-09b0-ba7b-3c648c9da26f/4139.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6841631966",
+    "title": "Pisteando Con La Regida, Vol. 4",
+    "artist": "Fuerza Regida",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/us/album/pisteando-con-la-regida-vol-4/6841631966",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Latin"
     ]
    },
    {
@@ -430,33 +546,15 @@
     ]
    },
    {
-    "id": "6836507853",
-    "title": "B4 Robert (archive tape)",
-    "artist": "Raq baby",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/us/album/b4-robert-archive-tape/6836507853",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/09/15/68091522-1f11-e82a-8641-1190793c97f1/808391417434.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
+    "id": "6839091071",
+    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+    "artist": "Various Artists",
+    "date": "2026-11-30",
+    "url": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/300x300bb.jpg",
+    "genres": [],
     "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6836598663",
-    "title": "Vault 6 - EP",
-    "artist": "6LACK",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/us/album/vault-6-ep/6836598663",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/f5/5d/50f55dcf-8741-5345-b52e-54aef9f20daf/26UM1IM46954.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "rnb"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap",
-     "R&B/Soul"
+     "Soundtrack"
     ]
    },
    {
@@ -469,18 +567,6 @@
     "genres": [],
     "genre_names": [
      "Latin"
-    ]
-   },
-   {
-    "id": "6837496123",
-    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-    "artist": "Various Artists",
-    "date": "2026-11-23",
-    "url": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/ba/ce/21bacef9-f185-20d8-6be0-dc5becd7940d/075679545190.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Soundtrack"
     ]
    },
    {
@@ -541,46 +627,6 @@
     ]
    },
    {
-    "id": "6814870921",
-    "title": "The Hunger Games: Sunrise on the Reaping - The Album",
-    "artist": "Various Artists",
-    "date": "2026-11-13",
-    "url": "https://music.apple.com/us/album/the-hunger-games-sunrise-on-the-reaping-the-album/6814870921",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/a0/db/dea0db01-b9a7-173e-ccb2-c07c31f634bb/26UM1IM10359.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Soundtrack"
-    ]
-   },
-   {
-    "id": "6832783991",
-    "title": "GMFU",
-    "artist": "Offset",
-    "date": "2026-11-13",
-    "url": "https://music.apple.com/us/album/gmfu/6832783991",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/26/bc/c126bca7-bee0-8d53-c8eb-72d3df9c3731/26UM1IM16316.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6832737653",
-    "title": "FRESH (Bonus Track)",
-    "artist": "Lil Baby",
-    "date": "2026-11-10",
-    "url": "https://music.apple.com/us/album/fresh-bonus-track/6832737653",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/20/5c/a8205c2f-43fa-fb84-8fba-ef55db2275fd/26UM1IM31430.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
     "id": "6825883834",
     "title": "Dying In This House",
     "artist": "Mack Geiger",
@@ -590,6 +636,20 @@
     "genres": [],
     "genre_names": [
      "Country"
+    ]
+   },
+   {
+    "id": "6829221591",
+    "title": "Sweet Action II",
+    "artist": "Jack Harlow",
+    "date": "2026-11-06",
+    "url": "https://music.apple.com/us/album/sweet-action-ii/6829221591",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/3f/e8/443fe891-43ef-1f3d-a2e3-8a2bccae58e0/075679547897.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
     ]
    },
    {
@@ -616,20 +676,6 @@
     "genres": [],
     "genre_names": [
      "Country"
-    ]
-   },
-   {
-    "id": "6800467151",
-    "title": "Mud",
-    "artist": "Remi Wolf",
-    "date": "2026-10-09",
-    "url": "https://music.apple.com/us/album/mud/6800467151",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/c6/db/9ec6db05-040b-4e63-c099-42406602a4e7/26UMGIM96852.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
     ]
    }
   ],
@@ -692,11 +738,301 @@
     ]
    },
    {
+    "id": "6837226240",
+    "title": "2:FACE - EP",
+    "artist": "TAKARA",
+    "date": "2026-12-10",
+    "url": "https://music.apple.com/jp/album/2-face-ep/6837226240",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/99/43/2a9943bf-19e8-c3a1-c404-ac7fddb4f5ad/26UM1IM45503.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "ヒップホップ／ラップ"
+    ]
+   },
+   {
+    "id": "6844928165",
+    "title": "ANTIHERO",
+    "artist": "식케이 & 릴 모쉬핏",
+    "date": "2026-12-10",
+    "url": "https://music.apple.com/kr/album/antihero/6844928165",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/83/21/be832168-d1dc-ac85-d20b-74ce7cc30cad/FrontCoverImage_1.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "음악"
+    ]
+   },
+   {
+    "id": "6837049804",
+    "title": "STAR",
+    "artist": "SUPER★DRAGON",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/star/6837049804",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c6/2f/02/c62f02b1-7cbb-8306-103a-033a38d305a8/29922.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop",
+     "エレクトロニック"
+    ]
+   },
+   {
+    "id": "6820982093",
+    "title": "イキモノエネジー",
+    "artist": "吉井和哉",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/ikimono-energy/6820982093",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/bc/cb/d8bccb1e-16c2-c314-28ce-fe69c9f10434/26UM1IM27215.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ]
+   },
+   {
+    "id": "6833417825",
+    "title": "冬玉",
+    "artist": "折坂悠太",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/%E5%86%AC%E7%8E%89/6833417825",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/73/7b/0b737b42-7585-b064-68be-4489f1e6507e/711641234821.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6838987093",
+    "title": "ベスト・オブ・東京ディズニーリゾート・ミュージック (リメンバー2026)",
+    "artist": "東京ディズニーリゾート",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/best-of-tokyo-disney-resort-music-remember-2026/6838987093",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/8c/41/088c4100-7d71-39c6-a7aa-71a32214c0bd/26UM1IM48065.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "サウンドトラック"
+    ]
+   },
+   {
+    "id": "6832415683",
+    "title": "HALLELUJAH",
+    "artist": "Yogee New Waves",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/jp/album/hallelujah/6832415683",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/59/57/9f595774-2636-5dfc-5e93-983ddcd7a47f/4580789795220.png/300x300bb.jpg",
+    "genres": [
+     "indie"
+    ],
+    "genre_names": [
+     "オルタナティブ"
+    ]
+   },
+   {
+    "id": "6840082277",
+    "title": "PARADIS 404",
+    "artist": "Yamê & Phazz",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/fr/album/paradis-404/6840082277",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/73/47/22734747-655a-73ff-0d4b-20698dd1f102/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6839632152",
+    "title": "Aquellos Vatos - EP",
+    "artist": "Carin leon",
+    "date": "2026-12-09",
+    "url": "https://music.apple.com/mx/album/aquellos-vatos-ep/6839632152",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/16/e6/7316e60c-a79d-ab84-fb47-5416a623ab86/823375624325_Cover.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música latina",
+     "Música"
+    ]
+   },
+   {
+    "id": "6841659862",
+    "title": "Still Lit",
+    "artist": "Chicken P",
+    "date": "2026-12-08",
+    "url": "https://music.apple.com/us/album/still-lit/6841659862",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/21/e5/d321e523-29c5-c292-211a-4e7d36771558/075679542496.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6839032480",
+    "title": "The Last Sipper (Deluxe)",
+    "artist": "Bally Baby",
+    "date": "2026-12-08",
+    "url": "https://music.apple.com/us/album/the-last-sipper-deluxe/6839032480",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/60/91/da60919c-39f0-1190-135c-21caca0e39ac/ticket.sutvipkx.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6841395618",
+    "title": "쉬운생각",
+    "artist": "로꼬",
+    "date": "2026-12-08",
+    "url": "https://music.apple.com/kr/album/easy-thoughts/6841395618",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/0e/f3/180ef38c-bc5d-93f5-167c-643a203facb4/8800388629228_cover.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "음악",
+     "힙합/랩"
+    ]
+   },
+   {
+    "id": "6842315139",
+    "title": "mim",
+    "artist": "뱃사공 & Yosi",
+    "date": "2026-12-08",
+    "url": "https://music.apple.com/kr/album/mim/6842315139",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/2a/0b/282a0b02-87da-ab14-b352-17c68e78d589/26UM1IM55327.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "음악",
+     "힙합/랩"
+    ]
+   },
+   {
+    "id": "6841846828",
+    "title": "Palmen aus Plastik 10",
+    "artist": "Bonez MC & RAF Camora",
+    "date": "2026-12-07",
+    "url": "https://music.apple.com/de/album/palmen-aus-plastik-10/6841846828",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/75/32/757532d9-0283-2267-ec63-9a3ed2230f31/26UM1IM51657.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musik",
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6838185119",
+    "title": "anemoia - EP",
+    "artist": "라쿠나",
+    "date": "2026-12-07",
+    "url": "https://music.apple.com/kr/album/anemoia-ep/6838185119",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/4b/3c/b54b3cbe-2ab3-c52d-6035-c08445d7b18e/887928036508.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "록",
+     "음악"
+    ]
+   },
+   {
+    "id": "6839928088",
+    "title": "Winter Special Album - EP",
+    "artist": "NMIXX",
+    "date": "2026-12-07",
+    "url": "https://music.apple.com/kr/album/winter-special-album-ep/6839928088",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/b2/0c/35b20c51-1c59-0e4f-478a-51462ede44de/8809928959818.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "음악"
+    ]
+   },
+   {
+    "id": "6827718966",
+    "title": "¡Ay Corazón! - EP",
+    "artist": "Yuridia",
+    "date": "2026-12-07",
+    "url": "https://music.apple.com/mx/album/ay-coraz%C3%B3n-ep/6827718966",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/92/2e/92922e3e-fc8b-07fe-5268-e338dd5088ae/196874898819.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música latina",
+     "Música"
+    ]
+   },
+   {
+    "id": "6842594048",
+    "title": "NITROUS",
+    "artist": "Don Toliver",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/nitrous/6842594048",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6839383557",
+    "title": "FRESH (Deluxe)",
+    "artist": "Lil Baby",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/fresh-deluxe/6839383557",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/81/69/8481694b-8c73-9dbc-ef7c-1cdce3105259/26UM1IM52376.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6826405056",
+    "title": "Playaz Only Live Once",
+    "artist": "2 Chainz",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/playaz-only-live-once/6826405056",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/b0/56/b8b0569c-3853-3750-e9d3-45bb5b8ad4ac/199316834338_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6830512369",
+    "title": "THE JESUS GENERATION",
+    "artist": "Forrest Frank",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/the-jesus-generation/6830512369",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/5d/b2/aa5db205-ba4f-0c54-a40d-6b7bc4766d02/075679547330.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Christian"
+    ]
+   },
+   {
     "id": "6818244685",
     "title": "WOR$T GIRL IN AMERICA / wor$t man in america",
     "artist": "Slayyyter",
     "date": "2026-12-04",
-    "url": "https://music.apple.com/gb/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685",
+    "url": "https://music.apple.com/us/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/31/c0/3631c09b-428c-59d9-f2a0-7b93ff0d24a2/196874787007.jpg/300x300bb.jpg",
     "genres": [
      "pop"
@@ -706,33 +1042,277 @@
     ]
    },
    {
-    "id": "6841807397",
-    "title": "Unplugged Vol. 2 - EP",
-    "artist": "5 Seconds of Summer",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/unplugged-vol-2-ep/6841807397",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/6f/3e/056f3e3c-0b22-c8ec-3a2f-a97cfb599915/26UM1IM47543.rgb.jpg/300x300bb.jpg",
+    "id": "6838871070",
+    "title": "Special Ed",
+    "artist": "Eddie Valero",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/us/album/special-ed/6838871070",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a1/0d/1ca10d51-50b5-09b0-ba7b-3c648c9da26f/4139.jpg/300x300bb.jpg",
     "genres": [
-     "pop"
+     "hiphop"
     ],
     "genre_names": [
-     "Pop"
+     "Hip-Hop/Rap"
     ]
    },
    {
-    "id": "6841269747",
-    "title": "Prankstar",
-    "artist": "CODE KUNST",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/jp/album/prankstar/6841269747",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/300x300bb.jpg",
+    "id": "6825754278",
+    "title": "Golden Era Holiday Tape",
+    "artist": "Felix Blume",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/de/album/golden-era-holiday-tape/6825754278",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/96/7e/fc/967efc13-431b-b315-a1ca-a1a8fe514cc8/cover_4062851369893.jpg/300x300bb.jpg",
     "genres": [
-     "rnb",
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6838338552",
+    "title": "F20",
+    "artist": "LACAZETTE",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/de/album/f20/6838338552",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/a3/76/9fa37608-08c3-6944-95c3-6a3397383cb2/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6812797573",
+    "title": "HOME (Live at the Sydney Opera House)",
+    "artist": "Parkway Drive",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/de/album/home-live-at-the-sydney-opera-house/6812797573",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/d4/fa/19d4fa65-e730-9ac7-e71b-8c8e5991e993/0045778816668.png/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "Rock",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6830790898",
+    "title": "ENCORE (Extended Version)",
+    "artist": "Tokio Hotel",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/de/album/encore-extended-version/6830790898",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/2f/7b/972f7b0d-f724-82e8-9daf-19c1bbfc8290/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "indie"
+    ],
+    "genre_names": [
+     "Alternative",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6841193527",
+    "title": "J'peux pas reculer",
+    "artist": "Bouss",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/jpeux-pas-reculer/6841193527",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/17/f8/f717f8a4-ce5d-983a-98af-0f7acbe9c7da/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6838294898",
+    "title": "Rien à prouver",
+    "artist": "Jul",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/rien-%C3%A0-prouver/6838294898",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/bf/59/66bf5991-c76c-bdd7-68cd-0debc406e714/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6830218956",
+    "title": "Mode de vie",
+    "artist": "Mous-K",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/mode-de-vie/6830218956",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/98/6c/70986c00-4adf-624b-16e9-c70b9e7e529f/5056556188926_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6842044292",
+    "title": "Intense",
+    "artist": "Laylow",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/intense/6842044292",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/69/75/37/697537f1-0084-4cb3-8322-8e815b4e958b/196875048374.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musique",
+     "Hip-hop/Rap"
+    ]
+   },
+   {
+    "id": "6836424784",
+    "title": "NO SYSTEM",
+    "artist": "Timar",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/no-system/6836424784",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/e4/36/a8e43635-9c92-d6bb-5e4f-12637cca22f8/26UM1IM47793.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6839332537",
+    "title": "Aller-retour",
+    "artist": "SAM",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/aller-retour/6839332537",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/00/25/150025db-4d78-ab20-9b06-c816a165f5a5/859751990593_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6831609530",
+    "title": "ATLAS 2",
+    "artist": "twinsmatic",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/atlas-2/6831609530",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/52/f1/3c52f110-92b6-c7fc-cadc-0132e4270c44/196874654422.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musique",
+     "Hip-hop/Rap"
+    ]
+   },
+   {
+    "id": "6816015728",
+    "title": "Victoria",
+    "artist": "Ambre",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/victoria/6816015728",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/8d/b9/cb8db986-7b85-ee80-7894-5e1241bdf697/196874809037.jpg/300x300bb.jpg",
+    "genres": [
      "pop"
     ],
     "genre_names": [
-     "K-Pop",
-     "ポップ"
+     "Pop",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6840119294",
+    "title": "BLACK OPS",
+    "artist": "Kodes",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/black-ops/6840119294",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/4a/79/114a79a4-ecf8-8663-7ae8-5b38cb765907/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6827137248",
+    "title": "DJ",
+    "artist": "Jenifer",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/dj/6827137248",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/e3/7b/34e37bfe-194a-37d9-b780-c29200abf3b2/196874919521.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Variété française",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6824509222",
+    "title": "Grand Labyrinthe",
+    "artist": "Feu! Chatterton",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/fr/album/grand-labyrinthe/6824509222",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/c9/af/26c9af06-fbf2-35fb-3385-ec4fe0a48bbc/26UM1IM35370.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Variété française",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6838634324",
+    "title": "WINDMILL",
+    "artist": "Mark Lee",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/kr/album/windmill/6838634324",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/a0/b1/b8a0b18b-d442-6ef4-c3a2-e514410e2759/888272189513_Cover.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "팝",
+     "음악"
+    ]
+   },
+   {
+    "id": "6810548938",
+    "title": "HOME - Live at the Sydney Opera House",
+    "artist": "Parkway Drive",
+    "date": "2026-12-04",
+    "url": "https://music.apple.com/au/album/home-live-at-the-sydney-opera-house/6810548938",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/f1/bb/81f1bb81-d5af-3697-2cb7-a5d226efbc7e/885288552096.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "Rock"
+    ]
+   },
+   {
+    "id": "6841631966",
+    "title": "Pisteando Con La Regida, Vol. 4",
+    "artist": "Fuerza Regida",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/us/album/pisteando-con-la-regida-vol-4/6841631966",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/4a/16/194a16c4-9aa7-3292-b967-a7545adb1552/196875011347.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Latin"
     ]
    },
    {
@@ -764,16 +1344,60 @@
     ]
    },
    {
-    "id": "6841765995",
-    "title": "Viva WS no Modo Prime",
-    "artist": "Wesley Safadão",
+    "id": "6832654928",
+    "title": "MUND KÄMPFT NICHT - EP",
+    "artist": "Bantu Nation, Nu51, G-Mac & Des",
     "date": "2026-12-03",
-    "url": "https://music.apple.com/br/album/viva-ws-no-modo-prime/6841765995",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/6b/4f/166b4fbe-1c0e-fd37-d6dd-8023ac597d93/1200220573677.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/de/album/mund-k%C3%A4mpft-nicht-ep/6832654928",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/de/c7/71dec700-2db1-fcc2-bd0e-4797d6790b4b/26UM1IM43375.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musik",
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6841269747",
+    "title": "Prankstar",
+    "artist": "코드 쿤스트",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/kr/album/prankstar/6841269747",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/7d/f8/5b7df8d8-091e-748c-f992-5994f9650738/FrontCoverImage_1.jpg/300x300bb.jpg",
+    "genres": [
+     "rnb",
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "음악"
+    ]
+   },
+   {
+    "id": "6841532264",
+    "title": "GRUPO FRONTERA - LIVE FROM RED ROCKS (LIVE)",
+    "artist": "Grupo Frontera",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/mx/album/grupo-frontera-live-from-red-rocks-live/6841532264",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/50/b8/3650b8f0-73ea-70a1-7d2c-a6f8226870d5/711641405917.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
-     "Forró",
-     "Música"
+     "Música",
+     "Música latina"
+    ]
+   },
+   {
+    "id": "6837552927",
+    "title": "Las P*tas Aman También (Deluxe)",
+    "artist": "Yeri Mua",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/mx/album/las-p-tas-aman-tambi%C3%A9n-deluxe/6837552927",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/7d/5d/f37d5daf-341a-bfad-1b71-89861f6d0808/196874929698.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música",
+     "Música latina"
     ]
    },
    {
@@ -783,6 +1407,20 @@
     "date": "2026-12-02",
     "url": "https://music.apple.com/jp/album/mega-golden/6831446360",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/5c/3c/7d5c3c20-79df-faaa-e899-f3bf1d7154d1/26UM1IM44442.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6827088470",
+    "title": "CUTIE LAND",
+    "artist": "CUTIE STREET",
+    "date": "2026-12-02",
+    "url": "https://music.apple.com/jp/album/cutie-land/6827088470",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/d5/2c/4dd52c96-bc10-a908-2209-7cc91af0b6d4/885288824650.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -819,117 +1457,6 @@
     ]
    },
    {
-    "id": "6827088470",
-    "title": "CUTIE LAND",
-    "artist": "CUTIE STREET",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/jp/album/cutie-land/6827088470",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/d5/2c/4dd52c96-bc10-a908-2209-7cc91af0b6d4/885288824650.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ]
-   },
-   {
-    "id": "6833781978",
-    "title": "Whereabouts?",
-    "artist": "SIRUP",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/jp/album/whereabouts/6833781978",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7d/ff/a0/7dffa021-f35c-0df2-6284-8bb75ab59b17/ANTCD-A0000021590.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B／ソウル"
-    ]
-   },
-   {
-    "id": "6835372650",
-    "title": "総天然色 - EP",
-    "artist": "L'Arc-en-Ciel",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/jp/album/%E7%B7%8F%E5%A4%A9%E7%84%B6%E8%89%B2-ep/6835372650",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/20/aa/4e20aa41-3d65-9b61-caaf-62a540635e6d/4517331102397.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ]
-   },
-   {
-    "id": "6836824646",
-    "title": "EX NIHILO NIHIL",
-    "artist": "Cherry Pie",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/fr/album/ex-nihilo-nihil/6836824646",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/d3/2d/0dd32d43-e772-91ac-1d3d-65849707ed91/1200220523436.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-hop/Rap",
-     "Musique"
-    ]
-   },
-   {
-    "id": "6837047996",
-    "title": "Legado: Ferrugem Canta Alcione (Ao Vivo)",
-    "artist": "Ferrugem",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/br/album/legado-ferrugem-canta-alcione-ao-vivo/6837047996",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/c9/1b/3cc91b83-9cf4-7f0a-2870-ad6909b65f74/1200220526697.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música"
-    ]
-   },
-   {
-    "id": "6836967401",
-    "title": "Juro que tentei entregar um álbum esse ano mas rolou umas paradas enfim perdas e ganhos em breve.mp3",
-    "artist": "Vulgo FK",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/br/album/juro-que-tentei-entregar-um-%C3%A1lbum-esse-ano-mas-rolou/6836967401",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/ac/fb/2aacfbff-ac74-6746-97e1-863fa9a019b3/196875015901.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Música",
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6841248434",
-    "title": "m@x",
-    "artist": "밀리맥스",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/kr/album/m-x/6841248434",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/66/31/8f66315b-b2b9-55b7-7ac5-abe3c62e4496/888272194135_Cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "힙합/랩",
-     "음악"
-    ]
-   },
-   {
-    "id": "6838297875",
-    "title": "RICH and RUTHLESS - EP",
-    "artist": "Baggh-E SMG, BIG KAY SMG & Farmaan SMG",
-    "date": "2026-12-02",
-    "url": "https://music.apple.com/ca/album/rich-and-ruthless-ep/6838297875",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/97/eb/1697ebd2-1ad5-6363-1d99-0df573f5b392/711641369035.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
     "id": "6830438487",
     "title": "CUANDO SEA GRANDE",
     "artist": "Alleh",
@@ -942,43 +1469,30 @@
     ]
    },
    {
-    "id": "6836287402",
-    "title": "Waking Up The City - The 1st Mini Album",
-    "artist": "EXO-KASE",
-    "date": "2026-12-01",
-    "url": "https://music.apple.com/kr/album/waking-up-the-city-the-1st-mini-album/6836287402",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/8d/9b/d28d9b18-7604-ab30-fd92-55d6ab10a7dc/888735956904.png/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "음악"
-    ]
-   },
-   {
-    "id": "6841075618",
-    "title": "Protocol - EP",
-    "artist": "Pardeep Sran",
-    "date": "2026-12-01",
-    "url": "https://music.apple.com/ca/album/protocol-ep/6841075618",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/b7/2d/97b72d3e-2626-33a7-5fb6-bddfe4dd941f/cover.jpg/300x300bb.jpg",
+    "id": "6839091071",
+    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
+    "artist": "Various Artists",
+    "date": "2026-11-30",
+    "url": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album-deluxe-edition/6839091071",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/1f/50/f01f50e4-ebc8-6b2b-61e8-1912125cd4a5/075679545237.jpg/300x300bb.jpg",
     "genres": [],
-    "genre_names": []
+    "genre_names": [
+     "Soundtrack"
+    ]
    },
    {
     "id": "6835781570",
     "title": "Unspecial - The 4th Album",
-    "artist": "テヨン",
+    "artist": "태연",
     "date": "2026-11-30",
-    "url": "https://music.apple.com/jp/album/unspecial-the-4th-album/6835781570",
+    "url": "https://music.apple.com/kr/album/unspecial-the-4th-album/6835781570",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/56/b1/9256b135-a929-bfc4-607a-b37dd3ea74cc/888735957604.png/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "K-Pop",
-     "ポップ"
+     "음악"
     ]
    },
    {
@@ -992,65 +1506,6 @@
     "genre_names": [
      "OST",
      "음악"
-    ]
-   },
-   {
-    "id": "6837141410",
-    "title": "H.",
-    "artist": "HYOI",
-    "date": "2026-11-30",
-    "url": "https://music.apple.com/kr/album/h/6837141410",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/23/74/da23748e-f0f9-c092-9a2d-c0edd3e49d4a/191953599090.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B/소울",
-     "음악"
-    ]
-   },
-   {
-    "id": "6839373910",
-    "title": "GOOD KID , BAD CHOICES",
-    "artist": "Gagan Kooner",
-    "date": "2026-11-30",
-    "url": "https://music.apple.com/ca/album/good-kid-bad-choices/6839373910",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/b4/79/09b47958-bce2-8b44-2cc8-cc8e0e9c95dd/5064159539816_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
-    ]
-   },
-   {
-    "id": "6836507853",
-    "title": "B4 Robert (archive tape)",
-    "artist": "Raq baby",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/us/album/b4-robert-archive-tape/6836507853",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/68/09/15/68091522-1f11-e82a-8641-1190793c97f1/808391417434.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6836598663",
-    "title": "Vault 6 - EP",
-    "artist": "6LACK",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/us/album/vault-6-ep/6836598663",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/f5/5d/50f55dcf-8741-5345-b52e-54aef9f20daf/26UM1IM46954.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "rnb"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap",
-     "R&B/Soul"
     ]
    },
    {
@@ -1069,37 +1524,9 @@
     "artist": "2Baba",
     "date": "2026-11-27",
     "url": "https://music.apple.com/gb/album/oldest-young-man/6832381363",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/ca/2b/85ca2bfc-1d9b-d002-0a02-eac2f1750aae/0.jpg/300x300bb.jpg",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/3f/1a/343f1a9c-84b4-9a05-a179-05aae96e6612/0.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": []
-   },
-   {
-    "id": "6828171547",
-    "title": "Cannon",
-    "artist": "Chip",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/gb/album/cannon/6828171547",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/81/c5/4e81c5b2-774b-3b1e-c75e-1afba3ddb426/711641098324.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6820456312",
-    "title": "Foreign Tongues, Loose Lips",
-    "artist": "The Rolling Stones",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/gb/album/foreign-tongues-loose-lips/6820456312",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/cd/86/1ccd867e-7def-1fbe-e4d0-90b1cad7936f/26UM1IM29303.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "Rock"
-    ]
    },
    {
     "id": "6822034882",
@@ -1110,51 +1537,6 @@
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/34/f1/b934f111-bd13-569e-2ce7-33ad612fb2bd/26UM1IM26189.rgb.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
-     "Musik"
-    ]
-   },
-   {
-    "id": "6818148729",
-    "title": "o\\i",
-    "artist": "Peter Gabriel",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/o-i/6818148729",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/df/92/58df923b-ea4e-b9d6-65d4-fcaa57013812/PG24_PeterGabriel_OI_3000pxls.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "Rock",
-     "Musik"
-    ]
-   },
-   {
-    "id": "6838821541",
-    "title": "alles gut",
-    "artist": "BHZ",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/alles-gut/6838821541",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/3d/1a/163d1a54-deb1-b3e8-5270-022ddc938826/26UM1IM48753.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Musik",
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6810761923",
-    "title": "Human Grace",
-    "artist": "Morten Harket",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/human-grace/6810761923",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/0e/c7/d90ec7f9-c5a9-6009-00fc-85ae4e5bcfc4/1200214945619.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop",
      "Musik"
     ]
    },
@@ -1174,30 +1556,17 @@
     ]
    },
    {
-    "id": "6810427954",
-    "title": "BONN NUIT",
-    "artist": "PaulK",
+    "id": "6820456312",
+    "title": "Foreign Tongues, Loose Lips",
+    "artist": "The Rolling Stones",
     "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/bonn-nuit/6810427954",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/29/b4/7c29b45f-15fb-98aa-e625-813caaf837b7/196874737187.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/de/album/foreign-tongues-loose-lips/6820456312",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/cd/86/1ccd867e-7def-1fbe-e4d0-90b1cad7936f/26UM1IM29303.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "hiphop"
+     "rock"
     ],
     "genre_names": [
-     "Hip-Hop/Rap",
-     "Musik"
-    ]
-   },
-   {
-    "id": "6814760673",
-    "title": "Neue Welt",
-    "artist": "Schrotthagen",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/neue-welt/6814760673",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5e/a7/8f/5ea78f51-ebac-d5d8-c135-8d2040da5502/26UM1IM20653.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Electronic",
+     "Rock",
      "Musik"
     ]
    },
@@ -1232,21 +1601,6 @@
     ]
    },
    {
-    "id": "6828008046",
-    "title": "NEPHILIM",
-    "artist": "Zed",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/fr/album/nephilim/6828008046",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/a6/8e/d2a68e07-93b5-18d0-3694-685332052800/cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-hop/Rap",
-     "Musique"
-    ]
-   },
-   {
     "id": "6819754748",
     "title": "Le feu, le brasier, le magma",
     "artist": "Marine",
@@ -1260,74 +1614,18 @@
     ]
    },
    {
-    "id": "6792798830",
-    "title": "Fan Service",
-    "artist": "Caballero",
+    "id": "6828008046",
+    "title": "NEPHILIM",
+    "artist": "Zed",
     "date": "2026-11-27",
-    "url": "https://music.apple.com/fr/album/fan-service/6792798830",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/53/4c/96/534c9625-9c61-07df-ae01-1484f4e6e97d/5400863216412_cover.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/fr/album/nephilim/6828008046",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/12/42/a6124243-5c96-df5c-24df-2e9406aa4fcf/cover.jpg/300x300bb.jpg",
     "genres": [
      "hiphop"
     ],
     "genre_names": [
      "Hip-hop/Rap",
      "Musique"
-    ]
-   },
-   {
-    "id": "6832446143",
-    "title": "Les clés de la casa",
-    "artist": "Moha MMZ",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/fr/album/les-cl%C3%A9s-de-la-casa/6832446143",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/64/40/ec6440f8-2059-ec6d-2693-7c0ab2d8fce7/196874929254.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Musique",
-     "Hip-hop/Rap"
-    ]
-   },
-   {
-    "id": "6809460863",
-    "title": "watch out",
-    "artist": "Louane",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/fr/album/watch-out/6809460863",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/24/e0/8824e0b1-8695-e259-62f8-efc81e80a560/26UM1IM11123.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Variété française",
-     "Musique"
-    ]
-   },
-   {
-    "id": "6835530174",
-    "title": "11/12/26 - EP",
-    "artist": "Genezio",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/fr/album/11-12-26-ep/6835530174",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/12/54/6c125420-88db-cb0e-f6cc-5bdc7343bd2a/cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-hop/Rap",
-     "Musique"
-    ]
-   },
-   {
-    "id": "6835637061",
-    "title": "Experts Only 066: Alok (DJ Mix)",
-    "artist": "Alok",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/br/album/experts-only-066-alok-dj-mix/6835637061",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/d4/b8/e4d4b812-be67-ee17-debb-baf017c6bbca/451e8065-6f69-4aa2-a478-bff138121364.png/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Dance",
-     "Música"
     ]
    },
    {
@@ -1341,19 +1639,6 @@
     "genre_names": [
      "음악",
      "힙합/랩"
-    ]
-   },
-   {
-    "id": "6839447898",
-    "title": "그 마음은 곧, 평화",
-    "artist": "오월오일",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/kr/album/peace-isnt-it/6839447898",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/a2/92/e3a29246-0798-e5c8-50eb-96da2056b55f/888272193886_Cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "록",
-     "음악"
     ]
    },
    {
@@ -1381,20 +1666,6 @@
     ],
     "genre_names": [
      "Metal",
-     "Rock"
-    ]
-   },
-   {
-    "id": "6829609031",
-    "title": "Head Injuries (Live At Selina's)",
-    "artist": "Midnight Oil",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/au/album/head-injuries-live-at-selinas/6829609031",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/98/0c/fc980c85-db4c-78d8-4a4e-ac0b5c1e9aff/196874597514.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
      "Rock"
     ]
    },
@@ -1438,35 +1709,6 @@
     "genre_names": [
      "Musik",
      "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6833131438",
-    "title": "De Ponta A Ponta Em Barretos (Ao Vivo / Vol.1)",
-    "artist": "Felipe Araújo",
-    "date": "2026-11-26",
-    "url": "https://music.apple.com/br/album/de-ponta-a-ponta-em-barretos-ao-vivo-vol-1/6833131438",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/5e/3a/965e3a91-ba29-7a28-05c1-398897eca9b8/26UM1IM43849.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
-    ]
-   },
-   {
-    "id": "6837044761",
-    "title": "WAVY BABY",
-    "artist": "Colde",
-    "date": "2026-11-26",
-    "url": "https://music.apple.com/kr/album/wavy-baby/6837044761",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/e6/b5/e9e6b5ae-0ad8-d62c-d5c5-efa6cb4879e7/8804775414299.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb",
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "음악"
     ]
    },
    {
@@ -1526,36 +1768,6 @@
     ]
    },
    {
-    "id": "6827027098",
-    "title": "SALT BOY",
-    "artist": "KAITO",
-    "date": "2026-11-25",
-    "url": "https://music.apple.com/jp/album/salt-boy/6827027098",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/5a/d5/b45ad515-fb66-78ba-e7ae-36c17d55a823/26UM1IM15664.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ]
-   },
-   {
-    "id": "6832394162",
-    "title": "ZIP ROCK STAR 2 - EP",
-    "artist": "変態紳士クラブ",
-    "date": "2026-11-25",
-    "url": "https://music.apple.com/jp/album/zip-rock-star-2-ep/6832394162",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/a3/5d/dba35d8a-3643-4f6d-26bd-1ac5f83ba9d4/4580789794940.png/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop",
-     "ヒップホップ／ラップ"
-    ]
-   },
-   {
     "id": "6830586251",
     "title": "33",
     "artist": "혁오",
@@ -1565,46 +1777,6 @@
     "genres": [],
     "genre_names": [
      "얼터너티브",
-     "음악"
-    ]
-   },
-   {
-    "id": "6837004086",
-    "title": "Para Todas do Job, Vol. 2",
-    "artist": "Orochi & Mc GP",
-    "date": "2026-11-24",
-    "url": "https://music.apple.com/br/album/para-todas-do-job-vol-2/6837004086",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/71/d5/ef71d577-9fb6-5b5f-b104-35b06eb3f809/0.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap",
-     "Música"
-    ]
-   },
-   {
-    "id": "6837496123",
-    "title": "Grand Theft Auto VI: The Album (Deluxe Edition)",
-    "artist": "Various Artists",
-    "date": "2026-11-23",
-    "url": "https://music.apple.com/us/album/grand-theft-auto-vi-the-album-deluxe-edition/6837496123",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/ba/ce/21bacef9-f185-20d8-6be0-dc5becd7940d/075679545190.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Soundtrack"
-    ]
-   },
-   {
-    "id": "6837136776",
-    "title": "風流苦生 - EP",
-    "artist": "술탄 오브 더 디스코",
-    "date": "2026-11-23",
-    "url": "https://music.apple.com/kr/album/the-art-of-suffering-ep/6837136776",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/58/31/7258310c-d93b-ad20-4371-02ad84b5b0c5/8800430250806.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "댄스",
      "음악"
     ]
    },
@@ -1725,36 +1897,6 @@
     ]
    },
    {
-    "id": "6831860219",
-    "title": "ZAZA",
-    "artist": "IZA",
-    "date": "2026-11-20",
-    "url": "https://music.apple.com/br/album/zaza/6831860219",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/e1/07/d1e1078d-ee86-8ca9-4236-da4a93964fc2/1200220455881.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Música",
-     "Pop"
-    ]
-   },
-   {
-    "id": "6814546440",
-    "title": "Live in Mexico City",
-    "artist": "Rammstein",
-    "date": "2026-11-20",
-    "url": "https://music.apple.com/mx/album/live-in-mexico-city/6814546440",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/69/8b/01698b72-2bc4-c4fc-1c98-0d2207db8758/26UM1IM21373.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "Rock",
-     "Música"
-    ]
-   },
-   {
     "id": "6830737440",
     "title": "M.I.L.S 4 (Deluxe Edition)",
     "artist": "Ninho",
@@ -1767,44 +1909,6 @@
     "genre_names": [
      "Hip-hop/Rap",
      "Musique"
-    ]
-   },
-   {
-    "id": "6832598390",
-    "title": "Manuscritos, Capítulo II",
-    "artist": "Marília Mendonça",
-    "date": "2026-11-19",
-    "url": "https://music.apple.com/br/album/manuscritos-cap%C3%ADtulo-ii/6832598390",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/d2/ec/dad2ecdc-12a6-af80-32ae-0319c401779e/196874977620.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
-    ]
-   },
-   {
-    "id": "6837033768",
-    "title": "Balaio 2 (Ao Vivo) [feat. Panda & Nattan]",
-    "artist": "Ícaro e Gilmar, Xand Avião, Humberto & Ronaldo & Zé Vaqueiro",
-    "date": "2026-11-19",
-    "url": "https://music.apple.com/br/album/balaio-2-ao-vivo-feat-panda-nattan/6837033768",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/a2/3c/27a23cc0-ee2c-7515-9569-8fd37b4f0621/711641359654.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música"
-    ]
-   },
-   {
-    "id": "6830378790",
-    "title": "Ilha do Arrocha (Ao Vivo)",
-    "artist": "Netto Brito",
-    "date": "2026-11-19",
-    "url": "https://music.apple.com/br/album/ilha-do-arrocha-ao-vivo/6830378790",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/4b/cf/dc4bcf6b-d36f-bee5-23a5-7150576d2466/1200220431960.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
     ]
    },
    {
@@ -1832,19 +1936,6 @@
     ],
     "genre_names": [
      "J-Pop"
-    ]
-   },
-   {
-    "id": "6831053751",
-    "title": "Red Bottom",
-    "artist": "Riggy",
-    "date": "2026-11-17",
-    "url": "https://music.apple.com/kr/album/red-bottom/6831053751",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/a1/0f/12a10f2f-a3e2-f1ae-ef90-ae5feb3f05c2/859750380357_cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "힙합/랩",
-     "음악"
     ]
    },
    {
@@ -1920,32 +2011,6 @@
     ]
    },
    {
-    "id": "6814870921",
-    "title": "The Hunger Games: Sunrise on the Reaping - The Album",
-    "artist": "Various Artists",
-    "date": "2026-11-13",
-    "url": "https://music.apple.com/us/album/the-hunger-games-sunrise-on-the-reaping-the-album/6814870921",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/a0/db/dea0db01-b9a7-173e-ccb2-c07c31f634bb/26UM1IM10359.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Soundtrack"
-    ]
-   },
-   {
-    "id": "6832783991",
-    "title": "GMFU",
-    "artist": "Offset",
-    "date": "2026-11-13",
-    "url": "https://music.apple.com/us/album/gmfu/6832783991",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/26/bc/c126bca7-bee0-8d53-c8eb-72d3df9c3731/26UM1IM16316.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
     "id": "6817852976",
     "title": "DIKKE WEIHNACHTEN",
     "artist": "DIKKA",
@@ -1955,21 +2020,6 @@
     "genres": [],
     "genre_names": [
      "Musik für Kinder",
-     "Musik"
-    ]
-   },
-   {
-    "id": "6815700513",
-    "title": "Bleib mir",
-    "artist": "Pur",
-    "date": "2026-11-13",
-    "url": "https://music.apple.com/de/album/bleib-mir/6815700513",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/cb/b5/30cbb57f-1cf8-274e-f8e9-559849da05ff/26UMGIM90592.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop",
      "Musik"
     ]
    },
@@ -2019,12 +2069,12 @@
     ]
    },
    {
-    "id": "6833766775",
-    "title": "BLINK TWICE - EP",
-    "artist": "Sukha",
+    "id": "6814870921",
+    "title": "The Hunger Games: Sunrise on the Reaping - The Album",
+    "artist": "Various Artists",
     "date": "2026-11-13",
-    "url": "https://music.apple.com/ca/album/blink-twice-ep/6833766775",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/a9/f1/f8a9f106-b5d8-2bab-ca09-d452fff24ed0/823375596417_Cover.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/au/album/the-hunger-games-sunrise-on-the-reaping-the-album/6814870921",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/a0/db/dea0db01-b9a7-173e-ccb2-c07c31f634bb/26UM1IM10359.rgb.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": []
    },
@@ -2054,20 +2104,6 @@
     ],
     "genre_names": [
      "J-Pop"
-    ]
-   },
-   {
-    "id": "6832737653",
-    "title": "FRESH (Bonus Track)",
-    "artist": "Lil Baby",
-    "date": "2026-11-10",
-    "url": "https://music.apple.com/us/album/fresh-bonus-track/6832737653",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a8/20/5c/a8205c2f-43fa-fb84-8fba-ef55db2275fd/26UM1IM31430.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
     ]
    },
    {
@@ -2155,17 +2191,17 @@
     ]
    },
    {
-    "id": "6805055407",
-    "title": "Airplane Mode",
-    "artist": "James Blunt",
+    "id": "6829221591",
+    "title": "Sweet Action II",
+    "artist": "Jack Harlow",
     "date": "2026-11-06",
-    "url": "https://music.apple.com/gb/album/airplane-mode/6805055407",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/us/album/sweet-action-ii/6829221591",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/3f/e8/443fe891-43ef-1f3d-a2e3-8a2bccae58e0/075679547897.jpg/300x300bb.jpg",
     "genres": [
-     "pop"
+     "hiphop"
     ],
     "genre_names": [
-     "Pop"
+     "Hip-Hop/Rap"
     ]
    },
    {
@@ -2183,6 +2219,20 @@
     ]
    },
    {
+    "id": "6805055407",
+    "title": "Airplane Mode",
+    "artist": "James Blunt",
+    "date": "2026-11-06",
+    "url": "https://music.apple.com/gb/album/airplane-mode/6805055407",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/8e/2b/178e2b94-8f53-74b8-3642-7ef36502d5f5/1200214944070.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop"
+    ]
+   },
+   {
     "id": "6817874931",
     "title": "The Fork and Knife",
     "artist": "Skepta",
@@ -2194,20 +2244,6 @@
     ],
     "genre_names": [
      "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6800026500",
-    "title": "Dead Company",
-    "artist": "Royal Blood",
-    "date": "2026-11-06",
-    "url": "https://music.apple.com/gb/album/dead-company/6800026500",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/a4/de/71a4de9a-a29a-56cc-ffa9-102f6ca76a43/1200214816384.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "Rock"
     ]
    },
    {
@@ -2239,33 +2275,6 @@
     ]
    },
    {
-    "id": "6832354979",
-    "title": "Euphoria - EP",
-    "artist": "Ivy Skye",
-    "date": "2026-11-06",
-    "url": "https://music.apple.com/br/album/euphoria-ep/6832354979",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/fd/c4/55fdc4b0-1c04-1d7f-e4ea-e2949324b598/artwork.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop",
-     "Música"
-    ]
-   },
-   {
-    "id": "6828607811",
-    "title": "Outlier - EP",
-    "artist": "Sam Barber",
-    "date": "2026-11-06",
-    "url": "https://music.apple.com/ca/album/outlier-ep/6828607811",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/65/c6/f6/65c6f691-bd12-f1d9-6ebe-4765ae4d80a8/075679551535.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
-    ]
-   },
-   {
     "id": "1876509416",
     "title": "DUMAN",
     "artist": "Summer Cem",
@@ -2281,19 +2290,6 @@
     ]
    },
    {
-    "id": "6823799186",
-    "title": "No Sentimento em Brasília Vol. 1 (Ao Vivo)",
-    "artist": "Felipe e Rodrigo",
-    "date": "2026-11-05",
-    "url": "https://music.apple.com/br/album/no-sentimento-em-bras%C3%ADlia-vol-1-ao-vivo/6823799186",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/05/5c/f0055c6d-16b0-f331-058e-703fd7b52590/1200220331840.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
-    ]
-   },
-   {
     "id": "6830187889",
     "title": "A Veces Solo Me Divierto",
     "artist": "Duki",
@@ -2304,6 +2300,63 @@
     "genre_names": [
      "Música",
      "Música latina"
+    ]
+   },
+   {
+    "id": "6827385362",
+    "title": "PURE",
+    "artist": "キタニタツヤ",
+    "date": "2026-11-04",
+    "url": "https://music.apple.com/jp/album/pure/6827385362",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/3e/94/3b3e9410-3529-a44d-8c24-2c6d0177e9aa/4547366862577.jpg/300x300bb.jpg",
+    "genres": [
+     "indie"
+    ],
+    "genre_names": [
+     "オルタナティブ"
+    ]
+   },
+   {
+    "id": "6817729828",
+    "title": "BE:4U",
+    "artist": "BE:FIRST",
+    "date": "2026-11-03",
+    "url": "https://music.apple.com/jp/album/be-4u/6817729828",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/f2/36/edf236d5-4773-2ad5-94ce-42f1f400b296/ANTCD-A0000020993.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6828335122",
+    "title": "PULSE - EP",
+    "artist": "리센느",
+    "date": "2026-11-03",
+    "url": "https://music.apple.com/kr/album/pulse-ep/6828335122",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/df/b7/b3dfb7ba-715f-1f5a-5528-eb82acd5225a/888272191394_Cover.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "음악"
+    ]
+   },
+   {
+    "id": "6827763091",
+    "title": "BETTER OVER TIME",
+    "artist": "BigXthaPlug",
+    "date": "2026-11-02",
+    "url": "https://music.apple.com/us/album/better-over-time/6827763091",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/30/e2/f230e2c5-8527-184a-12f7-442f85567061/711209295424.png/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
     ]
    }
   ]
