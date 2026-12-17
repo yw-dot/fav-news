@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 18:45",
+ "updated": "2026-12-17 11:08",
  "regions": {
   "JP": [
    {
@@ -108,17 +108,17 @@
     "rank": 7
    },
    {
-    "id": "1739088799",
-    "title": "ライラック",
-    "artist": "Mrs. GREEN APPLE",
-    "date": "2024-04-12",
-    "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%A9%E3%83%83%E3%82%AF/1739088465?i=1739088799",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/3b/b2/4c3bb247-3be8-0c57-aa9a-7f1775a7b7a8/24UMGIM32931.rgb.jpg/300x300bb.jpg",
+    "id": "1451567627",
+    "title": "クリスマスソング",
+    "artist": "back number",
+    "date": "2015-11-18",
+    "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%BD%E3%83%B3%E3%82%B0/1451567625?i=1451567627",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/ec/e8/29ece87b-ca51-50eb-30a5-6b3efdeb8767/00602577303920.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "rock"
+     "pop"
     ],
     "genre_names": [
-     "ロック"
+     "J-Pop"
     ],
     "rank": 8
    },
@@ -138,51 +138,19 @@
     "rank": 9
    },
    {
-    "id": "6803148739",
-    "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
-    "artist": "YAO",
-    "date": "2026-09-04",
-    "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%B5%E3%82%8C%E3%81%9F%E4%B8%96%E7%95%8C%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB-feat-awich-chico-carlito-one-ok-rock-paledusk/6803148720?i=6803148739",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/d5/a6/fad5a6d5-60b1-4ba3-3da9-be47bb3b7d68/4550759798070_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "rock"
-    ],
-    "genre_names": [
-     "ロック",
-     "ヒップホップ／ラップ"
-    ],
-    "rank": 10
-   },
-   {
-    "id": "1451567627",
-    "title": "クリスマスソング",
-    "artist": "back number",
-    "date": "2015-11-18",
-    "url": "https://music.apple.com/jp/album/%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%82%BD%E3%83%B3%E3%82%B0/1451567625?i=1451567627",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/29/ec/e8/29ece87b-ca51-50eb-30a5-6b3efdeb8767/00602577303920.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 11
-   },
-   {
-    "id": "6788211810",
-    "title": "Brand New",
+    "id": "1739088799",
+    "title": "ライラック",
     "artist": "Mrs. GREEN APPLE",
-    "date": "2026-07-13",
-    "url": "https://music.apple.com/jp/album/brand-new/6788211807?i=6788211810",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/300x300bb.jpg",
+    "date": "2024-04-12",
+    "url": "https://music.apple.com/jp/album/%E3%83%A9%E3%82%A4%E3%83%A9%E3%83%83%E3%82%AF/1739088465?i=1739088799",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/3b/b2/4c3bb247-3be8-0c57-aa9a-7f1775a7b7a8/24UMGIM32931.rgb.jpg/300x300bb.jpg",
     "genres": [
      "rock"
     ],
     "genre_names": [
      "ロック"
     ],
-    "rank": 12
+    "rank": 10
    },
    {
     "id": "1451570480",
@@ -197,37 +165,39 @@
     "genre_names": [
      "J-Pop"
     ],
+    "rank": 11
+   },
+   {
+    "id": "6803148739",
+    "title": "ありふれた世界の果てに (feat. Awich, CHICO CARLITO, ONE OK ROCK & Paledusk)",
+    "artist": "YAO",
+    "date": "2026-09-04",
+    "url": "https://music.apple.com/jp/album/%E3%81%82%E3%82%8A%E3%81%B5%E3%82%8C%E3%81%9F%E4%B8%96%E7%95%8C%E3%81%AE%E6%9E%9C%E3%81%A6%E3%81%AB-feat-awich-chico-carlito-one-ok-rock-paledusk/6803148720?i=6803148739",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/d5/a6/fad5a6d5-60b1-4ba3-3da9-be47bb3b7d68/4550759798070_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop",
+     "rock"
+    ],
+    "genre_names": [
+     "ロック",
+     "ヒップホップ／ラップ"
+    ],
+    "rank": 12
+   },
+   {
+    "id": "6788211810",
+    "title": "Brand New",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2026-07-13",
+    "url": "https://music.apple.com/jp/album/brand-new/6788211807?i=6788211810",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/a0/b6/41a0b6b9-a720-25e5-fc69-7e9c3ca1296e/26UMGIM73217.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ],
     "rank": 13
-   },
-   {
-    "id": "1869537742",
-    "title": "爆裂愛してる",
-    "artist": "M!LK",
-    "date": "2026-02-18",
-    "url": "https://music.apple.com/jp/album/%E7%88%86%E8%A3%82%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1869537741?i=1869537742",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/b1/53/45b153d5-e943-6cd9-620e-0a4c66b7525b/VEATP-45199.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 14
-   },
-   {
-    "id": "1837658529",
-    "title": "IRIS OUT",
-    "artist": "米津玄師",
-    "date": "2025-09-15",
-    "url": "https://music.apple.com/jp/album/iris-out/1837658528?i=1837658529",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f9/f1/e0f9f1f3-a088-b28d-6760-a28accabc705/4547366775181.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 15
    },
    {
     "id": "1451567751",
@@ -242,15 +212,45 @@
     "genre_names": [
      "J-Pop"
     ],
+    "rank": 14
+   },
+   {
+    "id": "1869537742",
+    "title": "爆裂愛してる",
+    "artist": "M!LK",
+    "date": "2026-02-18",
+    "url": "https://music.apple.com/jp/album/%E7%88%86%E8%A3%82%E6%84%9B%E3%81%97%E3%81%A6%E3%82%8B/1869537741?i=1869537742",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/b1/53/45b153d5-e943-6cd9-620e-0a4c66b7525b/VEATP-45199.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 15
+   },
+   {
+    "id": "1837658529",
+    "title": "IRIS OUT",
+    "artist": "米津玄師",
+    "date": "2025-09-15",
+    "url": "https://music.apple.com/jp/album/iris-out/1837658528?i=1837658529",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f9/f1/e0f9f1f3-a088-b28d-6760-a28accabc705/4547366775181.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
     "rank": 16
    },
    {
-    "id": "6824399888",
-    "title": "ザッツ!超常",
-    "artist": "M!LK",
-    "date": "2026-10-26",
-    "url": "https://music.apple.com/jp/album/%E3%82%B6%E3%83%83%E3%83%84-%E8%B6%85%E5%B8%B8/6824399887?i=6824399888",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/64/fb/7e64fb04-5523-7ddc-b493-c0696a55c7ec/VEATP-46003.jpg/300x300bb.jpg",
+    "id": "1456063581",
+    "title": "HAPPY BIRTHDAY",
+    "artist": "back number",
+    "date": "2019-02-19",
+    "url": "https://music.apple.com/jp/album/happy-birthday/1456062834?i=1456063581",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/22/2e/38222e54-54dd-aa06-0e39-e0a0c0719752/00602577530418.rgb.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -260,12 +260,12 @@
     "rank": 17
    },
    {
-    "id": "1456063581",
-    "title": "HAPPY BIRTHDAY",
-    "artist": "back number",
-    "date": "2019-02-19",
-    "url": "https://music.apple.com/jp/album/happy-birthday/1456062834?i=1456063581",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/22/2e/38222e54-54dd-aa06-0e39-e0a0c0719752/00602577530418.rgb.jpg/300x300bb.jpg",
+    "id": "6824399888",
+    "title": "ザッツ!超常",
+    "artist": "M!LK",
+    "date": "2026-10-26",
+    "url": "https://music.apple.com/jp/album/%E3%82%B6%E3%83%83%E3%83%84-%E8%B6%85%E5%B8%B8/6824399887?i=6824399888",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/64/fb/7e64fb04-5523-7ddc-b493-c0696a55c7ec/VEATP-46003.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -305,21 +305,6 @@
     "rank": 20
    },
    {
-    "id": "1867354081",
-    "title": "lulu.",
-    "artist": "Mrs. GREEN APPLE",
-    "date": "2026-01-12",
-    "url": "https://music.apple.com/jp/album/lulu/1867354077?i=1867354081",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/57/00/0c570009-660c-0faa-c53b-8f06ce2b04ea/25UM2IM10507.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ],
-    "rank": 21
-   },
-   {
     "id": "913803072",
     "title": "Love Options",
     "artist": "BESTie",
@@ -333,18 +318,35 @@
      "K-Pop",
      "ポップ"
     ],
+    "rank": 21
+   },
+   {
+    "id": "6843905102",
+    "title": "春が灯り - When Spring Glows",
+    "artist": "米津玄師",
+    "date": "2026-12-14",
+    "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%8C%E7%81%AF%E3%82%8A-when-spring-glows/6843904842?i=6843905102",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/03/89/56038996-1e40-e889-59f4-1a63dadca668/4547366871708.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
     "rank": 22
    },
    {
-    "id": "585972803",
-    "title": "All I Want for Christmas Is You",
-    "artist": "マライア・キャリー",
-    "date": "1994-10-28",
-    "url": "https://music.apple.com/jp/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
-    "genres": [],
+    "id": "1867354081",
+    "title": "lulu.",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2026-01-12",
+    "url": "https://music.apple.com/jp/album/lulu/1867354077?i=1867354081",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/57/00/0c570009-660c-0faa-c53b-8f06ce2b04ea/25UM2IM10507.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
     "genre_names": [
-     "ホリデー"
+     "ロック"
     ],
     "rank": 23
    },
@@ -364,6 +366,19 @@
     "rank": 24
    },
    {
+    "id": "585972803",
+    "title": "All I Want for Christmas Is You",
+    "artist": "マライア・キャリー",
+    "date": "1994-10-28",
+    "url": "https://music.apple.com/jp/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "ホリデー"
+    ],
+    "rank": 25
+   },
+   {
     "id": "1892738152",
     "title": "BPM (feat. KREVA)",
     "artist": "Kvi Baba",
@@ -378,7 +393,7 @@
      "ヒップホップ／ラップ",
      "J-Pop"
     ],
-    "rank": 25
+    "rank": 26
    },
    {
     "id": "1821849522",
@@ -387,21 +402,6 @@
     "date": "2025-07-14",
     "url": "https://music.apple.com/jp/album/blue-jeans/1821849174?i=1821849522",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d0/c4/4d/d0c44ddb-0fd9-ef8c-7839-33a103cb08dc/4547366759990.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 26
-   },
-   {
-    "id": "6843905102",
-    "title": "春が灯り - When Spring Glows",
-    "artist": "米津玄師",
-    "date": "2026-12-14",
-    "url": "https://music.apple.com/jp/album/%E6%98%A5%E3%81%8C%E7%81%AF%E3%82%8A-when-spring-glows/6843904842?i=6843905102",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/03/89/56038996-1e40-e889-59f4-1a63dadca668/4547366871708.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -441,21 +441,6 @@
     "rank": 29
    },
    {
-    "id": "1446781787",
-    "title": "マリーゴールド",
-    "artist": "あいみょん",
-    "date": "2018-07-18",
-    "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89/1446781785?i=1446781787",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/3b/f6/3c3bf6e8-1947-347e-f6f0-c857ca4c026f/190295490089.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 30
-   },
-   {
     "id": "1579439168",
     "title": "水平線",
     "artist": "back number",
@@ -468,37 +453,22 @@
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 31
+    "rank": 30
    },
    {
-    "id": "6785734870",
-    "title": "マイオンリー",
-    "artist": "SixTONES",
-    "date": "2026-07-12",
-    "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%AA%E3%83%BC/6785734869?i=6785734870",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/28/43/be284309-bce7-bfc4-a1a8-90a6712b1b8f/4547366834611.jpg/300x300bb.jpg",
+    "id": "1446781787",
+    "title": "マリーゴールド",
+    "artist": "あいみょん",
+    "date": "2018-07-18",
+    "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%83%AA%E3%83%BC%E3%82%B4%E3%83%BC%E3%83%AB%E3%83%89/1446781785?i=1446781787",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3c/3b/f6/3c3bf6e8-1947-347e-f6f0-c857ca4c026f/190295490089.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 32
-   },
-   {
-    "id": "6808172970",
-    "title": "共犯",
-    "artist": "Mrs. GREEN APPLE",
-    "date": "2026-09-30",
-    "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF/6808172946?i=6808172970",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ],
-    "rank": 33
+    "rank": 31
    },
    {
     "id": "1300670407",
@@ -513,52 +483,37 @@
     "genre_names": [
      "J-Pop"
     ],
+    "rank": 32
+   },
+   {
+    "id": "6785734870",
+    "title": "マイオンリー",
+    "artist": "SixTONES",
+    "date": "2026-07-12",
+    "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%A4%E3%82%AA%E3%83%B3%E3%83%AA%E3%83%BC/6785734869?i=6785734870",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/28/43/be284309-bce7-bfc4-a1a8-90a6712b1b8f/4547366834611.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 33
+   },
+   {
+    "id": "6808172970",
+    "title": "共犯",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2026-09-30",
+    "url": "https://music.apple.com/jp/album/%E5%85%B1%E7%8A%AF/6808172946?i=6808172970",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/cc/da/d9ccdae5-6251-b671-dbf3-5b0508dc52ad/26UM1IM13923.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ],
     "rank": 34
-   },
-   {
-    "id": "1803063210",
-    "title": "ROSE",
-    "artist": "HANA",
-    "date": "2025-04-02",
-    "url": "https://music.apple.com/jp/album/rose/1803063207?i=1803063210",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 35
-   },
-   {
-    "id": "6792630529",
-    "title": "恋、はじめました。",
-    "artist": "=LOVE",
-    "date": "2026-08-04",
-    "url": "https://music.apple.com/jp/album/%E6%81%8B-%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F/6792630528?i=6792630529",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/e8/31/4ce831bc-d6ef-bd1d-ecb4-1768b26bffe3/4547366839838.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 36
-   },
-   {
-    "id": "1794066813",
-    "title": "とくべチュ、して",
-    "artist": "=LOVE",
-    "date": "2025-02-10",
-    "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8F%E3%81%B9%E3%83%81%E3%83%A5-%E3%81%97%E3%81%A6/1794066812?i=1794066813",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/7f/83/647f8398-9ac9-21f6-49cc-bec4e9723637/4547366732757.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 37
    },
    {
     "id": "6799944400",
@@ -574,22 +529,7 @@
      "J-Pop",
      "ポップ"
     ],
-    "rank": 38
-   },
-   {
-    "id": "1681600508",
-    "title": "ケセラセラ",
-    "artist": "Mrs. GREEN APPLE",
-    "date": "2023-04-25",
-    "url": "https://music.apple.com/jp/album/%E3%82%B1%E3%82%BB%E3%83%A9%E3%82%BB%E3%83%A9/1681600496?i=1681600508",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/22/db/2522db04-1404-086a-c8a2-253484030b36/23UMGIM37150.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ],
-    "rank": 39
+    "rank": 35
    },
    {
     "id": "1790599512",
@@ -604,22 +544,67 @@
     "genre_names": [
      "ロック"
     ],
-    "rank": 40
+    "rank": 36
    },
    {
-    "id": "1807959956",
-    "title": "夢中",
-    "artist": "BE:FIRST",
-    "date": "2025-04-25",
-    "url": "https://music.apple.com/jp/album/%E5%A4%A2%E4%B8%AD/1807959955?i=1807959956",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/ed/cc/d8edcca9-78f5-92ed-ff2f-145866ad2f51/ANTCD-A0000016484.jpg/300x300bb.jpg",
+    "id": "1803063210",
+    "title": "ROSE",
+    "artist": "HANA",
+    "date": "2025-04-02",
+    "url": "https://music.apple.com/jp/album/rose/1803063207?i=1803063210",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/f9/06/5bf9064c-9e3c-005f-22c8-0ad331a55c84/4547366741339.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 41
+    "rank": 37
+   },
+   {
+    "id": "1794066813",
+    "title": "とくべチュ、して",
+    "artist": "=LOVE",
+    "date": "2025-02-10",
+    "url": "https://music.apple.com/jp/album/%E3%81%A8%E3%81%8F%E3%81%B9%E3%83%81%E3%83%A5-%E3%81%97%E3%81%A6/1794066812?i=1794066813",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/64/7f/83/647f8398-9ac9-21f6-49cc-bec4e9723637/4547366732757.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 38
+   },
+   {
+    "id": "6792630529",
+    "title": "恋、はじめました。",
+    "artist": "=LOVE",
+    "date": "2026-08-04",
+    "url": "https://music.apple.com/jp/album/%E6%81%8B-%E3%81%AF%E3%81%98%E3%82%81%E3%81%BE%E3%81%97%E3%81%9F/6792630528?i=6792630529",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/e8/31/4ce831bc-d6ef-bd1d-ecb4-1768b26bffe3/4547366839838.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 39
+   },
+   {
+    "id": "1681600508",
+    "title": "ケセラセラ",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2023-04-25",
+    "url": "https://music.apple.com/jp/album/%E3%82%B1%E3%82%BB%E3%83%A9%E3%82%BB%E3%83%A9/1681600496?i=1681600508",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/25/22/db/2522db04-1404-086a-c8a2-253484030b36/23UMGIM37150.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ],
+    "rank": 40
    },
    {
     "id": "1394013614",
@@ -634,82 +619,7 @@
     "genre_names": [
      "J-Pop"
     ],
-    "rank": 42
-   },
-   {
-    "id": "1408505264",
-    "title": "青と夏",
-    "artist": "Mrs. GREEN APPLE",
-    "date": "2018-07-12",
-    "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%A8%E5%A4%8F/1408505088?i=1408505264",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ],
-    "rank": 43
-   },
-   {
-    "id": "1860538548",
-    "title": "AIZO",
-    "artist": "King Gnu",
-    "date": "2026-01-09",
-    "url": "https://music.apple.com/jp/album/aizo/1860538546?i=1860538548",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/8a/0b/9f8a0bc1-e6ee-5873-4fc9-9a75b0d58e2a/4547366794816.jpg/300x300bb.jpg",
-    "genres": [
-     "indie"
-    ],
-    "genre_names": [
-     "オルタナティブ"
-    ],
-    "rank": 44
-   },
-   {
-    "id": "6762737233",
-    "title": "アイドルパワー",
-    "artist": "M!LK",
-    "date": "2026-09-07",
-    "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%91%E3%83%AF%E3%83%BC/1894988524?i=6762737233",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/23/e2/6323e2fb-271c-5d6b-5db4-a6eeac25ac19/VEATP-45552.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 45
-   },
-   {
-    "id": "1733130377",
-    "title": "満ちてゆく",
-    "artist": "藤井 風",
-    "date": "2024-03-15",
-    "url": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d0/f4/ad/d0f4ad92-2a6c-6a02-34c5-d45b93f767d9/24UMGIM15199.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 46
-   },
-   {
-    "id": "1440763358",
-    "title": "First Love (Remastered 2014)",
-    "artist": "宇多田ヒカル",
-    "date": "1999-01-01",
-    "url": "https://music.apple.com/jp/album/first-love-remastered-2014/1440763349?i=1440763358",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/67/00/77670013-e2ed-437a-dc30-e9cb74056cbe/00600406427052.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ],
-    "rank": 47
+    "rank": 41
    },
    {
     "id": "1445145789",
@@ -724,36 +634,127 @@
     "genre_names": [
      "ロック"
     ],
-    "rank": 48
+    "rank": 42
    },
    {
-    "id": "6792947886",
-    "title": "I Got Your Back",
-    "artist": "ILLIT & HANA",
-    "date": "2026-07-26",
-    "url": "https://music.apple.com/jp/album/i-got-your-back/6792947885?i=6792947886",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/07/0e/a2070e8c-686c-26a9-2c8c-dfbd7586f7c4/26UMGIM79032.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "ポップ"
-    ],
-    "rank": 49
-   },
-   {
-    "id": "6811888323",
-    "title": "うららか",
-    "artist": "Da-iCE",
-    "date": "2026-10-16",
-    "url": "https://music.apple.com/jp/album/%E3%81%86%E3%82%89%E3%82%89%E3%81%8B/6811888320?i=6811888323",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/27/1d/99271d70-4bc4-c7f9-5efc-d85d0de3a276/ANTCD-A0000021068.jpg/300x300bb.jpg",
+    "id": "1733130377",
+    "title": "満ちてゆく",
+    "artist": "藤井 風",
+    "date": "2024-03-15",
+    "url": "https://music.apple.com/jp/album/%E6%BA%80%E3%81%A1%E3%81%A6%E3%82%86%E3%81%8F/1733129984?i=1733130377",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d0/f4/ad/d0f4ad92-2a6c-6a02-34c5-d45b93f767d9/24UMGIM15199.rgb.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "J-Pop"
+    ],
+    "rank": 43
+   },
+   {
+    "id": "1440763358",
+    "title": "First Love (Remastered 2014)",
+    "artist": "宇多田ヒカル",
+    "date": "1999-01-01",
+    "url": "https://music.apple.com/jp/album/first-love-remastered-2014/1440763349?i=1440763358",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/67/00/77670013-e2ed-437a-dc30-e9cb74056cbe/00600406427052.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 44
+   },
+   {
+    "id": "1807959956",
+    "title": "夢中",
+    "artist": "BE:FIRST",
+    "date": "2025-04-25",
+    "url": "https://music.apple.com/jp/album/%E5%A4%A2%E4%B8%AD/1807959955?i=1807959956",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/ed/cc/d8edcca9-78f5-92ed-ff2f-145866ad2f51/ANTCD-A0000016484.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 45
+   },
+   {
+    "id": "1408505264",
+    "title": "青と夏",
+    "artist": "Mrs. GREEN APPLE",
+    "date": "2018-07-12",
+    "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%A8%E5%A4%8F/1408505088?i=1408505264",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/34/27/08/3427087f-2d39-4847-9b19-052dd3589014/18UMGIM36633.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "ロック"
+    ],
+    "rank": 46
+   },
+   {
+    "id": "1860538548",
+    "title": "AIZO",
+    "artist": "King Gnu",
+    "date": "2026-01-09",
+    "url": "https://music.apple.com/jp/album/aizo/1860538546?i=1860538548",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/8a/0b/9f8a0bc1-e6ee-5873-4fc9-9a75b0d58e2a/4547366794816.jpg/300x300bb.jpg",
+    "genres": [
+     "indie"
+    ],
+    "genre_names": [
+     "オルタナティブ"
+    ],
+    "rank": 47
+   },
+   {
+    "id": "6762737233",
+    "title": "アイドルパワー",
+    "artist": "M!LK",
+    "date": "2026-09-07",
+    "url": "https://music.apple.com/jp/album/%E3%82%A2%E3%82%A4%E3%83%89%E3%83%AB%E3%83%91%E3%83%AF%E3%83%BC/1894988524?i=6762737233",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/23/e2/6323e2fb-271c-5d6b-5db4-a6eeac25ac19/VEATP-45552.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 48
+   },
+   {
+    "id": "1440763351",
+    "title": "Automatic (Remastered 2014)",
+    "artist": "宇多田ヒカル",
+    "date": "1999-03-10",
+    "url": "https://music.apple.com/jp/album/automatic-remastered-2014/1440763349?i=1440763351",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/67/00/77670013-e2ed-437a-dc30-e9cb74056cbe/00600406427052.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ],
+    "rank": 49
+   },
+   {
+    "id": "1083421429",
+    "title": "白い恋人達",
+    "artist": "桑田佳祐",
+    "date": "2001-10-24",
+    "url": "https://music.apple.com/jp/album/%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E9%81%94/1083421424?i=1083421429",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/a4/14/90a414b7-cd1d-f49d-ab07-5b57530376f8/VEATP-30970.jpg/300x300bb.jpg",
+    "genres": [
+     "rock",
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop",
+     "ロック"
     ],
     "rank": 50
    }
@@ -829,21 +830,6 @@
     "rank": 5
    },
    {
-    "id": "6842594052",
-    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
-    "artist": "Don Toliver",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 6
-   },
-   {
     "id": "200299291",
     "title": "Rudolph the Red-Nosed Reindeer",
     "artist": "Gene Autry",
@@ -854,7 +840,7 @@
     "genre_names": [
      "Holiday"
     ],
-    "rank": 7
+    "rank": 6
    },
    {
     "id": "1435551062",
@@ -867,20 +853,22 @@
     "genre_names": [
      "Holiday"
     ],
-    "rank": 8
+    "rank": 7
    },
    {
-    "id": "1844932150",
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "date": "2025-10-17",
-    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
+    "id": "6842594052",
+    "title": "VOGUE (feat. Tame Impala & FKA twigs)",
+    "artist": "Don Toliver",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/us/album/vogue-feat-tame-impala-fka-twigs/6842594048?i=6842594052",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
     ],
-    "rank": 9
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 8
    },
    {
     "id": "171434594",
@@ -893,7 +881,33 @@
     "genre_names": [
      "Holiday"
     ],
+    "rank": 9
+   },
+   {
+    "id": "1440830243",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "date": "1959-11-16",
+    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
     "rank": 10
+   },
+   {
+    "id": "1844932150",
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "date": "2025-10-17",
+    "url": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
+    "rank": 11
    },
    {
     "id": "202117984",
@@ -909,19 +923,6 @@
     "genre_names": [
      "Holiday",
      "Pop"
-    ],
-    "rank": 11
-   },
-   {
-    "id": "1440830243",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "artist": "Dean Martin",
-    "date": "1959-11-16",
-    "url": "https://music.apple.com/us/album/let-it-snow-let-it-snow-let-it-snow/1440830105?i=1440830243",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/87/ee/3a/87ee3ae8-dc96-e287-6f1e-2332d4ae4c1d/13UAEIM07388.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
     ],
     "rank": 12
    },
@@ -939,27 +940,25 @@
     "rank": 13
    },
    {
-    "id": "6842594061",
-    "title": "MSG (feat. SZA)",
-    "artist": "Don Toliver",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 14
-   },
-   {
     "id": "1444319982",
     "title": "Santa Tell Me",
     "artist": "Ariana Grande",
     "date": "2013-12-13",
     "url": "https://music.apple.com/us/album/santa-tell-me/1444319981?i=1444319982",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/60/c8/2b/60c82b22-cd58-cdcd-5b51-6fad7a8b7055/14UMGIM55455.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 14
+   },
+   {
+    "id": "669854831",
+    "title": "It's Beginning To Look a Lot Like Christmas",
+    "artist": "Michael Bublé",
+    "date": "2011-10-14",
+    "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
      "Holiday"
@@ -996,17 +995,74 @@
     "rank": 17
    },
    {
-    "id": "669854831",
-    "title": "It's Beginning To Look a Lot Like Christmas",
-    "artist": "Michael Bublé",
-    "date": "2011-10-14",
-    "url": "https://music.apple.com/us/album/its-beginning-to-look-a-lot-like-christmas/669854820?i=669854831",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/2d/6e/372d6e16-7a32-91f0-1a03-0f2d9dbe389e/093624942788.jpg/300x300bb.jpg",
+    "id": "1484999360",
+    "title": "Step into Christmas",
+    "artist": "Elton John",
+    "date": "1973-10-05",
+    "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop"
+    ],
+    "rank": 18
+   },
+   {
+    "id": "6842594061",
+    "title": "MSG (feat. SZA)",
+    "artist": "Don Toliver",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/us/album/msg-feat-sza/6842594048?i=6842594061",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 19
+   },
+   {
+    "id": "1444213351",
+    "title": "A Holly Jolly Christmas (Single Version)",
+    "artist": "Burl Ives",
+    "date": "1964-11-01",
+    "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday",
+     "Soundtrack"
+    ],
+    "rank": 20
+   },
+   {
+    "id": "635815759",
+    "title": "Please Come Home for Christmas",
+    "artist": "Eagles",
+    "date": "1978-11-27",
+    "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
      "Holiday"
     ],
-    "rank": 18
+    "rank": 21
+   },
+   {
+    "id": "6812477290",
+    "title": "Last Thing You Need",
+    "artist": "Morgan Wallen",
+    "date": "2026-09-17",
+    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
+    ],
+    "rank": 22
    },
    {
     "id": "1648587330",
@@ -1021,37 +1077,7 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 19
-   },
-   {
-    "id": "1440929293",
-    "title": "Freestyle",
-    "artist": "Lil Baby",
-    "date": "2017-12-01",
-    "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 20
-   },
-   {
-    "id": "1484999360",
-    "title": "Step into Christmas",
-    "artist": "Elton John",
-    "date": "1973-10-05",
-    "url": "https://music.apple.com/us/album/step-into-christmas/1484997755?i=1484999360",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/dc/02/ee/dc02ee4a-ff56-75df-64d4-9afcf8c0885d/18UMGIM35649.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
-    ],
-    "rank": 21
+    "rank": 23
    },
    {
     "id": "6769568596",
@@ -1066,7 +1092,22 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 22
+    "rank": 24
+   },
+   {
+    "id": "1440929293",
+    "title": "Freestyle",
+    "artist": "Lil Baby",
+    "date": "2017-12-01",
+    "url": "https://music.apple.com/us/album/freestyle/1440928174?i=1440929293",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/e7/aa/93e7aa59-da8b-15bc-2992-5803f70fe8fa/17UM1IM55478.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 25
    },
    {
     "id": "6796864754",
@@ -1079,77 +1120,20 @@
     "genre_names": [
      "Latin"
     ],
-    "rank": 23
-   },
-   {
-    "id": "1444213351",
-    "title": "A Holly Jolly Christmas (Single Version)",
-    "artist": "Burl Ives",
-    "date": "1964-11-01",
-    "url": "https://music.apple.com/us/album/a-holly-jolly-christmas-single-version/1444213347?i=1444213351",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/56/af/6a/56af6a9b-6c5c-5ce2-ca5e-76ea29bb5feb/06UMGIM17860.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday",
-     "Soundtrack"
-    ],
-    "rank": 24
-   },
-   {
-    "id": "635815759",
-    "title": "Please Come Home for Christmas",
-    "artist": "Eagles",
-    "date": "1978-11-27",
-    "url": "https://music.apple.com/us/album/please-come-home-for-christmas/635815754?i=635815759",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/b7/b1/5a/b7b15a8e-bf61-11be-4a64-cde4904c5daa/603497214266.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ],
-    "rank": 25
-   },
-   {
-    "id": "1452017954",
-    "title": "Best I Ever Had",
-    "artist": "Drake",
-    "date": "2009-02-13",
-    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
     "rank": 26
    },
    {
-    "id": "6812477290",
-    "title": "Last Thing You Need",
+    "id": "6792676860",
+    "title": "Been By Now",
     "artist": "Morgan Wallen",
-    "date": "2026-09-17",
-    "url": "https://music.apple.com/us/album/last-thing-you-need/6812476961?i=6812477290",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/300x300bb.jpg",
+    "date": "2026-07-24",
+    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
      "Country"
     ],
     "rank": 27
-   },
-   {
-    "id": "1889992123",
-    "title": "the cure",
-    "artist": "Olivia Rodrigo",
-    "date": "2026-05-22",
-    "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
-    ],
-    "rank": 28
    },
    {
     "id": "1621119447",
@@ -1164,7 +1148,50 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
+    "rank": 28
+   },
+   {
+    "id": "1443832242",
+    "title": "Run Rudolph Run",
+    "artist": "Chuck Berry",
+    "date": "1958-01-01",
+    "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "rock"
+    ],
+    "genre_names": [
+     "Rock"
+    ],
     "rank": 29
+   },
+   {
+    "id": "1452017954",
+    "title": "Best I Ever Had",
+    "artist": "Drake",
+    "date": "2009-02-13",
+    "url": "https://music.apple.com/us/album/best-i-ever-had/1452017773?i=1452017954",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7e/b0/35/7eb0353b-8f25-32dd-5f5e-71d9ed700247/00602577524004.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 30
+   },
+   {
+    "id": "1484609636",
+    "title": "Cozy Little Christmas",
+    "artist": "Katy Perry",
+    "date": "2018-11-15",
+    "url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/bb/cc/7ebbcc2c-0f40-aad8-b598-8d4c5d8b38c9/18UMGIM75340.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 31
    },
    {
     "id": "1621803969",
@@ -1179,89 +1206,14 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 30
-   },
-   {
-    "id": "1440642743",
-    "title": "Marvins Room",
-    "artist": "Drake",
-    "date": "2011-06-28",
-    "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 31
-   },
-   {
-    "id": "1556670532",
-    "title": "Wants and Needs (feat. Lil Baby)",
-    "artist": "Drake",
-    "date": "2021-03-05",
-    "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
     "rank": 32
    },
    {
-    "id": "1621207921",
-    "title": "Frozen",
-    "artist": "Lil Baby",
-    "date": "2022-04-29",
-    "url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/5c/d2/4c5cd2e1-2244-2527-3ea3-2003ee734428/22UMGIM45519.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 33
-   },
-   {
-    "id": "6842594051",
-    "title": "CENTERSTAGE",
-    "artist": "Don Toliver",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 34
-   },
-   {
-    "id": "6842594054",
-    "title": "$100,000,000",
-    "artist": "Don Toliver",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 35
-   },
-   {
-    "id": "1889992115",
-    "title": "stupid song",
+    "id": "1889992123",
+    "title": "the cure",
     "artist": "Olivia Rodrigo",
-    "date": "2026-06-12",
-    "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+    "date": "2026-05-22",
+    "url": "https://music.apple.com/us/album/the-cure/1889992111?i=1889992123",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/300x300bb.jpg",
     "genres": [
      "pop"
@@ -1269,7 +1221,7 @@
     "genre_names": [
      "Pop"
     ],
-    "rank": 36
+    "rank": 33
    },
    {
     "id": "282658482",
@@ -1285,20 +1237,7 @@
      "Pop",
      "Dance"
     ],
-    "rank": 37
-   },
-   {
-    "id": "6792676860",
-    "title": "Been By Now",
-    "artist": "Morgan Wallen",
-    "date": "2026-07-24",
-    "url": "https://music.apple.com/us/album/been-by-now/6792676858?i=6792676860",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/8d/52/9f8d52a0-b6d9-d038-327b-4fe58bedce67/26UMGIM94572.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Country"
-    ],
-    "rank": 38
+    "rank": 34
    },
    {
     "id": "255615879",
@@ -1312,54 +1251,20 @@
      "Holiday",
      "Latin"
     ],
-    "rank": 39
+    "rank": 35
    },
    {
-    "id": "1443832242",
-    "title": "Run Rudolph Run",
-    "artist": "Chuck Berry",
-    "date": "1958-01-01",
-    "url": "https://music.apple.com/us/album/run-rudolph-run/1443831031?i=1443832242",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/7a/1b/3a7a1ba9-cbbb-8c92-11c9-a29934045529/06UMGIM18712.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
+    "id": "1749926433",
+    "title": "What Christmas Means To Me",
+    "artist": "Stevie Wonder",
+    "date": "1967-11-27",
+    "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/300x300bb.jpg",
+    "genres": [],
     "genre_names": [
-     "Rock"
+     "Holiday"
     ],
-    "rank": 40
-   },
-   {
-    "id": "6812477273",
-    "title": "Flower In A Hurricane",
-    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "date": "2026-11-20",
-    "url": "https://music.apple.com/us/album/flower-in-a-hurricane/6812476961?i=6812477273",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d3/1c/5dd31c9c-1e1c-0bbc-104f-4a42e2bb4c59/075679556424.jpg/300x300bb.jpg",
-    "genres": [
-     "indie",
-     "pop"
-    ],
-    "genre_names": [
-     "Alternative",
-     "Pop"
-    ],
-    "rank": 41
-   },
-   {
-    "id": "1560735548",
-    "title": "deja vu",
-    "artist": "Olivia Rodrigo",
-    "date": "2021-04-01",
-    "url": "https://music.apple.com/us/album/deja-vu/1560735414?i=1560735548",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/33/fd/32/33fd32b1-0e43-9b4a-8ed6-19643f23544e/21UMGIM26092.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Pop"
-    ],
-    "rank": 42
+    "rank": 36
    },
    {
     "id": "6822497774",
@@ -1374,42 +1279,85 @@
     "genre_names": [
      "Pop"
     ],
-    "rank": 43
+    "rank": 37
    },
    {
-    "id": "6842594063",
-    "title": "DONCHELLA",
-    "artist": "Don Toliver",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/us/album/donchella/6842594048?i=6842594063",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ],
-    "rank": 44
-   },
-   {
-    "id": "1484609636",
-    "title": "Cozy Little Christmas",
-    "artist": "Katy Perry",
-    "date": "2018-11-15",
-    "url": "https://music.apple.com/us/album/cozy-little-christmas/1484609633?i=1484609636",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7e/bb/cc/7ebbcc2c-0f40-aad8-b598-8d4c5d8b38c9/18UMGIM75340.rgb.jpg/300x300bb.jpg",
+    "id": "1591113017",
+    "title": "Officially Christmas",
+    "artist": "Dan + Shay",
+    "date": "2021-07-16",
+    "url": "https://music.apple.com/us/album/officially-christmas/1591112849?i=1591113017",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3a/bd/73/3abd7307-f07d-4ac9-0100-d35bf05f061c/054391911902.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
      "Holiday"
     ],
-    "rank": 45
+    "rank": 38
    },
    {
-    "id": "6842594067",
-    "title": "Party With The Boys",
+    "id": "1440642743",
+    "title": "Marvins Room",
+    "artist": "Drake",
+    "date": "2011-06-28",
+    "url": "https://music.apple.com/us/album/marvins-room/1440642493?i=1440642743",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/74/fb/d3/74fbd365-bd52-23b4-604b-7f164407b0a9/00602527899107.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 39
+   },
+   {
+    "id": "1889992115",
+    "title": "stupid song",
+    "artist": "Olivia Rodrigo",
+    "date": "2026-06-12",
+    "url": "https://music.apple.com/us/album/stupid-song/1889992111?i=1889992115",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/1b/f9/1d1bf9b1-44c6-9a6c-6ffb-c158488c06ce/26UMGIM39303.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop"
+    ],
+    "rank": 40
+   },
+   {
+    "id": "1556670532",
+    "title": "Wants and Needs (feat. Lil Baby)",
+    "artist": "Drake",
+    "date": "2021-03-05",
+    "url": "https://music.apple.com/us/album/wants-and-needs-feat-lil-baby/1556669854?i=1556670532",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/63/2a/34/632a3488-d104-3ff1-dc02-4ed86f58ed05/21UMGIM18577.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 41
+   },
+   {
+    "id": "1742830149",
+    "title": "Santa Baby",
+    "artist": "Eartha Kitt",
+    "date": "1953-01-01",
+    "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 42
+   },
+   {
+    "id": "6842594054",
+    "title": "$100,000,000",
     "artist": "Don Toliver",
-    "date": "2026-10-29",
-    "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/us/album/%24100-000-000/6842594048?i=6842594054",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
     "genres": [
      "hiphop"
@@ -1417,7 +1365,35 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 46
+    "rank": 43
+   },
+   {
+    "id": "1452949489",
+    "title": "Santa Claus Is Coming To Town",
+    "artist": "Jackson 5",
+    "date": "1970-10-01",
+    "url": "https://music.apple.com/us/album/santa-claus-is-coming-to-town/1452949481?i=1452949489",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/89/c0/56/89c05699-ce9c-05f0-bda9-fcb090e27075/19UMGIM10617.rgb.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
+    "rank": 44
+   },
+   {
+    "id": "6842594051",
+    "title": "CENTERSTAGE",
+    "artist": "Don Toliver",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/us/album/centerstage/6842594048?i=6842594051",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ],
+    "rank": 45
    },
    {
     "id": "1529510489",
@@ -1432,30 +1408,43 @@
     "genre_names": [
      "Hip-Hop/Rap"
     ],
-    "rank": 47
+    "rank": 46
    },
    {
-    "id": "1530123009",
-    "title": "Kacey Talk",
-    "artist": "YoungBoy Never Broke Again",
-    "date": "2020-08-13",
-    "url": "https://music.apple.com/us/album/kacey-talk/1530122403?i=1530123009",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/13/d6/e3/13d6e3ac-7a38-c6c3-6566-e027f3735426/075679802378.jpg/300x300bb.jpg",
+    "id": "1621207921",
+    "title": "Frozen",
+    "artist": "Lil Baby",
+    "date": "2022-04-29",
+    "url": "https://music.apple.com/us/album/frozen/1621207919?i=1621207921",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4c/5c/d2/4c5cd2e1-2244-2527-3ea3-2003ee734428/22UMGIM45519.rgb.jpg/300x300bb.jpg",
     "genres": [
      "hiphop"
     ],
     "genre_names": [
      "Hip-Hop/Rap"
     ],
+    "rank": 47
+   },
+   {
+    "id": "186748283",
+    "title": "Here Comes Santa Claus (Down Santa Claus Lane)",
+    "artist": "Doris Day",
+    "date": "1949-01-01",
+    "url": "https://music.apple.com/us/album/here-comes-santa-claus-down-santa-claus-lane/186748057?i=186748283",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/fb/0a/mzi.xfsqwzrx.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Holiday"
+    ],
     "rank": 48
    },
    {
-    "id": "1742830149",
-    "title": "Santa Baby",
-    "artist": "Eartha Kitt",
-    "date": "1953-01-01",
-    "url": "https://music.apple.com/us/album/santa-baby/1742830130?i=1742830149",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/4c/02/a44c02d8-1b39-2b9e-525b-b9febd4685dc/196872062465.jpg/300x300bb.jpg",
+    "id": "1425235073",
+    "title": "White Christmas",
+    "artist": "Bing Crosby",
+    "date": "1945-12-01",
+    "url": "https://music.apple.com/us/album/white-christmas/1425234668?i=1425235073",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/9f/05/d3/9f05d3bb-c85c-3d87-af68-a82129e86f1f/06UMGIM06377.rgb.jpg/100x99bb.jpg",
     "genres": [],
     "genre_names": [
      "Holiday"
@@ -1463,15 +1452,17 @@
     "rank": 49
    },
    {
-    "id": "1749926433",
-    "title": "What Christmas Means To Me",
-    "artist": "Stevie Wonder",
-    "date": "1967-11-27",
-    "url": "https://music.apple.com/us/album/what-christmas-means-to-me/1749926249?i=1749926433",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/38/75/4838752f-752a-524a-7621-5011c99c202d/24UMGIM56142.rgb.jpg/300x300bb.jpg",
-    "genres": [],
+    "id": "6842594067",
+    "title": "Party With The Boys",
+    "artist": "Don Toliver",
+    "date": "2026-10-29",
+    "url": "https://music.apple.com/us/album/party-with-the-boys/6842594048?i=6842594067",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/87/aa/a387aaf2-367f-5445-1196-5ae316b7eba4/075679547279.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
     "genre_names": [
-     "Holiday"
+     "Hip-Hop/Rap"
     ],
     "rank": 50
    }
