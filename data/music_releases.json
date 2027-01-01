@@ -1,28 +1,43 @@
 {
- "updated": "2026-12-25 14:34",
+ "updated": "2027-01-01 15:19",
  "regions": {
   "JP": [
    {
-    "id": "6841847154",
-    "title": "スマイル週間",
-    "artist": "あいみょん",
-    "date": "2027-01-27",
-    "url": "https://music.apple.com/jp/album/smile-week/6841847154",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/2a/60/5e2a604c-b6ad-0b5c-cf53-8527859d257a/1200220554478.jpg/300x300bb.jpg",
+    "id": "6852109159",
+    "title": "MADE 1N",
+    "artist": "MADEINBEN10",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/jp/album/made-1n/6852109159",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "ヒップホップ／ラップ"
+    ]
+   },
+   {
+    "id": "6845882600",
+    "title": "「おかあさんといっしょ」ダンス!ダンス!ダンス!",
+    "artist": "Various Artists",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%8B%E3%81%82%E3%81%95%E3%82%93%E3%81%A8%E3%81%84%E3%81%A3%E3%81%97%E3%82%87-%E3%83%80%E3%83%B3%E3%82%B9-%E3%83%80%E3%83%B3%E3%82%B9-%E3%83%80%E3%83%B3%E3%82%B9/6845882600",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/26/82/c3268254-5508-da44-7d1c-0f41c784902b/30096.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
-     "J-Pop"
+     "チルドレン・ミュージック",
+     "ポップ"
     ]
    },
    {
-    "id": "6842235308",
-    "title": "Adoの歌ってみたアルバム その2",
-    "artist": "Ado",
-    "date": "2026-12-23",
-    "url": "https://music.apple.com/jp/album/ados-utattemita-album-2/6842235308",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/300x300bb.jpg",
+    "id": "6850558587",
+    "title": "Beyond the Sea : Live at FREE TIDE (Kanadevia Hall)",
+    "artist": "Yo-Sea",
+    "date": "2026-12-25",
+    "url": "https://music.apple.com/jp/album/beyond-the-sea-live-at-free-tide-kanadevia-hall/6850558587",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/a2/f8/daa2f87f-7c83-658c-dbb4-a9d8fff5488a/4547366877977.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
@@ -45,27 +60,11 @@
     ]
    },
    {
-    "id": "6849839898",
-    "title": "Tee Shyne presents 裏RAPSTAR 2026",
-    "artist": "Various Artists",
-    "date": "2026-12-23",
-    "url": "https://music.apple.com/jp/album/tee-shyne-presents-ura-rapstar-2026/6849839898",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/a6/ad/8da6adcf-b6ee-e8e1-b93f-1dee539c61b0/4550797921928_cover.png/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "pop"
-    ],
-    "genre_names": [
-     "ヒップホップ／ラップ",
-     "J-Pop"
-    ]
-   },
-   {
     "id": "6844440117",
-    "title": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN JAPAN",
+    "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
     "artist": "BABYMONSTER",
     "date": "2026-12-23",
-    "url": "https://music.apple.com/jp/album/2026-27-babymonster-world-tour-choom-in-japan/6844440117",
+    "url": "https://music.apple.com/jp/album/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-japan/6844440117",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/43/69/174369ea-d7c4-8b2f-4ee3-7e66249c110c/4547366872576.jpg/300x300bb.jpg",
     "genres": [
      "pop"
@@ -73,6 +72,20 @@
     "genre_names": [
      "K-Pop",
      "ポップ"
+    ]
+   },
+   {
+    "id": "6842235308",
+    "title": "Adoの歌ってみたアルバム その2",
+    "artist": "Ado",
+    "date": "2026-12-23",
+    "url": "https://music.apple.com/jp/album/ados-utattemita-album-2/6842235308",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
     ]
    },
    {
@@ -104,6 +117,20 @@
     ]
    },
    {
+    "id": "6844393042",
+    "title": "はじめてのSixTONES",
+    "artist": "SixTONES",
+    "date": "2026-12-17",
+    "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEsixtones/6844393042",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/6d/f2/fe6df2a1-7e32-770a-6c32-34bc7f52adf1/4547366873047.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
     "id": "6847935047",
     "title": "SKZ-REPLAY 2026 Pt.2",
     "artist": "Stray Kids",
@@ -116,20 +143,6 @@
     "genre_names": [
      "K-Pop",
      "ポップ"
-    ]
-   },
-   {
-    "id": "6844393042",
-    "title": "はじめてのSixTONES",
-    "artist": "SixTONES",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/jp/album/%E3%81%AF%E3%81%98%E3%82%81%E3%81%A6%E3%81%AEsixtones/6844393042",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/6d/f2/fe6df2a1-7e32-770a-6c32-34bc7f52adf1/4547366873047.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
     ]
    },
    {
@@ -159,34 +172,6 @@
     ],
     "genre_names": [
      "J-Pop",
-     "ロック"
-    ]
-   },
-   {
-    "id": "6837140051",
-    "title": "PERIOD.",
-    "artist": "IMP.",
-    "date": "2026-12-14",
-    "url": "https://music.apple.com/jp/album/period/6837140051",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/b2/dc/f2b2dcd7-ec4e-d9a4-227f-42f586ed6552/4570199894095.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "J-Pop"
-    ]
-   },
-   {
-    "id": "6820982093",
-    "title": "イキモノエネジー",
-    "artist": "吉井和哉",
-    "date": "2026-12-09",
-    "url": "https://music.apple.com/jp/album/ikimono-energy/6820982093",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/bc/cb/d8bccb1e-16c2-c314-28ce-fe69c9f10434/26UM1IM27215.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
      "ロック"
     ]
    },
@@ -287,50 +272,23 @@
     "genre_names": [
      "J-Pop"
     ]
-   },
+   }
+  ],
+  "US": [
    {
-    "id": "6823506967",
-    "title": "Christmas Jazz 2026",
-    "artist": "Cafe Music BGM channel",
-    "date": "2026-11-01",
-    "url": "https://music.apple.com/jp/album/christmas-jazz-2026/6823506967",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/49/f2/5049f2c2-b292-63cc-547b-446db2cbb8d0/cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "ジャズ"
-    ]
-   },
-   {
-    "id": "6824719544",
-    "title": "Unreleased Collection - Japan Exclusive",
-    "artist": "ONE OK ROCK",
-    "date": "2026-10-30",
-    "url": "https://music.apple.com/jp/album/unreleased-collection-japan-exclusive/6824719544",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/14/ae/2314ae9c-8465-1664-8304-fe8afdbae994/075679550842.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ]
-   },
-   {
-    "id": "6823102256",
-    "title": "BREAK EVEN - EP",
-    "artist": "ILLIT",
-    "date": "2026-10-26",
-    "url": "https://music.apple.com/jp/album/break-even-ep/6823102256",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0f/33/ed/0f33ed9f-628a-e35f-41f2-4af285d9680c/26UM1IM32452.rgb.jpg/300x300bb.jpg",
+    "id": "6851317781",
+    "title": "GIRLJUNK MIXTAPE",
+    "artist": "Doja Cat",
+    "date": "2026-12-26",
+    "url": "https://music.apple.com/us/album/girljunk-mixtape/6851317781",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
-     "K-Pop",
-     "ポップ"
+     "Pop"
     ]
-   }
-  ],
-  "US": [
+   },
    {
     "id": "6848496869",
     "title": "Abominable",
@@ -360,76 +318,6 @@
     ]
    },
    {
-    "id": "6836551460",
-    "title": "For Entertainment Purposes Only",
-    "artist": "BIG30",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/for-entertainment-purposes-only/6836551460",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/3b/99/3a3b9982-3705-c973-ee0f-f9fecf2dd73f/4085.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6845607613",
-    "title": "Roosevelt",
-    "artist": "Don Trip",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/roosevelt/6845607613",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/9e/c5/309ec577-ec20-30c5-b17d-418548d5849a/4164.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6849331106",
-    "title": "Money In The Bank, Pt. 6",
-    "artist": "Lloyd Banks",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/money-in-the-bank-pt-6/6849331106",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/cc/cd/98cccd6c-9b43-56bc-7600-a0e55e0a80a8/artwork.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6845308016",
-    "title": "Fredo Badazz",
-    "artist": "Fredo Bang",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/fredo-badazz/6845308016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/16/18/661618dc-31b2-7324-a3cd-a82bd8a8bf3b/199316888645_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6847759821",
-    "title": "HEARTS SOLD SEPARATELY (LIVE)",
-    "artist": "Mariah the Scientist",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/hearts-sold-separately-live/6847759821",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/d9/78/ddd9786c-12ee-941d-83f2-d43cab837e5f/196874831205.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B/Soul"
-    ]
-   },
-   {
     "id": "6839351321",
     "title": "the eternal sunshine tour live",
     "artist": "Ariana Grande",
@@ -444,20 +332,6 @@
     ]
    },
    {
-    "id": "6841749236",
-    "title": "A Morning Walk",
-    "artist": "Larry June & Jake One",
-    "date": "2026-12-11",
-    "url": "https://music.apple.com/us/album/a-morning-walk/6841749236",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b0/72/bab072a0-30a5-0555-fd63-af493a306db1/199316877694_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
     "id": "6831661617",
     "title": "Live From The Great Divide",
     "artist": "Noah Kahan",
@@ -469,6 +343,20 @@
     ],
     "genre_names": [
      "Alternative"
+    ]
+   },
+   {
+    "id": "6841749236",
+    "title": "A Morning Walk",
+    "artist": "Larry June & Jake One",
+    "date": "2026-12-11",
+    "url": "https://music.apple.com/us/album/a-morning-walk/6841749236",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b0/72/bab072a0-30a5-0555-fd63-af493a306db1/199316877694_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
     ]
    },
    {
@@ -500,15 +388,17 @@
     ]
    },
    {
-    "id": "6842184100",
-    "title": "Tiny Harris Presents: A Harris Family Christmas",
-    "artist": "T.I., The Omg Girlz, Tameka Tiny Harris & Xscape",
+    "id": "6818244685",
+    "title": "WOR$T GIRL IN AMERICA / wor$t man in america",
+    "artist": "Slayyyter",
     "date": "2026-12-04",
-    "url": "https://music.apple.com/us/album/tiny-harris-presents-a-harris-family-christmas/6842184100",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/fd/44/73fd4497-75ef-02ad-48a8-33dbc85d8873/199316877793_cover.jpg/300x300bb.jpg",
-    "genres": [],
+    "url": "https://music.apple.com/us/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/31/c0/3631c09b-428c-59d9-f2a0-7b93ff0d24a2/196874787007.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
     "genre_names": [
-     "Holiday"
+     "Pop"
     ]
    },
    {
@@ -562,15 +452,18 @@
     ]
    },
    {
-    "id": "6835557871",
-    "title": "Hallelujah! It's Christmas Again!",
-    "artist": "Phil Wickham",
+    "id": "6827357170",
+    "title": "Daughter from Hell (Deluxe)",
+    "artist": "Gracie Abrams",
     "date": "2026-11-20",
-    "url": "https://music.apple.com/us/album/hallelujah-its-christmas-again/6835557871",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/d1/24/d2d1248a-d0ca-b7d7-b0ae-74b557d89bf7/196875002307.jpg/300x300bb.jpg",
-    "genres": [],
+    "url": "https://music.apple.com/us/album/daughter-from-hell-deluxe/6827357170",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
     "genre_names": [
-     "Christian"
+     "Pop",
+     "Singer/Songwriter"
     ]
    },
    {
@@ -585,6 +478,18 @@
     ],
     "genre_names": [
      "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6825883834",
+    "title": "Dying In This House",
+    "artist": "Mack Geiger",
+    "date": "2026-11-06",
+    "url": "https://music.apple.com/us/album/dying-in-this-house/6825883834",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a2/91/fba291db-11f2-c55d-36bd-f69fe6635771/196874914748.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Country"
     ]
    },
    {
@@ -604,17 +509,235 @@
   ],
   "GLOBAL": [
    {
-    "id": "6841847154",
-    "title": "スマイル週間",
-    "artist": "あいみょん",
-    "date": "2027-01-27",
-    "url": "https://music.apple.com/jp/album/smile-week/6841847154",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/2a/60/5e2a604c-b6ad-0b5c-cf53-8527859d257a/1200220554478.jpg/300x300bb.jpg",
+    "id": "6786168471",
+    "title": "Berlin lebt 3",
+    "artist": "Capital Bra & Samra",
+    "date": "2027-01-15",
+    "url": "https://music.apple.com/de/album/berlin-lebt-3/6786168471",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/97/d3/9397d3a5-4d94-e495-585a-d788266cb4e2/26UMGIM80769.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musik",
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6845787214",
+    "title": "NYE 2027: Soulection (DJ Mix)",
+    "artist": "Joe Kay",
+    "date": "2026-12-31",
+    "url": "https://music.apple.com/gb/album/nye-2027-soulection-dj-mix/6845787214",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/300x300bb.jpg",
+    "genres": [
+     "rnb"
+    ],
+    "genre_names": [
+     "Dance",
+     "R&B/Soul"
+    ]
+   },
+   {
+    "id": "6845188108",
+    "title": "NYE 2027: Soulection (DJ Mix)",
+    "artist": "Anastazja",
+    "date": "2026-12-31",
+    "url": "https://music.apple.com/de/album/nye-2027-soulection-dj-mix/6845188108",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/d4/62/13d46215-6661-204b-f995-b5bc4f0221b3/9f732ae6-88b0-48af-8d70-8c3c94b78783.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6852109159",
+    "title": "MADE 1N",
+    "artist": "MADEINBEN10",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/jp/album/made-1n/6852109159",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/6b/e4/506be453-2811-63a1-13e2-774b22e9a890/4550798102159_cover.png/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "ヒップホップ／ラップ"
+    ]
+   },
+   {
+    "id": "6845882600",
+    "title": "「おかあさんといっしょ」ダンス!ダンス!ダンス!",
+    "artist": "Various Artists",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/jp/album/%E3%81%8A%E3%81%8B%E3%81%82%E3%81%95%E3%82%93%E3%81%A8%E3%81%84%E3%81%A3%E3%81%97%E3%82%87-%E3%83%80%E3%83%B3%E3%82%B9-%E3%83%80%E3%83%B3%E3%82%B9-%E3%83%80%E3%83%B3%E3%82%B9/6845882600",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/26/82/c3268254-5508-da44-7d1c-0f41c784902b/30096.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "チルドレン・ミュージック",
+     "ポップ"
+    ]
+   },
+   {
+    "id": "6853571611",
+    "title": "Silvester Party Hits 2026/2027",
+    "artist": "Verschiedene Interpret:innen",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/de/album/silvester-party-hits-2026-2027/6853571611",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/e2/e6/6be2e6e3-7bfe-19e0-8afc-34af6ffa51eb/cover.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6848246153",
+    "title": "WLR, Vol. 1",
+    "artist": "DA Uzi",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/fr/album/wlr-vol-1/6848246153",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/22/a6/a7/22a6a728-706a-73ea-305a-fe32141fe73f/711641582991.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musique",
+     "Hip-hop/Rap"
+    ]
+   },
+   {
+    "id": "6845339723",
+    "title": "THEWAY",
+    "artist": "다섯",
+    "date": "2026-12-30",
+    "url": "https://music.apple.com/kr/album/theway/6845339723",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/93/3a/2a933aac-6791-b003-f9d2-bfa7c4235544/711641526407.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "음악",
+     "록"
+    ]
+   },
+   {
+    "id": "6846001013",
+    "title": "PORN IN LOVE",
+    "artist": "D.Ark",
+    "date": "2026-12-29",
+    "url": "https://music.apple.com/kr/album/porn-in-love/6846001013",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/39/1a/51391aba-7fc1-9af0-3023-a191f4cb06e9/711641522447.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "음악",
+     "힙합/랩"
+    ]
+   },
+   {
+    "id": "6848806957",
+    "title": "Joel Corry's Workout 2027 (DJ Mix)",
+    "artist": "Joel Corry",
+    "date": "2026-12-28",
+    "url": "https://music.apple.com/gb/album/joel-corrys-workout-2027-dj-mix/6848806957",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9c/89/c8/9c89c8b8-6239-80a7-13bb-63adc12845cc/481fb37f-e8fb-44bf-9248-276bc519b18b.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance"
+    ]
+   },
+   {
+    "id": "6851207130",
+    "title": "New Year's Eve Dance Hits 2027",
+    "artist": "Various Artists",
+    "date": "2026-12-28",
+    "url": "https://music.apple.com/au/album/new-years-eve-dance-hits-2027/6851207130",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/d4/04/86d4046f-2caa-e3df-585e-2c5452a34c5e/cover.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance"
+    ]
+   },
+   {
+    "id": "6847645217",
+    "title": "כל קשר בין המתואר באלבום זה לבין המציאות מקרי בהחלט",
+    "artist": "Omer Adam",
+    "date": "2026-12-27",
+    "url": "https://music.apple.com/fr/album/%D7%9B%D7%9C-%D7%A7%D7%A9%D7%A8-%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%AA%D7%95%D7%90%D7%A8-%D7%91%D7%90%D7%9C%D7%91%D7%95%D7%9D-%D7%96%D7%94-%D7%9C%D7%91%D7%99%D7%9F-%D7%94%D7%9E%D7%A6%D7%99%D7%90%D7%95%D7%AA-%D7%9E%D7%A7%D7%A8%D7%99-%D7%91%D7%94%D7%97%D7%9C%D7%98/6847645217",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ed/3c/c3/ed3cc376-6187-8d22-d0a2-cd3feaa38962/7290125211020.png/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6851317781",
+    "title": "GIRLJUNK MIXTAPE",
+    "artist": "Doja Cat",
+    "date": "2026-12-26",
+    "url": "https://music.apple.com/us/album/girljunk-mixtape/6851317781",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/8c/5e/c48c5ea4-d884-68a2-4c9a-c6a211e28f64/196875112778.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Pop"
+    ]
+   },
+   {
+    "id": "6848379261",
+    "title": "Everybody Loves A Mixtape, Vol. 19: Covers (DJ Mix)",
+    "artist": "Fatboy Slim",
+    "date": "2026-12-25",
+    "url": "https://music.apple.com/gb/album/everybody-loves-a-mixtape-vol-19-covers-dj-mix/6848379261",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/ed/eb/e4edebeb-d99d-6f6f-92ad-77d0cc86757f/e7e274c8-1b46-401c-9dcf-b8c5cdd61880.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance"
+    ]
+   },
+   {
+    "id": "6850385060",
+    "title": "Sub Culture 2026 (DJ Mix)",
+    "artist": "Sub Focus",
+    "date": "2026-12-25",
+    "url": "https://music.apple.com/gb/album/sub-culture-2026-dj-mix/6850385060",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/b6/67/3fb66725-0de4-bb65-04df-34833450449c/841c5a3f-df75-4fe2-b828-086e2cfb4214.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance"
+    ]
+   },
+   {
+    "id": "6850558587",
+    "title": "Beyond the Sea : Live at FREE TIDE (Kanadevia Hall)",
+    "artist": "Yo-Sea",
+    "date": "2026-12-25",
+    "url": "https://music.apple.com/jp/album/beyond-the-sea-live-at-free-tide-kanadevia-hall/6850558587",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/a2/f8/daa2f87f-7c83-658c-dbb4-a9d8fff5488a/4547366877977.jpg/300x300bb.jpg",
     "genres": [
      "pop"
     ],
     "genre_names": [
      "J-Pop"
+    ]
+   },
+   {
+    "id": "6848714448",
+    "title": "POPPSTAR IN CONCERT",
+    "artist": "Ikkimel",
+    "date": "2026-12-25",
+    "url": "https://music.apple.com/de/album/poppstar-in-concert/6848714448",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/6c/44/376c442c-87f1-4e43-71ec-56a2d9f2820d/196875099000.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap",
+     "Musik"
     ]
    },
    {
@@ -633,17 +756,44 @@
     ]
    },
    {
-    "id": "6842235308",
-    "title": "Adoの歌ってみたアルバム その2",
-    "artist": "Ado",
-    "date": "2026-12-23",
-    "url": "https://music.apple.com/jp/album/ados-utattemita-album-2/6842235308",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/300x300bb.jpg",
+    "id": "6851324156",
+    "title": "En Honor Al Viejo, Vol.1 (En Vivo)",
+    "artist": "Edición Especial",
+    "date": "2026-12-25",
+    "url": "https://music.apple.com/mx/album/en-honor-al-viejo-vol-1-en-vivo/6851324156",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0b/fc/1d/0bfc1dba-7555-1a1b-a1ee-9b8895fd7c3e/196875127543.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música",
+     "Música latina"
+    ]
+   },
+   {
+    "id": "6851825914",
+    "title": "LOOP EXT",
+    "artist": "Brandão85",
+    "date": "2026-12-24",
+    "url": "https://music.apple.com/br/album/loop-ext/6851825914",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/4e/78/894e7894-c958-1eb5-02ea-dfd427da8511/cover.jpg/300x300bb.jpg",
     "genres": [
-     "pop"
+     "hiphop"
     ],
     "genre_names": [
-     "J-Pop"
+     "Hip-Hop/Rap",
+     "Música"
+    ]
+   },
+   {
+    "id": "6851324881",
+    "title": "Suerte Para Todos",
+    "artist": "Edición Especial",
+    "date": "2026-12-24",
+    "url": "https://music.apple.com/mx/album/suerte-para-todos/6851324881",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/4f/e9/684fe9fd-7e96-25c2-4708-da58b87fbfec/196875127529.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música",
+     "Música latina"
     ]
    },
    {
@@ -661,27 +811,11 @@
     ]
    },
    {
-    "id": "6849839898",
-    "title": "Tee Shyne presents 裏RAPSTAR 2026",
-    "artist": "Various Artists",
-    "date": "2026-12-23",
-    "url": "https://music.apple.com/jp/album/tee-shyne-presents-ura-rapstar-2026/6849839898",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/a6/ad/8da6adcf-b6ee-e8e1-b93f-1dee539c61b0/4550797921928_cover.png/300x300bb.jpg",
-    "genres": [
-     "hiphop",
-     "pop"
-    ],
-    "genre_names": [
-     "ヒップホップ／ラップ",
-     "J-Pop"
-    ]
-   },
-   {
     "id": "6844440117",
-    "title": "2026-27 BABYMONSTER WORLD TOUR [CHOOM] IN JAPAN",
+    "title": "2026-27 BABYMONSTER WORLD TOUR [춤 (CHOOM)] IN JAPAN",
     "artist": "BABYMONSTER",
     "date": "2026-12-23",
-    "url": "https://music.apple.com/jp/album/2026-27-babymonster-world-tour-choom-in-japan/6844440117",
+    "url": "https://music.apple.com/jp/album/2026-27-babymonster-world-tour-%EC%B6%A4-choom-in-japan/6844440117",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/43/69/174369ea-d7c4-8b2f-4ee3-7e66249c110c/4547366872576.jpg/300x300bb.jpg",
     "genres": [
      "pop"
@@ -689,6 +823,20 @@
     "genre_names": [
      "K-Pop",
      "ポップ"
+    ]
+   },
+   {
+    "id": "6842235308",
+    "title": "Adoの歌ってみたアルバム その2",
+    "artist": "Ado",
+    "date": "2026-12-23",
+    "url": "https://music.apple.com/jp/album/ados-utattemita-album-2/6842235308",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/84/ff/c184ff11-df0f-1b6d-85c2-939443a3ea4b/26UM1IM45525.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
     ]
    },
    {
@@ -707,48 +855,6 @@
     ]
    },
    {
-    "id": "6843123024",
-    "title": "Zum - Os Menotti - Uma Homenagem a Milionário & José Rico (Ao Vivo)",
-    "artist": "César Menotti & Fabiano",
-    "date": "2026-12-23",
-    "url": "https://music.apple.com/br/album/zum-os-menotti-uma-homenagem-a-milion%C3%A1rio-jos%C3%A9-rico-ao-vivo/6843123024",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/6a/0d/e56a0dd3-bcb3-dafb-f7fd-c93a29f81984/196875060284.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
-    ]
-   },
-   {
-    "id": "6850452548",
-    "title": "NOI MAS 3 - EP",
-    "artist": "meenoi",
-    "date": "2026-12-23",
-    "url": "https://music.apple.com/kr/album/noi-mas-3-ep/6850452548",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/11/a8/6011a8c8-d01e-7652-ac61-6caf9fe1aae6/8800388610219_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B/소울",
-     "음악"
-    ]
-   },
-   {
-    "id": "6849282205",
-    "title": "UNTITLED (Courage)",
-    "artist": "Sault",
-    "date": "2026-12-22",
-    "url": "https://music.apple.com/gb/album/untitled-courage/6849282205",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/d5/b8/8cd5b811-b2c8-f4e0-37b6-06f703e712ef/859760149937_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B/Soul"
-    ]
-   },
-   {
     "id": "6849080951",
     "title": "TANNEN AUS PLASTIK 2 - EP",
     "artist": "Bonez MC & RAF Camora",
@@ -761,34 +867,6 @@
     "genre_names": [
      "Musik",
      "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6849754915",
-    "title": "Les Dimanches",
-    "artist": "Mig",
-    "date": "2026-12-22",
-    "url": "https://music.apple.com/fr/album/les-dimanches/6849754915",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/ed/cb/d9edcbd4-f1a5-3bef-01e3-72a7f11822a4/859760244748_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-hop/Rap",
-     "Musique"
-    ]
-   },
-   {
-    "id": "6850611808",
-    "title": "Coletânea do Rey Vaqueiro (Ao Vivo)",
-    "artist": "Rey Vaqueiro",
-    "date": "2026-12-22",
-    "url": "https://music.apple.com/br/album/colet%C3%A2nea-do-rey-vaqueiro-ao-vivo/6850611808",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/5e/e6/1b5ee6fa-7d77-f994-2220-a24083196d03/11680.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música Latina",
-     "Música"
     ]
    },
    {
@@ -806,29 +884,16 @@
     ]
    },
    {
-    "id": "6848573041",
-    "title": "파문 piece#1 - EP",
-    "artist": "엠씨 더 맥스",
+    "id": "6850304202",
+    "title": "KING (Original Motion Picture Soundtrack)",
+    "artist": "Sachin-Jigar, Anirudh Ravichander, Kumaar & Priya Saraiya",
     "date": "2026-12-21",
-    "url": "https://music.apple.com/kr/album/ripple-piece-1-ep/6848573041",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/1a/e0/c11ae0a0-7efc-fc8e-0b40-c81e73da0ce9/FrontCoverImage_1.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "음악"
-    ]
-   },
-   {
-    "id": "6845515308",
-    "title": "Christmas with Delta (Live at Apple Music Hall) - EP",
-    "artist": "Delta Goodrem",
-    "date": "2026-12-21",
-    "url": "https://music.apple.com/au/album/christmas-with-delta-live-at-apple-music-hall-ep/6845515308",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/38/8d/13388d3d-917d-000d-709f-4bb84165efa7/5037300096384.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/ca/album/king-original-motion-picture-soundtrack/6850304202",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/f7/23/e1f72301-8a2a-fa2c-3752-29c30207836c/8902894363105_cover.jpg/300x300bb.jpg",
     "genres": [],
-    "genre_names": []
+    "genre_names": [
+     "Soundtrack"
+    ]
    },
    {
     "id": "6842360819",
@@ -842,21 +907,6 @@
     ],
     "genre_names": [
      "ヒップホップ／ラップ"
-    ]
-   },
-   {
-    "id": "6848042303",
-    "title": "장범준 6집 '나의 정원'",
-    "artist": "장범준",
-    "date": "2026-12-20",
-    "url": "https://music.apple.com/kr/album/my-garden/6848042303",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/e5/09/7ee50918-0e84-a80d-67b1-a990604dac58/FrontCoverImage_1.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "음악"
     ]
    },
    {
@@ -888,76 +938,6 @@
     ]
    },
    {
-    "id": "6836551460",
-    "title": "For Entertainment Purposes Only",
-    "artist": "BIG30",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/for-entertainment-purposes-only/6836551460",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/3b/99/3a3b9982-3705-c973-ee0f-f9fecf2dd73f/4085.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6845607613",
-    "title": "Roosevelt",
-    "artist": "Don Trip",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/roosevelt/6845607613",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/9e/c5/309ec577-ec20-30c5-b17d-418548d5849a/4164.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6849331106",
-    "title": "Money In The Bank, Pt. 6",
-    "artist": "Lloyd Banks",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/money-in-the-bank-pt-6/6849331106",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/cc/cd/98cccd6c-9b43-56bc-7600-a0e55e0a80a8/artwork.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6845308016",
-    "title": "Fredo Badazz",
-    "artist": "Fredo Bang",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/fredo-badazz/6845308016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/16/18/661618dc-31b2-7324-a3cd-a82bd8a8bf3b/199316888645_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6847759821",
-    "title": "HEARTS SOLD SEPARATELY (LIVE)",
-    "artist": "Mariah the Scientist",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/us/album/hearts-sold-separately-live/6847759821",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/d9/78/ddd9786c-12ee-941d-83f2-d43cab837e5f/196874831205.jpg/300x300bb.jpg",
-    "genres": [
-     "rnb"
-    ],
-    "genre_names": [
-     "R&B/Soul"
-    ]
-   },
-   {
     "id": "6847835970",
     "title": "2026 Megamix: Powered by AutoMix (DJ Mix)",
     "artist": "Verschiedene Interpret:innen",
@@ -970,34 +950,6 @@
     "genre_names": [
      "Dance",
      "Musik"
-    ]
-   },
-   {
-    "id": "6846208296",
-    "title": "DJ Löwe's Dikker Weihnachtsmix (DJ Mix)",
-    "artist": "DIKKA & DJ Löwe",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/de/album/dj-l%C3%B6wes-dikker-weihnachtsmix-dj-mix/6846208296",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/6b/cd/0e6bcd17-38cc-8791-4cc9-3f35651e6c30/8990956b-d1e9-4bce-a81f-ee3685087b1f.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Musik für Kinder",
-     "Musik"
-    ]
-   },
-   {
-    "id": "6844627709",
-    "title": "2FIK",
-    "artist": "TIF",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/fr/album/2fik/6844627709",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Musique",
-     "Hip-hop/Rap"
     ]
    },
    {
@@ -1016,6 +968,21 @@
     ]
    },
    {
+    "id": "6844627709",
+    "title": "2FIK",
+    "artist": "TIF",
+    "date": "2026-12-18",
+    "url": "https://music.apple.com/fr/album/2fik/6844627709",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/61/5f/e3/615fe3cf-4fde-9048-8085-861b2a12c422/1200220616824.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musique",
+     "Hip-hop/Rap"
+    ]
+   },
+   {
     "id": "6844526358",
     "title": "Casus Belli - Post Bellum",
     "artist": "Le Crime",
@@ -1028,21 +995,6 @@
     "genre_names": [
      "Hip-hop/Rap",
      "Musique"
-    ]
-   },
-   {
-    "id": "6841067348",
-    "title": "Start in block",
-    "artist": "ISK",
-    "date": "2026-12-18",
-    "url": "https://music.apple.com/fr/album/start-in-block/6841067348",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/4f/d4/404fd4ed-5ddd-5b27-d666-a849f95be52a/711641344506.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Musique",
-     "Hip-hop/Rap"
     ]
    },
    {
@@ -1072,6 +1024,19 @@
     ]
    },
    {
+    "id": "6845759311",
+    "title": "Una Vez Mas",
+    "artist": "Herencia De Grandes",
+    "date": "2026-12-18",
+    "url": "https://music.apple.com/mx/album/una-vez-mas/6845759311",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/83/52/bf83522f-7f91-2bac-09cb-1e63e37316f2/196875089193.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música",
+     "Música latina"
+    ]
+   },
+   {
     "id": "6847771721",
     "title": "EL GREEN PRINT: La Saga (Disc 3) - BABYXXITA MOR - EP",
     "artist": "Feid & Álvaro Díaz",
@@ -1087,41 +1052,17 @@
     ]
    },
    {
-    "id": "6845759311",
-    "title": "Una Vez Mas",
-    "artist": "Herencia De Grandes",
+    "id": "6839363514",
+    "title": "Love Balloon (Deluxe)",
+    "artist": "Ocean Alley",
     "date": "2026-12-18",
-    "url": "https://music.apple.com/mx/album/una-vez-mas/6845759311",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/83/52/bf83522f-7f91-2bac-09cb-1e63e37316f2/196875089193.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música",
-     "Música latina"
-    ]
-   },
-   {
-    "id": "6841713290",
-    "title": "SWAGUU (DELUXE)",
-    "artist": "Seyi Vibez",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/gb/album/swaguu-deluxe/6841713290",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/0a/25/210a2511-09f3-975f-1757-ce20121fa089/199316866919_cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": []
-   },
-   {
-    "id": "6847935047",
-    "title": "SKZ-REPLAY 2026 Pt.2",
-    "artist": "Stray Kids",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/jp/album/skz-replay-2026-pt-2/6847935047",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/29/a7/d329a740-46b0-8439-6c12-4406b7ae9c32/8809928959849.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/au/album/love-balloon-deluxe/6839363514",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/4e/eb/134eeb42-2044-952f-59bf-d458a55bd6b7/8721554725516.png/300x300bb.jpg",
     "genres": [
-     "pop"
+     "rock"
     ],
     "genre_names": [
-     "K-Pop",
-     "ポップ"
+     "Rock"
     ]
    },
    {
@@ -1136,6 +1077,21 @@
     ],
     "genre_names": [
      "J-Pop"
+    ]
+   },
+   {
+    "id": "6847935047",
+    "title": "SKZ-REPLAY 2026 Pt.2",
+    "artist": "Stray Kids",
+    "date": "2026-12-17",
+    "url": "https://music.apple.com/jp/album/skz-replay-2026-pt-2/6847935047",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/29/a7/d329a740-46b0-8439-6c12-4406b7ae9c32/8809928959849.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "ポップ"
     ]
    },
    {
@@ -1154,15 +1110,18 @@
     ]
    },
    {
-    "id": "6844109851",
-    "title": "TRILHA - Parte 1 (Ao Vivo)",
-    "artist": "Grupo Menos É Mais",
+    "id": "6847149542",
+    "title": "Porzellan - THE CLASSIC",
+    "artist": "Kontra K",
     "date": "2026-12-17",
-    "url": "https://music.apple.com/br/album/trilha-parte-1-ao-vivo/6844109851",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/46/45/4c46453b-0bcd-a8eb-fa74-a69fb5ceeab0/196875037002.jpg/300x300bb.jpg",
-    "genres": [],
+    "url": "https://music.apple.com/de/album/porzellan-the-classic/6847149542",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/e7/73/8ae773d1-d68b-0699-1307-21e1c1a20c81/26UM1IM58386.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
     "genre_names": [
-     "Música"
+     "Musik",
+     "Hip-Hop/Rap"
     ]
    },
    {
@@ -1192,6 +1151,18 @@
     ]
    },
    {
+    "id": "6844109851",
+    "title": "TRILHA - Parte 1 (Ao Vivo)",
+    "artist": "Grupo Menos É Mais",
+    "date": "2026-12-17",
+    "url": "https://music.apple.com/br/album/trilha-parte-1-ao-vivo/6844109851",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/46/45/4c46453b-0bcd-a8eb-fa74-a69fb5ceeab0/196875037002.jpg/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Música"
+    ]
+   },
+   {
     "id": "6842632023",
     "title": "Colecionando Momentos 💠 Vol. 1 (Ao Vivo)",
     "artist": "Hugo & Guilherme",
@@ -1201,62 +1172,6 @@
     "genres": [],
     "genre_names": [
      "Sertanejo",
-     "Música"
-    ]
-   },
-   {
-    "id": "6844388234",
-    "title": "Ao Vivo no Morumbis, Vol. 1",
-    "artist": "Victor & Leo",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/br/album/ao-vivo-no-morumbis-vol-1/6844388234",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/88/19/988819d0-2fc6-f53e-5f5f-fc13033dce6a/0.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
-    ]
-   },
-   {
-    "id": "6848208658",
-    "title": "LOOP",
-    "artist": "Brandão85",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/br/album/loop/6848208658",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/a3/34/a9a334c1-9f39-4871-420d-16b32b69c2a4/cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap",
-     "Música"
-    ]
-   },
-   {
-    "id": "6842894787",
-    "title": "SKZ-REPLAY 2026 Pt.2",
-    "artist": "Stray Kids",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/kr/album/skz-replay-2026-pt-2/6842894787",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/a2/87/3aa287d9-23a5-e66f-4298-d87c6ad3cb4a/8809928959849.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "K-Pop",
-     "음악"
-    ]
-   },
-   {
-    "id": "6847746094",
-    "title": "Pura Pieza de Mi Gusto Vol.3",
-    "artist": "Cornelio Vega y Su Dinastía",
-    "date": "2026-12-17",
-    "url": "https://music.apple.com/mx/album/pura-pieza-de-mi-gusto-vol-3/6847746094",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/c1/6b/9ac16b61-9465-a2d3-eac3-86133a292b33/196875083375.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música latina",
      "Música"
     ]
    },
@@ -1291,6 +1206,44 @@
     ]
    },
    {
+    "id": "6843212613",
+    "title": "NYE 2027 (DJ Mix)",
+    "artist": "Josh Baker",
+    "date": "2026-12-15",
+    "url": "https://music.apple.com/gb/album/nye-2027-dj-mix/6843212613",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/01/b0/21/01b021f8-a3d9-8979-0671-26ed95589157/55099659-0813-49f3-ad13-2300b111ca74.png/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance"
+    ]
+   },
+   {
+    "id": "6842211880",
+    "title": "NYE 2027 (DJ Mix)",
+    "artist": "Alesso",
+    "date": "2026-12-15",
+    "url": "https://music.apple.com/de/album/nye-2027-dj-mix/6842211880",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/43/44/e34344c8-7c6d-cdd6-2210-791117837477/2a229c58-a39d-44b1-991c-ee9ec5791644.png/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6842255698",
+    "title": "NYE 2027 (DJ Mix)",
+    "artist": "SOFI TUKKER",
+    "date": "2026-12-15",
+    "url": "https://music.apple.com/de/album/nye-2027-dj-mix/6842255698",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/bb/2f/ecbb2f7d-f182-8151-fe25-6702ec692ed0/39a62fec-1ee2-4d4e-a662-7369aeb6cc0e.png/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Musik",
+     "Dance"
+    ]
+   },
+   {
     "id": "6845630572",
     "title": "Original",
     "artist": "Teto",
@@ -1318,17 +1271,15 @@
     ]
    },
    {
-    "id": "6837140051",
-    "title": "PERIOD.",
-    "artist": "IMP.",
-    "date": "2026-12-14",
-    "url": "https://music.apple.com/jp/album/period/6837140051",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/b2/dc/f2b2dcd7-ec4e-d9a4-227f-42f586ed6552/4570199894095.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
+    "id": "6844722988",
+    "title": "NYE 2027 (DJ Mix)",
+    "artist": "BLOND:ISH",
+    "date": "2026-12-15",
+    "url": "https://music.apple.com/au/album/nye-2027-dj-mix/6844722988",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/af/66/4caf6651-9b3e-d543-073d-e7ca8bc9c5fd/6d84c724-cfb4-4d5e-9c03-d93119a2c248.png/300x300bb.jpg",
+    "genres": [],
     "genre_names": [
-     "J-Pop"
+     "Dance"
     ]
    },
    {
@@ -1361,20 +1312,6 @@
     ]
    },
    {
-    "id": "6841749236",
-    "title": "A Morning Walk",
-    "artist": "Larry June & Jake One",
-    "date": "2026-12-11",
-    "url": "https://music.apple.com/us/album/a-morning-walk/6841749236",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b0/72/bab072a0-30a5-0555-fd63-af493a306db1/199316877694_cover.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-Hop/Rap"
-    ]
-   },
-   {
     "id": "6831661617",
     "title": "Live From The Great Divide",
     "artist": "Noah Kahan",
@@ -1386,6 +1323,20 @@
     ],
     "genre_names": [
      "Alternative"
+    ]
+   },
+   {
+    "id": "6841749236",
+    "title": "A Morning Walk",
+    "artist": "Larry June & Jake One",
+    "date": "2026-12-11",
+    "url": "https://music.apple.com/us/album/a-morning-walk/6841749236",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/b0/72/bab072a0-30a5-0555-fd63-af493a306db1/199316877694_cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
     ]
    },
    {
@@ -1415,6 +1366,34 @@
     ]
    },
    {
+    "id": "6836912103",
+    "title": "Dune: Part Three (Original Motion Picture Soundtrack)",
+    "artist": "Hans Zimmer",
+    "date": "2026-12-11",
+    "url": "https://music.apple.com/de/album/dune-part-three-original-motion-picture-soundtrack/6836912103",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "Soundtracks",
+     "Musik"
+    ]
+   },
+   {
+    "id": "6842122288",
+    "title": "Best Of 2026 In The Mix (DJ Mix)",
+    "artist": "Stereoact",
+    "date": "2026-12-11",
+    "url": "https://music.apple.com/de/album/best-of-2026-in-the-mix-dj-mix/6842122288",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/cd/34/7ccd342b-13b1-6828-0a10-c1c60744e545/d72b15fa-0358-4004-80fb-f0206993c1e1.png/300x300bb.jpg",
+    "genres": [],
+    "genre_names": [
+     "Dance",
+     "Musik"
+    ]
+   },
+   {
     "id": "6841199519",
     "title": "TOP BOY II",
     "artist": "RK",
@@ -1430,46 +1409,16 @@
     ]
    },
    {
-    "id": "6836912103",
-    "title": "Dune: Part Three (Original Motion Picture Soundtrack)",
-    "artist": "Hans Zimmer",
+    "id": "6841785482",
+    "title": "Terapia de Verão 4.0 (Ao Vivo)",
+    "artist": "Henry Freitas",
     "date": "2026-12-11",
-    "url": "https://music.apple.com/fr/album/dune-part-three-original-motion-picture-soundtrack/6836912103",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/03/27/41032705-895f-cf9c-6922-6ad2fe44ff91/794043228421.jpg/300x300bb.jpg",
-    "genres": [
-     "pop"
-    ],
-    "genre_names": [
-     "Bande originale",
-     "Musique"
-    ]
-   },
-   {
-    "id": "6839668673",
-    "title": "RAHMA wa SABR",
-    "artist": "Zamdane",
-    "date": "2026-12-11",
-    "url": "https://music.apple.com/fr/album/rahma-wa-sabr/6839668673",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/e8/b4/eae8b4a8-7641-872c-00ec-56c88c8424f1/26SYMIM39135.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "hiphop"
-    ],
-    "genre_names": [
-     "Hip-hop/Rap",
-     "Musique"
-    ]
-   },
-   {
-    "id": "6844787605",
-    "title": "Avengers: Doomsday (Original Motion Picture Soundtrack)",
-    "artist": "앨런 실베스트리",
-    "date": "2026-12-11",
-    "url": "https://music.apple.com/kr/album/avengers-doomsday-original-motion-picture-soundtrack/6844787605",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/3f/69/a73f69fc-f9d7-ca87-5a27-98390dc561f5/26UM1IM56958.rgb.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/br/album/terapia-de-ver%C3%A3o-4-0-ao-vivo/6841785482",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/09/c0/5a09c097-bd5c-9a90-80ec-25da04f5d41c/196875057321.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
-     "OST",
-     "음악"
+     "Forró",
+     "Música"
     ]
    },
    {
@@ -1528,59 +1477,6 @@
     ]
    },
    {
-    "id": "6820982093",
-    "title": "イキモノエネジー",
-    "artist": "吉井和哉",
-    "date": "2026-12-09",
-    "url": "https://music.apple.com/jp/album/ikimono-energy/6820982093",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/bc/cb/d8bccb1e-16c2-c314-28ce-fe69c9f10434/26UM1IM27215.rgb.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "ロック"
-    ]
-   },
-   {
-    "id": "6839632152",
-    "title": "Aquellos Vatos - EP",
-    "artist": "Carin leon",
-    "date": "2026-12-09",
-    "url": "https://music.apple.com/mx/album/aquellos-vatos-ep/6839632152",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/16/e6/7316e60c-a79d-ab84-fb47-5416a623ab86/823375624325_Cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música latina",
-     "Música"
-    ]
-   },
-   {
-    "id": "6842315139",
-    "title": "mim",
-    "artist": "뱃사공 & Yosi",
-    "date": "2026-12-08",
-    "url": "https://music.apple.com/kr/album/mim/6842315139",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/2a/0b/282a0b02-87da-ab14-b352-17c68e78d589/26UM1IM55327.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "음악",
-     "힙합/랩"
-    ]
-   },
-   {
-    "id": "6841395618",
-    "title": "쉬운생각",
-    "artist": "로꼬",
-    "date": "2026-12-08",
-    "url": "https://music.apple.com/kr/album/easy-thoughts/6841395618",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/0e/f3/180ef38c-bc5d-93f5-167c-643a203facb4/8800388629228_cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "음악",
-     "힙합/랩"
-    ]
-   },
-   {
     "id": "6841846828",
     "title": "Palmen aus Plastik 10",
     "artist": "Bonez MC & RAF Camora",
@@ -1593,18 +1489,6 @@
     "genre_names": [
      "Musik",
      "Hip-Hop/Rap"
-    ]
-   },
-   {
-    "id": "6835603489",
-    "title": "A Great Big Holiday Jam '26",
-    "artist": "Bryan Adams",
-    "date": "2026-12-07",
-    "url": "https://music.apple.com/ca/album/a-great-big-holiday-jam-26/6835603489",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/2f/fe/672ffeb2-4a5a-17d2-b933-fb854f19a1b4/5059449486734.png/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
     ]
    },
    {
@@ -1636,23 +1520,11 @@
     ]
    },
    {
-    "id": "6842184100",
-    "title": "Tiny Harris Presents: A Harris Family Christmas",
-    "artist": "T.I., The Omg Girlz, Tameka Tiny Harris & Xscape",
-    "date": "2026-12-04",
-    "url": "https://music.apple.com/us/album/tiny-harris-presents-a-harris-family-christmas/6842184100",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/73/fd/44/73fd4497-75ef-02ad-48a8-33dbc85d8873/199316877793_cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Holiday"
-    ]
-   },
-   {
     "id": "6818244685",
     "title": "WOR$T GIRL IN AMERICA / wor$t man in america",
     "artist": "Slayyyter",
     "date": "2026-12-04",
-    "url": "https://music.apple.com/gb/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685",
+    "url": "https://music.apple.com/us/album/wor%24t-girl-in-america-wor%24t-man-in-america/6818244685",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/31/c0/3631c09b-428c-59d9-f2a0-7b93ff0d24a2/196874787007.jpg/300x300bb.jpg",
     "genres": [
      "pop"
@@ -1737,19 +1609,6 @@
     ]
    },
    {
-    "id": "6838888496",
-    "title": "Minhas Memórias (Ao Vivo)",
-    "artist": "Simone Mendes",
-    "date": "2026-12-04",
-    "url": "https://music.apple.com/br/album/minhas-mem%C3%B3rias-ao-vivo/6838888496",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/7f/c5/3d7fc58d-6f28-c6f8-f9f5-f64bb7e7291e/26UMGIM64269.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Sertanejo",
-     "Música"
-    ]
-   },
-   {
     "id": "6847755966",
     "title": "Pisteando Con La Regida, Vol. 4",
     "artist": "Fuerza Regida",
@@ -1775,6 +1634,21 @@
     ]
    },
    {
+    "id": "6822764881",
+    "title": "Blüte 2",
+    "artist": "Shindy",
+    "date": "2026-12-03",
+    "url": "https://music.apple.com/de/album/bl%C3%BCte-2/6822764881",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/68/59/9e6859f1-7ac5-62d5-dce9-9d4f37a84c85/26UMGIM73288.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musik",
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
     "id": "6841765995",
     "title": "Viva WS no Modo Prime",
     "artist": "Wesley Safadão",
@@ -1785,19 +1659,6 @@
     "genre_names": [
      "Forró",
      "Música"
-    ]
-   },
-   {
-    "id": "6837318314",
-    "title": "Mixtape Supernova Vol.2",
-    "artist": "Supernova Ent",
-    "date": "2026-12-03",
-    "url": "https://music.apple.com/br/album/mixtape-supernova-vol-2/6837318314",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/8b/6a/be8b6ab9-a9fc-830c-0db6-0bded4229840/823375614234_Cover.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Música",
-     "Música Latina"
     ]
    },
    {
@@ -1843,16 +1704,17 @@
     ]
    },
    {
-    "id": "6836149618",
-    "title": "2026 Winter With US : Christmas Recipe - EP",
-    "artist": "Various Artists",
-    "date": "2026-12-01",
-    "url": "https://music.apple.com/kr/album/2026-winter-with-us-christmas-recipe-ep/6836149618",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/01/1b/de011b4f-9858-55f9-f73b-ea437449829a/191953598574.jpg/300x300bb.jpg",
-    "genres": [],
+    "id": "6838297875",
+    "title": "RICH and RUTHLESS - EP",
+    "artist": "Baggh-E SMG, BIG KAY SMG & Farmaan SMG",
+    "date": "2026-12-02",
+    "url": "https://music.apple.com/ca/album/rich-and-ruthless-ep/6838297875",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/16/97/eb/1697ebd2-1ad5-6363-1d99-0df573f5b392/711641369035.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
     "genre_names": [
-     "댄스",
-     "음악"
+     "Hip-Hop/Rap"
     ]
    },
    {
@@ -1908,45 +1770,6 @@
     "genre_names": [
      "OST",
      "음악"
-    ]
-   },
-   {
-    "id": "6835399578",
-    "title": "26 Christmas Carols from King's",
-    "artist": "The Choir of King's College, Cambridge",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/gb/album/26-christmas-carols-from-kings/6835399578",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/ef/97/ebef97fb-bc5f-d893-9322-bf5b9c01171d/26UM1IM40848.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Classical"
-    ]
-   },
-   {
-    "id": "6822034882",
-    "title": "Christmas Calling",
-    "artist": "Rea Garvey",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/christmas-calling/6822034882",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/34/f1/b934f111-bd13-569e-2ce7-33ad612fb2bd/26UM1IM26189.rgb.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Musik"
-    ]
-   },
-   {
-    "id": "6826164318",
-    "title": "Comin' Home for Christmas",
-    "artist": "Dick Brave",
-    "date": "2026-11-27",
-    "url": "https://music.apple.com/de/album/comin-home-for-christmas/6826164318",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/9a/a3/dc9aa33b-8ca0-5cc5-460b-1f14a23de5fa/cover.jpg/300x300bb.jpg",
-    "genres": [
-     "rock"
-    ],
-    "genre_names": [
-     "Rock",
-     "Musik"
     ]
    },
    {
@@ -2100,23 +1923,11 @@
     ]
    },
    {
-    "id": "6835557871",
-    "title": "Hallelujah! It's Christmas Again!",
-    "artist": "Phil Wickham",
-    "date": "2026-11-20",
-    "url": "https://music.apple.com/us/album/hallelujah-its-christmas-again/6835557871",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/d1/24/d2d1248a-d0ca-b7d7-b0ae-74b557d89bf7/196875002307.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": [
-     "Christian"
-    ]
-   },
-   {
     "id": "6827357170",
     "title": "Daughter from Hell (Deluxe)",
     "artist": "Gracie Abrams",
     "date": "2026-11-20",
-    "url": "https://music.apple.com/gb/album/daughter-from-hell-deluxe/6827357170",
+    "url": "https://music.apple.com/us/album/daughter-from-hell-deluxe/6827357170",
     "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/300x300bb.jpg",
     "genres": [
      "pop"
@@ -2127,17 +1938,17 @@
     ]
    },
    {
-    "id": "6814519998",
-    "title": "A Joyful Christmas",
-    "artist": "Joy Denalane",
+    "id": "6813114279",
+    "title": "Live in Mexico City",
+    "artist": "Rammstein",
     "date": "2026-11-20",
-    "url": "https://music.apple.com/de/album/a-joyful-christmas/6814519998",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/38/aa/7c38aa70-3ddb-af49-b613-b748540e417f/1200220170944.jpg/300x300bb.jpg",
+    "url": "https://music.apple.com/de/album/live-in-mexico-city/6813114279",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/f8/13/8cf8138c-ec87-c486-9920-cf3ca5fd1592/26UM1IM19631.rgb.jpg/300x300bb.jpg",
     "genres": [
-     "pop"
+     "rock"
     ],
     "genre_names": [
-     "Pop",
+     "Rock",
      "Musik"
     ]
    },
@@ -2170,16 +1981,6 @@
      "Música",
      "Pop"
     ]
-   },
-   {
-    "id": "6836422916",
-    "title": "Hallelujah! It's Christmas Again!",
-    "artist": "Phil Wickham",
-    "date": "2026-11-20",
-    "url": "https://music.apple.com/au/album/hallelujah-its-christmas-again/6836422916",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/05/91/e805913b-1928-e65d-cd13-93062b0eb6a8/196875002307.jpg/300x300bb.jpg",
-    "genres": [],
-    "genre_names": []
    },
    {
     "id": "6830737440",
@@ -2251,16 +2052,131 @@
     ]
    },
    {
-    "id": "6830459160",
-    "title": "Christmas Songs",
-    "artist": "Christmas Songs",
-    "date": "2026-11-15",
-    "url": "https://music.apple.com/br/album/christmas-songs/6830459160",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/7a/3c/907a3c79-f6ed-8f2a-3db7-9ae6cc2c6ffa/1636810.jpg/300x300bb.jpg",
+    "id": "6829222417",
+    "title": "GOOD DOPE SELL ITSELF",
+    "artist": "Belly Gang Kushington",
+    "date": "2026-11-13",
+    "url": "https://music.apple.com/us/album/good-dope-sell-itself/6829222417",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ac/d0/f1/acd0f101-210b-d83e-656b-6cbcfc7d5b2a/711641116417.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-Hop/Rap"
+    ]
+   },
+   {
+    "id": "6816215989",
+    "title": "IN INFINITUM",
+    "artist": "SDM",
+    "date": "2026-11-13",
+    "url": "https://music.apple.com/fr/album/in-infinitum/6816215989",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/e4/93/ade493dc-b63b-61ec-cac2-b2fe4d9108a7/cover.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Hip-hop/Rap",
+     "Musique"
+    ]
+   },
+   {
+    "id": "6832504062",
+    "title": "Mentalité",
+    "artist": "Niro",
+    "date": "2026-11-13",
+    "url": "https://music.apple.com/fr/album/mentalit%C3%A9/6832504062",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/02/28/b40228f4-a462-15da-a470-5b2e5ac37b6d/196874816240.jpg/300x300bb.jpg",
+    "genres": [
+     "hiphop"
+    ],
+    "genre_names": [
+     "Musique",
+     "Hip-hop/Rap"
+    ]
+   },
+   {
+    "id": "6833589758",
+    "title": "Carnaval De Luz (Deluxe Edition)",
+    "artist": "U2",
+    "date": "2026-11-12",
+    "url": "https://music.apple.com/gb/album/carnaval-de-luz-deluxe-edition/6833589758",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/1f/4c/8d1f4cb0-fe24-5bf5-c912-764b62c9f287/26UM1IM19145.rgb.jpg/300x300bb.jpg",
+    "genres": [
+     "indie"
+    ],
+    "genre_names": [
+     "Alternative"
+    ]
+   },
+   {
+    "id": "6827473825",
+    "title": "LEGEND",
+    "artist": "ちゃんみな",
+    "date": "2026-11-11",
+    "url": "https://music.apple.com/jp/album/legend/6827473825",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/21/31/5b21317e-a5d3-800e-39b5-b4d4c69af2b1/4547366860191.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6823080117",
+    "title": "Juliet",
+    "artist": "Hey! Say! JUMP",
+    "date": "2026-11-10",
+    "url": "https://music.apple.com/jp/album/juliet/6823080117",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/26/3b/63263b3b-ea9a-fdde-d7c1-5b43fb67188a/4517331102175.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "J-Pop"
+    ]
+   },
+   {
+    "id": "6821311332",
+    "title": "S.W.I.S.H. - EP",
+    "artist": "LNGSHOT",
+    "date": "2026-11-10",
+    "url": "https://music.apple.com/kr/album/s-w-i-s-h-ep/6821311332",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/a2/d5/fca2d553-68c7-1d81-2f96-924ead20cb42/FrontCoverImage_1.jpg/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "음악"
+    ]
+   },
+   {
+    "id": "6827483714",
+    "title": "DREAM AFTER DREAM",
+    "artist": "NCT DREAM",
+    "date": "2026-11-09",
+    "url": "https://music.apple.com/kr/album/dream-after-dream/6827483714",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/12/b9/9a12b999-8abc-b0c2-ba6e-7729562eaab6/888735957383.png/300x300bb.jpg",
+    "genres": [
+     "pop"
+    ],
+    "genre_names": [
+     "K-Pop",
+     "음악"
+    ]
+   },
+   {
+    "id": "6825883834",
+    "title": "Dying In This House",
+    "artist": "Mack Geiger",
+    "date": "2026-11-06",
+    "url": "https://music.apple.com/us/album/dying-in-this-house/6825883834",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a2/91/fba291db-11f2-c55d-36bd-f69fe6635771/196874914748.jpg/300x300bb.jpg",
     "genres": [],
     "genre_names": [
-     "Música",
-     "Natal"
+     "Country"
     ]
    }
   ]
